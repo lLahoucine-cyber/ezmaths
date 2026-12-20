@@ -1,0 +1,114 @@
+<!-- ===================== CHAPITRE 7 ===================== -->
+<header class="hero band" data-chap="7"><div class="wrap">
+<div class="chsw"></div>
+<p class="kick">Seconde · Chapitre 7 · Fonctions</p><h1>Notion de fonction</h1>
+<p class="lead">Une fonction est une machine : on lui donne un nombre, elle en rend un autre, toujours un seul. On apprend à la noter, à calculer avec, puis à la lire sur une courbe.</p>
+<div class="tiles">
+<a class="tile" href="#notations"><span class="glyph">x↦</span><span><b>1. Notations</b><small>Programmes de calcul, $f(x)$, tableau de valeurs</small></span></a>
+<a class="tile" href="#image-antecedent"><span class="glyph">f(2)</span><span><b>2. Image et antécédent</b><small>Par le calcul et dans un tableau</small></span></a>
+<a class="tile" href="#courbe"><span class="glyph">𝒞f</span><span><b>3. Courbe représentative</b><small>Lectures et résolutions graphiques</small></span></a>
+<a class="tile" href="#bilan-fonction"><span class="glyph">✓</span><span><b>Bilan de synthèse</b><small>Problèmes et QCM aléatoire</small></span></a>
+</div></div></header>
+
+<section class="part band" id="notations" data-chap="7" style="padding-top:0"><div class="wrap">
+<div class="parthead"><h2>1. Notations et vocabulaire</h2><div class="jump"><button data-go="f1-lecon">Leçon</button><button data-go="f1-types">Exercice-type</button><button data-go="f1-train">S'entraîner</button></div></div>
+<h3 class="sub" id="f1-lecon">La leçon</h3>
+<div class="lesson">
+<article class="def"><div class="sym">⚙</div><div><h3>Une fonction est une machine</h3>
+<p>Une <b>fonction</b> $f$ associe à chaque nombre $x$ de départ <b>un seul</b> nombre, noté $f(x)$ et lu « $f$ de $x$ ».</p>
+<ul><li>On écrit $f:x\mapsto 20+12x$ (« à $x$ on associe $20+12x$ ») ou $f(x)=20+12x$.</li>
+<li>Exemple : une place de théâtre coûte $12$ € après une adhésion de $20$ €. Pour $x$ places, on paie $f(x)=20+12x$ euros, et $f(3)=56$.</li></ul>
+<p>Essaie la machine : choisis une fonction, entre un nombre, et regarde le tableau de valeurs et les points se construire.</p>
+<div class="machine" id="machine"><div class="row"><select aria-label="Fonction"></select><input type="text" inputmode="decimal" placeholder="x = ?" aria-label="Nombre de départ"><button type="button" class="primary" style="min-height:44px;padding:0 16px;border-radius:10px;border:0;background:var(--blue);color:var(--bg)">Calculer</button></div>
+<div class="out" aria-live="polite"></div><div class="mtab scroll"></div><div class="mplot"></div></div></div></article>
+<article class="def"><div class="sym">x | y</div><div><h3>Tableau de valeurs</h3>
+<p>On range quelques nombres de départ et leurs résultats dans un tableau. Pour $f(x)=20+12x$ :</p>
+<div class="scroll"><table class="vtable"><tr><th>$x$</th><td>$1$</td><td>$2$</td><td>$5$</td><td>$10$</td></tr><tr><th>$f(x)$</th><td>$32$</td><td>$44$</td><td>$80$</td><td>$140$</td></tr></table></div></div></article>
+</div>
+<h3 class="sub" id="f1-types">Exercice-type corrigé</h3>
+<div class="ex"><h3>D'un programme de calcul à une fonction</h3>
+<ul class="progbox"><li>Choisir un nombre</li><li>Ajouter $3$</li><li>Multiplier par le nombre de départ</li></ul>
+<p class="stmt">1. Appliquer le programme à $4$, puis à $-5$. &nbsp;2. Exprimer le résultat $f(x)$ en partant de $x$.</p>
+<details><summary>Voir la correction</summary><div class="sol">
+<p>1. $4+3=7$ puis $7\times4=28$. Et $-5+3=-2$ puis $(-2)\times(-5)=10$.</p>
+<p>2. $f(x)=(x+3)\times x=x^2+3x$. On retrouve $f(4)=16+12=28$. ✓</p></div></details></div>
+<h3 class="sub" id="f1-train">S'entraîner</h3>
+<div class="cards"><section class="card" data-ex="prog"><h3>Programmes de calcul</h3><p>Applique le programme, puis trouve l'expression de $f(x)$.</p></section></div>
+</div></section>
+
+<section class="part band" id="image-antecedent" data-chap="7" style="padding-top:0"><div class="wrap">
+<div class="parthead"><h2>2. Image et antécédent</h2><div class="jump"><button data-go="f2-lecon">Leçon</button><button data-go="f2-types">Exercices-types</button><button data-go="f2-train">S'entraîner</button></div></div>
+<h3 class="sub" id="f2-lecon">La leçon</h3>
+<div class="lesson">
+<article class="def"><div class="sym">↗↙</div><div><h3>Deux mots à ne pas confondre</h3>
+<p>Si $f(2)=44$ : $44$ est <b>l'image</b> de $2$, et $2$ est <b>un antécédent</b> de $44$.</p>
+<div class="key"><span class="hand">Pour s'en souvenir</span><br>L'image, c'est ce qui <b>sort</b> de la machine. L'antécédent, c'est ce qui y est <b>entré</b>.<br>Un nombre a <b>toujours une seule image</b>. Mais un nombre peut avoir zéro, un ou plusieurs antécédents : par $x\mapsto x^2$, $9$ a deux antécédents ($-3$ et $3$) et $-1$ n'en a aucun.</div></div></article>
+<div class="method"><h3>Méthodes</h3>
+<ol><li><b>Image de $a$</b> : on calcule $f(a)$, en remplaçant $x$ par $a$ entre parenthèses.</li><li><b>Antécédents de $b$</b> : on résout l'équation $f(x)=b$ (chapitre 5).</li><li><b>Dans un tableau</b> : l'image se lit sous $x$ ; les antécédents de $b$ se lisent au-dessus de chaque case qui contient $b$.</li></ol></div>
+</div>
+<h3 class="sub" id="f2-types">Exercices-types corrigés</h3>
+<div class="ex"><h3>Exercice-type 1 · Calculer une image</h3><p class="stmt">$g(x)=2x^2-3x+1$. Calculer $g(-2)$.</p>
+<details><summary>Voir la correction</summary><div class="sol"><p>$g(-2)=2\times(-2)^2-3\times(-2)+1=8+6+1=15$. Les parenthèses autour de $-2$ sont indispensables.</p></div></details></div>
+<div class="ex"><h3>Exercice-type 2 · Trouver un antécédent</h3><p class="stmt">$f(x)=5-3x$. Trouver l'antécédent de $14$.</p>
+<details><summary>Voir la correction</summary><div class="sol"><p>$5-3x=14$, soit $-3x=9$ et $x=-3$. Vérification : $f(-3)=5+9=14$. ✓</p></div></details></div>
+<h3 class="sub" id="f2-train">S'entraîner</h3>
+<div class="cards">
+<section class="card" data-ex="imgc"><h3>Calculer des images</h3><p>Attention aux parenthèses avec les nombres négatifs.</p></section>
+<section class="card" data-ex="antc"><h3>Trouver des antécédents</h3><p>Un, deux, ou aucun : résous $f(x)=b$.</p></section>
+<section class="card" data-ex="tabread"><h3>Lire un tableau de valeurs</h3><p>Image, antécédents, notations $h(\ldots)$ et $h:\ldots\mapsto$.</p></section>
+</div></div></section>
+
+<section class="part band" id="courbe" data-chap="7" style="padding-top:0"><div class="wrap">
+<div class="parthead"><h2>3. Courbe représentative</h2><div class="jump"><button data-go="f3-lecon">Leçon</button><button data-go="f3-types">Exercices-types</button><button data-go="f3-train">S'entraîner</button></div></div>
+<h3 class="sub" id="f3-lecon">La leçon</h3>
+<div class="lesson">
+<article class="def"><div class="sym">𝒞f</div><div><h3>La courbe d'une fonction</h3>
+<p>La courbe $\mathscr{C}_f$ est formée des points $(x\,;f(x))$. Un point $(a\,;b)$ est sur la courbe exactement quand $f(a)=b$. Son équation s'écrit $y=f(x)$.</p>
+<p>Ci-dessous, la courbe de $f(x)=4x-x^2$ sur $[-1\,;5]$ :</p><div id="pl7a"></div>
+<div class="key"><span class="hand">Est-ce bien une fonction ?</span><br>Une courbe représente une fonction seulement si toute droite verticale la coupe <b>au plus une fois</b> : sinon, un même $x$ aurait deux images. Un cercle, par exemple, ne représente pas une fonction.</div></div></article>
+<article class="def"><div class="sym">↑←</div><div><h3>Lire une image et des antécédents</h3>
+<p><b>Image de $4$</b> : on part de l'abscisse $4$ (flèche rouge), on rejoint la courbe, on lit l'ordonnée (flèche verte) : $f(4)=0$.</p>
+<p><b>Antécédents de $3$</b> : on part de l'ordonnée $3$, on rejoint la courbe, on lit les abscisses : $1$ et $3$.</p><div id="pl7b"></div></div></article>
+<article class="def"><div class="sym">&gt;</div><div><h3>Résoudre graphiquement</h3>
+<ul><li>$f(x)=k$ : abscisses des points de la courbe d'ordonnée $k$.</li><li>$f(x)\gt k$ : abscisses des points de la courbe <b>au-dessus</b> de la droite horizontale d'ordonnée $k$. Ici, $4x-x^2\gt 3$ pour $x\in\,]1\,;3[$.</li></ul><div id="pl7c"></div>
+<ul><li>$f(x)=g(x)$ : abscisses des points d'intersection des deux courbes.</li><li>$f(x)\lt g(x)$ : là où $\mathscr{C}_f$ est en dessous de $\mathscr{C}_g$. Avec $f(x)=x^2-2$ et $g(x)=x$ : $S=\{-1\,;2\}$ pour l'égalité, $S=]-1\,;2[$ pour l'inégalité.</li></ul><div id="pl7d"></div></div></article>
+</div>
+<h3 class="sub" id="f3-types">Exercice-type corrigé</h3>
+<div class="ex"><h3>Le point est-il sur la courbe ?</h3><p class="stmt">$f(x)=x^2-2x+1$. Les points $A(4\,;9)$ et $B(-1\,;0)$ sont-ils sur $\mathscr{C}_f$ ?</p>
+<details><summary>Voir la correction</summary><div class="sol"><p>$f(4)=16-8+1=9$ : $A$ est sur la courbe.</p><p>$f(-1)=1+2+1=4\neq0$ : $B$ n'est pas sur la courbe.</p></div></details></div>
+<h3 class="sub" id="f3-train">S'entraîner</h3>
+<div class="cards">
+<section class="card" data-ex="ptc"><h3>Le point est-il sur la courbe ?</h3><p>Calcule $f(a)$ et compare.</p></section>
+<section class="card" data-ex="grread"><h3>Lectures graphiques</h3><p>Une nouvelle courbe à chaque clic. La correction trace les flèches de lecture.</p></section>
+<section class="card" data-ex="grsolve"><h3>Résolutions graphiques</h3><p>Équations et inéquations $f(x)=k$, $f(x)\gt k$… Les bornes se lisent au dixième près.</p></section>
+</div></div></section>
+
+<section class="part band" id="bilan-fonction" data-chap="7" style="padding-top:0"><div class="wrap">
+<div class="parthead"><h2>Bilan de synthèse</h2><div class="jump"><button data-go="b7-pb">Problèmes</button><button data-go="b7-qcm">QCM aléatoire</button></div></div>
+<h3 class="sub" id="b7-pb">Problèmes corrigés</h3>
+<div class="ex"><h3>Exercice 1 · Une machine dans la machine</h3><p class="stmt">$f(x)=3x-1$. Calculer $f(f(2))$, puis $f(f(f(0)))$.</p>
+<details><summary>Voir la correction</summary><div class="sol"><p>$f(2)=5$, puis $f(5)=14$ : $f(f(2))=14$.</p><p>$f(0)=-1$, $f(-1)=-4$, $f(-4)=-13$ : $f(f(f(0)))=-13$.</p></div></details></div>
+<div class="ex"><h3>Exercice 2 · La distance de freinage</h3>
+<p class="stmt">Sur route sèche, une règle simple estime la distance de freinage (en m) d'une voiture roulant à $v$ km/h par $d(v)=\left(\dfrac{v}{10}\right)^2$.</p>
+<ol><li>Calculer $d(50)$, $d(90)$ et $d(130)$.</li><li>À quelle vitesse roulait une voiture qui a freiné sur $64$ m ?</li><li>Quand la vitesse double, que devient la distance de freinage ?</li></ol>
+<details><summary>Voir la correction</summary><div class="sol">
+<p>1. $d(50)=25$ m, $d(90)=81$ m, $d(130)=169$ m.</p><p>2. On cherche l'antécédent de $64$ : $\left(\frac{v}{10}\right)^2=64$ avec $v\gt 0$, donc $\frac{v}{10}=8$ et $v=80$ km/h.</p><div id="pl7f"></div>
+<p>3. $d(2v)=\left(\dfrac{2v}{10}\right)^2=4\,d(v)$ : la distance est multipliée par $4$.</p></div></details></div>
+<div class="ex"><h3>Exercice 3 · La balle lancée en l'air</h3>
+<p class="stmt">Une balle lancée vers le haut est à la hauteur $h(t)=20t-5t^2$ mètres au bout de $t$ secondes ($0\leq t\leq 4$).</p>
+<ol><li>Calculer $h(1)$, $h(2)$ et $h(4)$. Interpréter $h(4)$.</li><li>Lire sur la courbe à quels instants la balle est à $15$ m.</li></ol>
+<details><summary>Voir la correction</summary><div class="sol">
+<p>1. $h(1)=15$, $h(2)=20$, $h(4)=0$ : au bout de $4$ secondes, la balle retombe au sol.</p><div id="pl7e"></div>
+<p>2. À $t=1$ s (en montant) et à $t=3$ s (en redescendant). Vérification : $h(3)=60-45=15$. ✓</p></div></details></div>
+<div class="ex"><h3>Exercice 4 · Programme et factorisation</h3>
+<ul class="progbox"><li>Choisir un nombre</li><li>Ajouter $3$</li><li>Élever au carré</li><li>Soustraire $9$</li></ul>
+<p class="stmt">1. Exprimer le résultat $f(x)$. &nbsp;2. Montrer que $f(x)=x(x+6)$. &nbsp;3. Quels nombres de départ donnent $0$ ?</p>
+<details><summary>Voir la correction</summary><div class="sol">
+<p>1. $f(x)=(x+3)^2-9$.</p><p>2. $(x+3)^2-9=x^2+6x+9-9=x^2+6x=x(x+6)$.</p><p>3. $x(x+6)=0$ : les antécédents de $0$ sont $0$ et $-6$.</p></div></details></div>
+<div class="ex"><h3>Exercice 5 · Image, antécédent, courbe</h3>
+<p class="stmt">$f(x)=5x^2-15$. Le point $(-2\,;5)$ est-il sur la courbe ? Quelle est l'ordonnée du point d'abscisse $3$ ? Quelles abscisses ont pour ordonnée $-10$ ?</p>
+<details><summary>Voir la correction</summary><div class="sol">
+<p>$f(-2)=20-15=5$ : oui. $\;f(3)=45-15=30$.</p><p>$5x^2-15=-10$ donne $x^2=1$ : les abscisses $-1$ et $1$.</p></div></details></div>
+<h3 class="sub" id="b7-qcm">QCM aléatoire</h3>
+<div class="cards"><section class="card" data-ex="qcm7"><h3>Bilan flash</h3><p>Huit questions sur tout le chapitre.</p></section></div>
+</div></section>

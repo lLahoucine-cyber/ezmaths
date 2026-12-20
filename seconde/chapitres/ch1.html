@@ -1,0 +1,208 @@
+<header class="hero band" data-chap="1"><div class="wrap">
+<div class="chsw"></div>
+<p class="kick">Seconde · Chapitre 1 · Nombres et calculs</p><h1>Nombres réels</h1>
+<p class="lead">Ranger un nombre dans la bonne famille, décrire un ensemble de réels avec un intervalle, mesurer une distance avec la valeur absolue. Chaque partie contient une leçon, des exercices-types corrigés et des exercices qui changent à chaque clic.</p>
+<div class="tiles">
+<a class="tile" href="#ensembles"><span class="glyph">ℕ⊂ℝ</span><span><b>1. Ensembles de nombres</b><small>ℕ, ℤ, 𝔻, ℚ, irrationnels, ℝ</small></span></a>
+<a class="tile" href="#intervalles"><span class="glyph">[ ; [</span><span><b>2. Intervalles</b><small>Notations, intersection et réunion</small></span></a>
+<a class="tile" href="#valeur-absolue"><span class="glyph">|x|</span><span><b>3. Valeur absolue</b><small>Distances et équations sur la droite</small></span></a>
+<a class="tile" href="#bilan"><span class="glyph">✓</span><span><b>Bilan de synthèse</b><small>Problèmes mêlés et QCM aléatoire</small></span></a>
+</div></div></header>
+
+
+
+<!-- ===================== PARTIE 1 ===================== -->
+<section class="part band" id="ensembles" data-chap="1" style="padding-top:0"><div class="wrap">
+<div class="parthead"><h2>1. Ensembles de nombres</h2><div class="jump"><button data-go="e-lecon">Leçon</button><button data-go="e-types">Exercices-types</button><button data-go="e-train">S'entraîner</button></div></div>
+<h3 class="sub" id="e-lecon">La leçon</h3>
+<div class="lesson">
+<figure class="fig"><svg viewBox="0 0 600 340" role="img" aria-label="Ensembles emboîtés : N dans Z dans D dans Q dans R">
+<ellipse cx="300" cy="170" rx="290" ry="160" fill="var(--e1)"/><ellipse cx="260" cy="170" rx="235" ry="135" fill="var(--e2)"/><ellipse cx="220" cy="170" rx="180" ry="112" fill="var(--e3)"/><ellipse cx="180" cy="170" rx="125" ry="88" fill="var(--e4)"/><ellipse cx="140" cy="170" rx="72" ry="62" fill="var(--e5)"/>
+<g text-anchor="middle"><text class="l d" x="140" y="132">ℕ</text><text class="l d" x="258" y="128">ℤ</text><text class="l w" x="352" y="124">𝔻</text><text class="l w" x="447" y="124">ℚ</text><text class="l w" x="542" y="124">ℝ</text>
+<text class="n d" x="118" y="190">7</text><text class="n d" x="162" y="214">0</text><text class="n d" x="256" y="190">−4</text><text class="n d" x="250" y="226">−13</text>
+<text class="n w" x="345" y="190">0,25</text><text class="n w" x="340" y="228">−1,8</text><text class="n w" x="447" y="190">1/3</text><text class="n w" x="437" y="230">−5/7</text><text class="n w" x="542" y="194">√2</text><text class="n w" x="535" y="236">π</text></g></svg>
+<figcaption class="cap">Chaque ensemble contient tous ceux qui sont dessinés à l'intérieur : ℕ ⊂ ℤ ⊂ 𝔻 ⊂ ℚ ⊂ ℝ.</figcaption></figure>
+
+<article class="def"><div class="sym">ℕ</div><div><h3>Les entiers naturels</h3>
+<p>Ce sont les nombres qui servent à compter : positifs et sans virgule. $\mathbb{N}=\{0\,;1\,;2\,;3\,;\ldots\}$.</p>
+<ul><li>$12\in\mathbb{N}$ et $\sqrt{25}=5\in\mathbb{N}$.</li><li>$-3\notin\mathbb{N}$ : il est négatif.</li></ul></div></article>
+<article class="def"><div class="sym">ℤ</div><div><h3>Les entiers relatifs</h3>
+<p>Ce sont les entiers positifs <b>et</b> négatifs. $\mathbb{Z}=\{\ldots\,;-2\,;-1\,;0\,;1\,;2\,;\ldots\}$.</p>
+<ul><li>$-7\in\mathbb{Z}$ et $\dfrac{12}{-4}=-3\in\mathbb{Z}$.</li><li>$2{,}5\notin\mathbb{Z}$ : il a une partie après la virgule.</li></ul></div></article>
+<article class="def"><div class="sym">𝔻</div><div><h3>Les nombres décimaux</h3>
+<p>Un nombre décimal a un nombre <b>fini</b> de chiffres après la virgule. Il s'écrit donc $\dfrac{a}{10^n}$ avec $a\in\mathbb{Z}$ et $n\in\mathbb{N}$.</p>
+<ul><li>$-0{,}125=\dfrac{-125}{10^3}\in\mathbb{D}$.</li></ul>
+<div class="key"><span class="hand">Astuce</span><br>Une fraction <b>irréductible</b> est décimale exactement quand son dénominateur n'a que $2$ et $5$ comme facteurs premiers.<br>
+$\dfrac{7}{20}$ : $20=2^2\times5$, donc $\dfrac{7}{20}=0{,}35\in\mathbb{D}$.<br>
+$\dfrac{5}{12}$ : $12=2^2\times3$, le facteur $3$ empêche l'écriture de s'arrêter : $\dfrac{5}{12}=0{,}41666\ldots\notin\mathbb{D}$.</div></div></article>
+<article class="def"><div class="sym">ℚ</div><div><h3>Les nombres rationnels</h3>
+<p>Un nombre rationnel est un quotient $\dfrac{a}{b}$ avec $a\in\mathbb{Z}$ et $b\in\mathbb{Z}$, $b\neq0$. Son écriture décimale s'arrête, ou bien répète le même bloc de chiffres à l'infini.</p>
+<ul><li>$\dfrac{2}{11}=0{,}181818\ldots\in\mathbb{Q}$ : le bloc « 18 » se répète.</li><li>$4=\dfrac{4}{1}\in\mathbb{Q}$ : tout entier est aussi une fraction.</li></ul></div></article>
+<article class="def"><div class="sym">√</div><div><h3>Les nombres irrationnels</h3>
+<p>Un nombre irrationnel ne peut pas s'écrire sous forme de fraction. Ses décimales continuent à l'infini sans qu'aucun bloc ne se répète.</p>
+<ul><li>$\sqrt{2}\approx1{,}41421\ldots$, $\sqrt{10}$, $\pi\approx3{,}14159\ldots$</li><li>Règle utile : si l'entier $n$ n'est pas un carré parfait ($1, 4, 9, 16, 25\ldots$), alors $\sqrt{n}$ est irrationnel.</li></ul></div></article>
+<article class="def"><div class="sym">ℝ</div><div><h3>Les nombres réels</h3>
+<p>Ce sont tous les nombres placés sur une droite graduée : les rationnels et les irrationnels réunis. En seconde, tous les nombres que tu rencontres sont des réels.</p>
+<div class="key">Les ensembles sont emboîtés : $\mathbb{N}\subset\mathbb{Z}\subset\mathbb{D}\subset\mathbb{Q}\subset\mathbb{R}$.<br>Le symbole $\subset$ se lit « est inclus dans » : tout entier naturel est aussi un entier relatif.</div></div></article>
+<div class="method"><h3>Méthode : trouver le plus petit ensemble d'un nombre</h3>
+<ol><li>Simplifier le nombre : calculer les racines carrées exactes, réduire la fraction.</li>
+<li>Tester les ensembles dans l'ordre $\mathbb{N}$, puis $\mathbb{Z}$, puis $\mathbb{D}$, puis $\mathbb{Q}$. Le premier qui convient est la réponse.</li>
+<li>Si aucun ne convient (racine d'un nombre qui n'est pas un carré parfait, multiple de $\pi$…), le nombre est irrationnel : la réponse est $\mathbb{R}$.</li></ol></div>
+</div>
+
+<h3 class="sub" id="e-types">Exercices-types corrigés</h3>
+<div class="ex"><h3>Exercice-type 1 · Le plus petit ensemble</h3>
+<p class="stmt">Donner le plus petit ensemble de nombres qui contient chacun des nombres suivants.</p>
+<ol><li>$\dfrac{-18}{6}$</li><li>$\dfrac{9}{12}$</li><li>$\dfrac{4}{15}$</li><li>$\sqrt{0{,}49}$</li><li>$2\sqrt{3}$</li><li>$(\sqrt{5})^2$</li></ol>
+<details><summary>Voir la correction</summary><div class="sol">
+<p>1. $\dfrac{-18}{6}=-3$, un entier négatif : $\dfrac{-18}{6}\in\mathbb{Z}$.</p>
+<p>2. $\dfrac{9}{12}=\dfrac{3}{4}$ et $4=2^2$ : $\dfrac{9}{12}=0{,}75\in\mathbb{D}$.</p>
+<p>3. $\dfrac{4}{15}$ est irréductible et $15=3\times5$ contient le facteur $3$ : $\dfrac{4}{15}=0{,}2666\ldots\in\mathbb{Q}$.</p>
+<p>4. $0{,}7^2=0{,}49$ donc $\sqrt{0{,}49}=0{,}7\in\mathbb{D}$.</p>
+<p>5. $3$ n'est pas un carré parfait, donc $\sqrt{3}$ est irrationnel, et $2\sqrt{3}$ aussi : $2\sqrt{3}\in\mathbb{R}$.</p>
+<p>6. $(\sqrt{5})^2=5$ : $(\sqrt{5})^2\in\mathbb{N}$. Attention au piège, la racine disparaît.</p></div></details></div>
+<div class="ex"><h3>Exercice-type 2 · Encadrer avec la calculatrice</h3>
+<p class="stmt">Donner un encadrement de $\dfrac{5}{7}$ à $10^{-2}$ près, puis de $\sqrt{11}$ à $10^{-3}$ près.</p>
+<details><summary>Voir la correction</summary><div class="sol">
+<p>Encadrer à $10^{-n}$ près, c'est trouver deux nombres à $n$ chiffres après la virgule, écartés de $10^{-n}$, entre lesquels se trouve le nombre.</p>
+<p>La calculatrice donne $\dfrac{5}{7}\approx0{,}714285\ldots$ On garde 2 chiffres après la virgule : $0{,}71<\dfrac{5}{7}<0{,}72$.</p>
+<p>La calculatrice donne $\sqrt{11}\approx3{,}316624\ldots$ On garde 3 chiffres après la virgule : $3{,}316<\sqrt{11}<3{,}317$.</p></div></details></div>
+
+<h3 class="sub" id="e-train">S'entraîner</h3>
+<p style="max-width:62ch;margin:6px 0 0">« Nouvel énoncé » tire d'autres nombres. Le numéro de série redonne exactement le même énoncé : pratique pour le donner à une classe.</p>
+<div class="cards">
+<section class="card" data-ex="petit"><h3>Le plus petit ensemble</h3><p>Touche l'ensemble qui convient. Deux erreurs, et la correction s'ouvre.</p></section>
+<section class="card" data-ex="appart"><h3>Appartient ou n'appartient pas ?</h3><p>Choisis $\in$ ou $\notin$ pour chaque proposition.</p></section>
+<section class="card" data-ex="tableau" data-check><h3>Compléter le tableau</h3><p>Touche une case pour écrire $\in$, puis $\notin$, puis l'effacer.</p></section>
+<section class="card" data-ex="encadr"><h3>Encadrer à la calculatrice</h3><p>Donne un encadrement de chaque nombre à la précision demandée.</p></section>
+</div></div></section>
+
+<!-- ===================== PARTIE 2 ===================== -->
+<section class="part band" id="intervalles" data-chap="1" style="padding-top:0"><div class="wrap">
+<div class="parthead"><h2>2. Intervalles</h2><div class="jump"><button data-go="i-lecon">Leçon</button><button data-go="i-types">Exercices-types</button><button data-go="i-train">S'entraîner</button></div></div>
+<h3 class="sub" id="i-lecon">La leçon</h3>
+<div class="lesson">
+<article class="def"><div class="sym">[ ]</div><div><h3>Qu'est-ce qu'un intervalle ?</h3>
+<p>Un intervalle est l'ensemble de <b>tous</b> les réels compris entre deux bornes. Sur une droite graduée, c'est un segment ou une demi-droite, sans trou.</p>
+<div class="key"><span class="hand">Lire les crochets</span><br>Crochet tourné <b>vers</b> le nombre : la borne est incluse (on écrit $\leq$).<br>Crochet tourné <b>vers l'extérieur</b> : la borne est exclue (on écrit $<$).<br>Du côté de $-\infty$ ou $+\infty$, le crochet est toujours ouvert : l'infini n'est pas un nombre.</div>
+<p>Les huit cas possibles, avec les bornes $-1$ et $3$ :</p>
+<div class="ivgrid" id="ivgrid"></div>
+<p style="margin-top:10px">L'ensemble $\mathbb{R}$ tout entier s'écrit $]-\infty\,;+\infty[$.</p></div></article>
+<article class="def"><div class="sym">∩ ∪</div><div><h3>Intersection et réunion</h3>
+<p>L'<b>intersection</b> $A\cap B$ contient les éléments qui sont dans $A$ <b>et</b> dans $B$ en même temps.</p>
+<p>La <b>réunion</b> $A\cup B$ contient les éléments qui sont dans $A$ <b>ou</b> dans $B$ (au moins l'un des deux).</p>
+<ul><li>Avec $A=\{2\,;5\,;8\}$ et $B=\{5\,;8\,;11\}$ : $A\cap B=\{5\,;8\}$ et $A\cup B=\{2\,;5\,;8\,;11\}$.</li>
+<li>Si deux ensembles n'ont aucun élément commun, leur intersection est l'ensemble vide, noté $\varnothing$.</li></ul></div></article>
+<div class="method"><h3>Méthode : intersection et réunion de deux intervalles</h3>
+<ol><li>Tracer les deux intervalles sur une même droite graduée, l'un au-dessus de l'autre.</li>
+<li>Intersection : garder la zone où les deux tracés se superposent. Sa borne gauche est la plus grande des bornes gauches, sa borne droite la plus petite des bornes droites.</li>
+<li>Réunion : garder toute la zone couverte par au moins un des tracés. Si les tracés ne se touchent pas, la réunion s'écrit avec deux intervalles et le symbole $\cup$.</li></ol></div>
+</div>
+
+<h3 class="sub" id="i-types">Exercices-types corrigés</h3>
+<div class="ex"><h3>Exercice-type 1 · Intersection et réunion</h3>
+<p class="stmt">Soient $I=[-2\,;4]$ et $J=]1\,;6[$. Déterminer $I\cap J$ et $I\cup J$.</p>
+<details><summary>Voir la correction</summary><div class="sol">
+<p>On trace $I$ en bleu et $J$ en rouge sur la même droite.</p><div class="ax" data-static="t1"></div>
+<p>Les deux tracés se superposent de $1$ (exclu, car exclu de $J$) à $4$ (inclus, car inclus dans $I$ et dans $J$) : $I\cap J=]1\,;4]$.</p>
+<p>Ensemble, ils couvrent la droite de $-2$ (inclus) à $6$ (exclu) sans trou : $I\cup J=[-2\,;6[$.</p></div></details></div>
+<div class="ex"><h3>Exercice-type 2 · Des inégalités aux intervalles</h3>
+<p class="stmt">Écrire sous forme d'intervalles $-3\lt x\leq5$ et $x\lt 2$, puis déterminer l'intersection des deux intervalles.</p>
+<details><summary>Voir la correction</summary><div class="sol">
+<p>$-3\lt x\leq5$ : $-3$ est exclu, $5$ est inclus, donc $x\in\,]-3\,;5]$.</p>
+<p>$x<2$ : tous les réels à gauche de $2$, $2$ exclu, donc $x\in\,]-\infty\,;2[$.</p><div class="ax" data-static="t2"></div>
+<p>Zone commune : de $-3$ exclu à $2$ exclu. $]-3\,;5]\cap\,]-\infty\,;2[\;=\;]-3\,;2[$.</p></div></details></div>
+
+<h3 class="sub" id="i-train">S'entraîner</h3>
+<div class="cards">
+<section class="card" data-ex="inI"><h3>Le nombre est-il dans l'intervalle ?</h3><p>Choisis $\in$ ou $\notin$. Surveille bien les bornes et les crochets.</p></section>
+<section class="card" data-ex="conv"><h3>Inégalité ou intervalle</h3><p>Passe d'une écriture à l'autre. La correction trace l'intervalle sur la droite.</p></section>
+<section class="card" data-ex="interun"><h3>Intersection et réunion</h3><p>Détermine $I\cap J$ et $I\cup J$ en t'aidant d'une droite graduée.</p></section>
+</div></div></section>
+
+<!-- ===================== PARTIE 3 ===================== -->
+<section class="part band" id="valeur-absolue" data-chap="1" style="padding-top:0"><div class="wrap">
+<div class="parthead"><h2>3. Valeur absolue</h2><div class="jump"><button data-go="v-lecon">Leçon</button><button data-go="v-types">Exercices-types</button><button data-go="v-train">S'entraîner</button></div></div>
+<h3 class="sub" id="v-lecon">La leçon</h3>
+<div class="lesson">
+<article class="def"><div class="sym">|x|</div><div><h3>Valeur absolue d'un nombre</h3>
+<p>La valeur absolue de $x$, notée $|x|$, est la distance entre $x$ et $0$ sur la droite graduée. Une distance n'est jamais négative : $|x|\geq0$.</p>
+<ul><li>$|-6{,}5|=6{,}5$, $\;|4|=4$, $\;|0|=0$.</li><li>Concrètement : si $x$ est positif, $|x|=x$ ; si $x$ est négatif, on enlève le signe moins.</li>
+<li>Attention : $-|{-3}|=-3$, le signe moins est <b>à l'extérieur</b> des barres.</li></ul></div></article>
+<article class="def"><div class="sym">↔</div><div><h3>Distance entre deux nombres</h3>
+<p>Si $A$ et $B$ ont pour abscisses $a$ et $b$, la distance $AB$ vaut $|a-b|$, ou $|b-a|$ : c'est le même nombre.</p>
+<ul><li>Distance entre $-3$ et $2$ : $|-3-2|=|-5|=5$. On compte bien 5 unités sur la droite.</li></ul><div class="ax" data-static="v1"></div></div></article>
+<article class="def"><div class="sym">=</div><div><h3>Équations et inéquations avec $|x-c|$</h3>
+<p>$|x-c|$ est la distance entre $x$ et $c$. Pour un nombre $r>0$ :</p>
+<ul><li>$|x-c|=r$ : deux solutions, $x=c-r$ ou $x=c+r$.</li>
+<li>$|x-c|\leq r$ : $x\in[c-r\,;c+r]$, les réels à moins de $r$ du centre $c$.</li>
+<li>$|x-c|\geq r$ : $x\in\,]-\infty\,;c-r]\cup[c+r\,;+\infty[$, les réels à au moins $r$ de $c$.</li></ul>
+<div class="key"><span class="hand">Piège</span><br>$|x+3|=|x-(-3)|$ : c'est la distance entre $x$ et $-3$, et non entre $x$ et $3$.</div></div></article>
+</div>
+
+<h3 class="sub" id="v-types">Exercices-types corrigés</h3>
+<div class="ex"><h3>Exercice-type 1 · Une équation</h3>
+<p class="stmt">Résoudre $|x-4|=3$ à l'aide d'une droite graduée.</p>
+<details><summary>Voir la correction</summary><div class="sol">
+<p>$|x-4|$ est la distance entre $x$ et $4$. On cherche les réels situés à exactement $3$ unités de $4$.</p><div class="ax" data-static="v2"></div>
+<p>En partant de $4$, on recule de $3$ ou on avance de $3$ : $x=1$ ou $x=7$. $\;S=\{1\,;7\}$.</p></div></details></div>
+<div class="ex"><h3>Exercice-type 2 · Une inéquation</h3>
+<p class="stmt">Résoudre $|x+1|\leq2$ à l'aide d'une droite graduée.</p>
+<details><summary>Voir la correction</summary><div class="sol">
+<p>$|x+1|=|x-(-1)|$ : c'est la distance entre $x$ et $-1$. On cherche les réels à au plus $2$ unités de $-1$.</p><div class="ax" data-static="v3"></div>
+<p>Ils vont de $-1-2=-3$ à $-1+2=1$, bornes comprises : $S=[-3\,;1]$.</p></div></details></div>
+
+<h3 class="sub" id="v-train">S'entraîner</h3>
+<div class="cards">
+<section class="card" data-ex="calcabs"><h3>Calculer avec des valeurs absolues</h3><p>Calcule chaque expression, puis vérifie avec la correction.</p></section>
+<section class="card" data-ex="eqabs"><h3>Résoudre avec une droite graduée</h3><p>Équations et inéquations de la forme $|x-c|$ comparé à $r$.</p></section>
+<section class="card" data-ex="lire"><h3>Lire une droite graduée</h3><p>Écris l'ensemble représenté avec une inégalité et une valeur absolue.</p></section>
+</div></div></section>
+
+<!-- ===================== BILAN ===================== -->
+<section class="part band" id="bilan" data-chap="1" style="padding-top:0"><div class="wrap">
+<div class="parthead"><h2>Bilan de synthèse</h2><div class="jump"><button data-go="b-pb">Problèmes</button><button data-go="b-qcm">QCM aléatoire</button></div></div>
+<p style="max-width:62ch">Ces exercices mélangent les trois parties du chapitre. Essaie de les faire sans relire la leçon, puis compare avec la correction.</p>
+<h3 class="sub" id="b-pb">Problèmes corrigés</h3>
+<div class="ex"><h3>Exercice 1 · Trouver un nombre</h3><ol>
+<li>Donner tous les entiers relatifs compris entre $-\sqrt{7}$ et $\sqrt{2}$.</li><li>Donner un nombre rationnel non décimal compris entre $2$ et $3$.</li><li>Donner un nombre irrationnel compris entre $4$ et $5$.</li></ol>
+<details><summary>Voir la correction</summary><div class="sol">
+<p>1. $-\sqrt{7}\approx-2{,}65$ et $\sqrt{2}\approx1{,}41$. Les entiers entre les deux sont $-2$, $-1$, $0$ et $1$.</p>
+<p>2. Par exemple $\dfrac{7}{3}=2{,}333\ldots$ : le dénominateur $3$ empêche l'écriture décimale de s'arrêter.</p>
+<p>3. Par exemple $\sqrt{20}$ : $4^2=16<20<25=5^2$, donc $4<\sqrt{20}<5$, et $20$ n'est pas un carré parfait.</p></div></details></div>
+<div class="ex"><h3>Exercice 2 · Racines irrationnelles</h3>
+<p class="stmt">Donner la liste des entiers $n$ de l'intervalle $[0\,;12]$ tels que $\sqrt{n}$ est irrationnel.</p>
+<details><summary>Voir la correction</summary><div class="sol">
+<p>Les carrés parfaits de $[0\,;12]$ sont $0$, $1$, $4$ et $9$ : leurs racines valent $0$, $1$, $2$ et $3$, des entiers.</p>
+<p>Pour tous les autres, $\sqrt{n}$ est irrationnel : $n\in\{2\,;3\,;5\,;6\,;7\,;8\,;10\,;11\,;12\}$.</p></div></details></div>
+<div class="ex"><h3>Exercice 3 · Une fraction qui change de famille</h3>
+<p class="stmt">$n$ est un entier de $[0\,;10]$. Trouver, quand c'est possible, une valeur de $n$ telle que $\dfrac{n}{12}$ soit :</p>
+<ol><li>un entier naturel ;</li><li>un décimal qui n'est pas entier ;</li><li>un rationnel non décimal ;</li><li>un irrationnel.</li></ol>
+<details><summary>Voir la correction</summary><div class="sol">
+<p>1. $n=0$ : $\dfrac{0}{12}=0\in\mathbb{N}$. C'est la seule valeur, car $12>10$.</p>
+<p>2. $n=3$ : $\dfrac{3}{12}=\dfrac{1}{4}=0{,}25$. ($n=6$ et $n=9$ conviennent aussi.)</p>
+<p>3. $n=1$ : $\dfrac{1}{12}=0{,}08333\ldots$, car $12=2^2\times3$ contient le facteur $3$.</p>
+<p>4. Impossible : $\dfrac{n}{12}$ est un quotient de deux entiers, c'est toujours un rationnel.</p></div></details></div>
+<div class="ex"><h3>Exercice 4 · Valeurs absolues et intervalles</h3><ol>
+<li>Écrire sous forme d'intervalle l'ensemble des $x$ tels que $|x-2|\leq3$.</li><li>Même question avec $|x+1|<4$.</li><li>Déterminer l'intersection et la réunion de ces deux intervalles.</li></ol>
+<details><summary>Voir la correction</summary><div class="sol">
+<p>1. Réels à au plus $3$ de $2$ : de $-1$ à $5$, bornes incluses. $I=[-1\,;5]$.</p>
+<p>2. $|x+1|=|x-(-1)|$ : réels à moins de $4$ de $-1$, de $-5$ à $3$ exclus. $J=]-5\,;3[$.</p><div class="ax" data-static="b1"></div>
+<p>3. $I\cap J=[-1\,;3[$ et $I\cup J=]-5\,;5]$.</p></div></details></div>
+<div class="ex"><h3>Exercice 5 · Encadrer grâce à une valeur absolue</h3>
+<p class="stmt">On sait que $|\sqrt{200}-14{,}1|\leq0{,}05$. En déduire un encadrement de $\sqrt{200}$.</p>
+<details><summary>Voir la correction</summary><div class="sol">
+<p>La distance entre $\sqrt{200}$ et $14{,}1$ est au plus $0{,}05$. Donc $\sqrt{200}$ est entre $14{,}1-0{,}05$ et $14{,}1+0{,}05$ :</p>
+<p class="ccl" style="color:var(--red)">$14{,}05\leq\sqrt{200}\leq14{,}15$.</p><p>Vérification : la calculatrice donne $\sqrt{200}\approx14{,}142$.</p></div></details></div>
+<div class="ex"><h3>Exercice 6 · L'approximation d'Archimède</h3>
+<p class="stmt">Au III<sup>e</sup> siècle avant notre ère, Archimède a montré que $\pi$ est proche de $\dfrac{22}{7}$.</p><ol>
+<li>Donner un encadrement à $10^{-4}$ près de $\dfrac{22}{7}$, puis de $\pi$.</li><li>En déduire un nombre $e$ tel que $\left|\pi-\dfrac{22}{7}\right|\leq e$.</li></ol>
+<details><summary>Voir la correction</summary><div class="sol">
+<p>1. $\dfrac{22}{7}\approx3{,}142857\ldots$ donc $3{,}1428<\dfrac{22}{7}<3{,}1429$. Et $\pi\approx3{,}141592\ldots$ donc $3{,}1415<\pi<3{,}1416$.</p>
+<p>2. Les deux nombres sont dans l'intervalle $[3{,}1415\,;3{,}1429]$, de longueur $3{,}1429-3{,}1415=0{,}0014$. Leur distance est donc au plus $0{,}0014$ :</p>
+<p class="ccl" style="color:var(--red)">$\left|\pi-\dfrac{22}{7}\right|\leq0{,}0014$.</p></div></details></div>
+
+<h3 class="sub" id="b-qcm">QCM aléatoire</h3>
+<div class="cards">
+<section class="card" data-ex="qcm"><h3>Bilan flash</h3><p>Huit questions sur tout le chapitre, une seule bonne réponse par question. Une erreur, et la correction s'ouvre.</p></section>
+</div></div></section>

@@ -1,0 +1,194 @@
+<!-- ===================== CHAPITRE 2 : HERO ===================== -->
+<header class="hero band" data-chap="2"><div class="wrap">
+<div class="chsw"></div>
+<p class="kick">Seconde · Chapitre 2 · Nombres et calculs</p><h1>Nombres entiers</h1>
+<p class="lead">Multiples et diviseurs, nombres pairs et impairs, nombres premiers : les outils pour démontrer une propriété sur les entiers et simplifier une fraction jusqu'au bout.</p>
+<div class="tiles">
+<a class="tile" href="#multiples"><span class="glyph">a=kb</span><span><b>1. Multiples et diviseurs</b><small>Définitions, liste des diviseurs, démonstrations</small></span></a>
+<a class="tile" href="#parite"><span class="glyph">2k+1</span><span><b>2. Pairs et impairs</b><small>Écritures 2k et 2k+1, règles de calcul</small></span></a>
+<a class="tile" href="#premiers"><span class="glyph">p</span><span><b>3. Nombres premiers</b><small>Tester, décomposer, rendre irréductible</small></span></a>
+<a class="tile" href="#bilan-entiers"><span class="glyph">✓</span><span><b>Bilan de synthèse</b><small>Problèmes mêlés et QCM aléatoire</small></span></a>
+</div></div></header>
+
+<!-- ===================== CH2 PARTIE 1 ===================== -->
+<section class="part band" id="multiples" data-chap="2" style="padding-top:0"><div class="wrap">
+<div class="parthead"><h2>1. Multiples et diviseurs</h2><div class="jump"><button data-go="m-lecon">Leçon</button><button data-go="m-types">Exercices-types</button><button data-go="m-train">S'entraîner</button></div></div>
+<h3 class="sub" id="m-lecon">La leçon</h3>
+<div class="lesson">
+<article class="def"><div class="sym">×</div><div><h3>Multiple, diviseur</h3>
+<p>$a$ et $b$ sont deux entiers naturels. $a$ est un <b>multiple</b> de $b$ s'il existe un entier $k$ tel que $a=k\times b$.</p>
+<p>On dit alors aussi que $b$ est un <b>diviseur</b> de $a$, que $b$ <b>divise</b> $a$, ou que $a$ est <b>divisible</b> par $b$ : ces quatre phrases disent la même chose.</p>
+<ul><li>$42=6\times7$ : $42$ est un multiple de $7$, et $7$ divise $42$.</li>
+<li>$50$ n'est pas un multiple de $6$ : $6\times8=48$ et $6\times9=54$, aucun entier $k$ ne donne $50$.</li>
+<li>$0$ est un multiple de tous les entiers ($0=0\times b$), et $1$ divise tous les entiers.</li></ul></div></article>
+<article class="def"><div class="sym">+</div><div><h3>Somme de deux multiples</h3>
+<p>Si deux nombres sont des multiples de $a$, leur somme est encore un multiple de $a$.</p>
+<div class="key"><span class="hand">Pourquoi ?</span><br>Si $x=k\times a$ et $y=k'\times a$, alors $x+y=k\times a+k'\times a=(k+k')\times a$, et $k+k'$ est un entier.</div>
+<ul><li>$1\,236=1\,200+36=12\times100+12\times3$, donc $1\,236$ est un multiple de $12$.</li></ul></div></article>
+<div class="method"><h3>Méthode : trouver tous les diviseurs d'un nombre</h3>
+<ol><li>Chercher les produits de deux entiers égaux au nombre, en essayant $1$, $2$, $3$… dans l'ordre.</li>
+<li>S'arrêter quand les deux facteurs se rejoignent : ensuite, on retrouverait les mêmes paires.</li>
+<li>Exemple avec $36$ : $1\times36$, $2\times18$, $3\times12$, $4\times9$, $6\times6$. Les diviseurs de $36$ sont $1, 2, 3, 4, 6, 9, 12, 18, 36$.</li></ol></div>
+</div>
+<h3 class="sub" id="m-types">Exercices-types corrigés</h3>
+<div class="ex"><h3>Exercice-type 1 · Vrai ou faux</h3>
+<ol><li>$72$ est un multiple de $8$.</li><li>$9$ est un diviseur de $84$.</li><li>$13$ divise $91$.</li><li>$56$ est divisible par $6$.</li></ol>
+<details><summary>Voir la correction</summary><div class="sol">
+<p>1. VRAI : $72=9\times8$, avec $k=9$ entier.</p>
+<p>2. FAUX : $9\times9=81$ et $9\times10=90$. $84$ est entre les deux, donc aucun entier $k$ ne vérifie $84=k\times9$.</p>
+<p>3. VRAI : $91=7\times13$. Attention, $91$ n'a pourtant l'air divisible par rien !</p>
+<p>4. FAUX : $6\times9=54$ et $6\times10=60$, donc $56$ n'est pas un multiple de $6$.</p></div></details></div>
+<div class="ex"><h3>Exercice-type 2 · Une démonstration</h3>
+<p class="stmt">Montrer que la somme de cinq entiers consécutifs est toujours un multiple de $5$.</p>
+<details><summary>Voir la correction</summary><div class="sol">
+<p>Cinq entiers consécutifs s'écrivent $n$, $n+1$, $n+2$, $n+3$ et $n+4$, où $n$ est un entier.</p>
+<p>Leur somme vaut $S=5n+(1+2+3+4)=5n+10=5(n+2)$.</p>
+<p>$S=5\times k$ avec $k=n+2$ entier : $S$ est un multiple de $5$.</p></div></details></div>
+<h3 class="sub" id="m-train">S'entraîner</h3>
+<div class="cards">
+<section class="card" data-ex="mdvf"><h3>Vrai ou faux ?</h3><p>Multiple, diviseur, divise, divisible : à toi de trancher.</p></section>
+<section class="card" data-ex="divs"><h3>Listes de diviseurs et de multiples</h3><p>Écris la liste complète, puis compare avec la correction.</p></section>
+<section class="card" data-ex="demo"><h3>Démontrer qu'un nombre est un multiple</h3><p>Écris le nombre sous la forme $k\times b$ avec $k$ entier.</p></section>
+</div></div></section>
+
+<!-- ===================== CH2 PARTIE 2 ===================== -->
+<section class="part band" id="parite" data-chap="2" style="padding-top:0"><div class="wrap">
+<div class="parthead"><h2>2. Pairs et impairs</h2><div class="jump"><button data-go="p-lecon">Leçon</button><button data-go="p-types">Exercices-types</button><button data-go="p-train">S'entraîner</button></div></div>
+<h3 class="sub" id="p-lecon">La leçon</h3>
+<div class="lesson">
+<article class="def"><div class="sym">2k</div><div><h3>Nombres pairs et impairs</h3>
+<p>Un nombre <b>pair</b> est un multiple de $2$ : il s'écrit $2k$ avec $k$ entier. Un nombre <b>impair</b> est un entier qui n'est pas pair : il s'écrit $2k+1$ avec $k$ entier.</p>
+<ul><li>$46=2\times23$ est pair. $\;63=2\times31+1$ est impair.</li>
+<li>$0=2\times0$ est pair : c'est un piège classique.</li>
+<li>Pour un nombre écrit en chiffres, seul le chiffre des unités compte : pair s'il vaut $0, 2, 4, 6$ ou $8$.</li></ul></div></article>
+<article class="def"><div class="sym">±</div><div><h3>Règles de calcul</h3>
+<div class="scroll"><table class="rules"><tbody>
+<tr><td>pair + pair</td><td>pair</td><td>pair × n'importe quel entier</td><td>pair</td></tr>
+<tr><td>pair + impair</td><td>impair</td><td>impair × impair</td><td>impair</td></tr>
+<tr><td>impair + impair</td><td>pair</td><td>carré d'un impair</td><td>impair</td></tr></tbody></table></div>
+<div class="key"><span class="hand">Preuve d'une règle</span><br>Le carré d'un impair : $(2k+1)^2=4k^2+4k+1=2(2k^2+2k)+1$, de la forme $2k'+1$ avec $k'=2k^2+2k$ entier. Il est donc impair.</div></div></article>
+<article class="def"><div class="sym">n(n+1)</div><div><h3>Deux entiers consécutifs</h3>
+<p>Parmi deux entiers qui se suivent, l'un est pair. Leur produit $n(n+1)$ est donc toujours pair.</p></div></article>
+</div>
+<h3 class="sub" id="p-types">Exercices-types corrigés</h3>
+<div class="ex"><h3>Exercice-type 1 · Parité d'un grand nombre</h3>
+<p class="stmt">Quelle est la parité de $3\,847^2+5$ ?</p>
+<details><summary>Voir la correction</summary><div class="sol">
+<p>$3\,847$ se termine par $7$ : il est impair.</p>
+<p>$3\,847^2=3\,847\times3\,847$ est impair, car impair × impair donne impair.</p>
+<p>$3\,847^2+5$ est pair, car impair + impair donne pair.</p></div></details></div>
+<div class="ex"><h3>Exercice-type 2 · Avec des lettres</h3>
+<p class="stmt">$k$ est un entier. Montrer que $6k+9$ est impair, puis que $k^2+k$ est pair.</p>
+<details><summary>Voir la correction</summary><div class="sol">
+<p>$6k+9=6k+8+1=2(3k+4)+1$ : c'est la forme $2k'+1$ avec $k'=3k+4$ entier, donc $6k+9$ est impair.</p>
+<p>$k^2+k=k(k+1)$ est le produit de deux entiers consécutifs : l'un des deux est pair, donc le produit est pair.</p></div></details></div>
+<h3 class="sub" id="p-train">S'entraîner</h3>
+<div class="cards">
+<section class="card" data-ex="pargrand"><h3>Parité de grands nombres</h3><p>Pas besoin de calculer : regarde le chiffre des unités et applique les règles.</p></section>
+<section class="card" data-ex="park"><h3>Expressions avec $k$</h3><p>$k$ est un entier quelconque. L'expression est-elle toujours paire, toujours impaire, ou cela dépend-il de $k$ ?</p></section>
+<section class="card" data-ex="parn"><h3>Si $n$ est pair, si $n$ est impair</h3><p>Trouve la parité de l'expression dans le cas indiqué.</p></section>
+</div></div></section>
+
+<!-- ===================== CH2 PARTIE 3 ===================== -->
+<section class="part band" id="premiers" data-chap="2" style="padding-top:0"><div class="wrap">
+<div class="parthead"><h2>3. Nombres premiers</h2><div class="jump"><button data-go="n-lecon">Leçon</button><button data-go="n-types">Exercices-types</button><button data-go="n-train">S'entraîner</button></div></div>
+<h3 class="sub" id="n-lecon">La leçon</h3>
+<div class="lesson">
+<article class="def"><div class="sym">p</div><div><h3>Nombre premier</h3>
+<p>Un entier naturel est <b>premier</b> s'il a exactement deux diviseurs : $1$ et lui-même.</p>
+<ul><li>Les nombres premiers inférieurs à 50 : 2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47. La liste ne s'arrête jamais.</li>
+<li>$1$ n'est pas premier : il n'a qu'un seul diviseur. $\;2$ est le seul nombre premier pair.</li></ul></div></article>
+<article class="def"><div class="sym">÷</div><div><h3>Critères de divisibilité</h3>
+<div class="scroll"><table class="rules crit"><tbody>
+<tr><td>par $2$</td><td>le chiffre des unités est $0, 2, 4, 6$ ou $8$</td></tr>
+<tr><td>par $3$</td><td>la somme des chiffres est un multiple de $3$</td></tr>
+<tr><td>par $4$</td><td>le nombre formé par les deux derniers chiffres est un multiple de $4$</td></tr>
+<tr><td>par $5$</td><td>le chiffre des unités est $0$ ou $5$</td></tr>
+<tr><td>par $9$</td><td>la somme des chiffres est un multiple de $9$</td></tr>
+<tr><td>par $10$</td><td>le chiffre des unités est $0$</td></tr></tbody></table></div></div></article>
+<div class="method"><h3>Méthode : savoir si un nombre $n$ est premier</h3>
+<ol><li>Calculer $\sqrt{n}$ à la calculatrice.</li>
+<li>Tester la division de $n$ par les nombres <b>premiers</b> inférieurs ou égaux à $\sqrt{n}$ : inutile de tester $4$, $6$ ou $9$, déjà couverts par $2$ et $3$.</li>
+<li>Si aucun ne divise $n$, alors $n$ est premier. En effet, si $n=a\times b$ avec $a\leq b$, alors $a\times a\leq n$, donc le plus petit facteur $a$ est au plus $\sqrt{n}$.</li></ol></div>
+<article class="def"><div class="sym">∏</div><div><h3>Décomposition en facteurs premiers</h3>
+<p>Tout entier supérieur ou égal à $2$ s'écrit comme un produit de nombres premiers, et cette écriture est unique à l'ordre près des facteurs.</p>
+<ul><li>$360=2\times2\times2\times3\times3\times5=2^3\times3^2\times5$.</li><li>On l'obtient en divisant successivement par $2$, puis $3$, puis $5$… tant que c'est possible.</li></ul></div></article>
+<article class="def"><div class="sym">a/b</div><div><h3>Fraction irréductible</h3>
+<p>Une fraction est <b>irréductible</b> quand son numérateur et son dénominateur n'ont aucun diviseur commun autre que $1$.</p>
+<ul><li>Pour la rendre irréductible : décomposer le numérateur et le dénominateur, puis barrer les facteurs communs.</li>
+<li>$\dfrac{84}{90}=\dfrac{\cancel{2}\times2\times\cancel{3}\times7}{\cancel{2}\times\cancel{3}\times3\times5}=\dfrac{14}{15}$.</li></ul></div></article>
+</div>
+<h3 class="sub" id="n-types">Exercices-types corrigés</h3>
+<div class="ex"><h3>Exercice-type 1 · Premier ou pas ?</h3>
+<p class="stmt">Les nombres $113$ et $91$ sont-ils premiers ?</p>
+<details><summary>Voir la correction</summary><div class="sol">
+<p>$\sqrt{113}\approx10{,}6$ : on teste les nombres premiers $2$, $3$, $5$ et $7$.</p>
+<p>$113$ est impair ; $1+1+3=5$ n'est pas un multiple de $3$ ; il ne se termine ni par $0$ ni par $5$ ; $113=7\times16+1$. Aucun ne divise $113$ : <b>$113$ est premier</b>.</p>
+<p>$\sqrt{91}\approx9{,}5$ : on teste $2$, $3$, $5$, $7$. Or $91=7\times13$ : <b>$91$ n'est pas premier</b>.</p></div></details></div>
+<div class="ex"><h3>Exercice-type 2 · Décomposer pour simplifier</h3>
+<p class="stmt">Décomposer $252$ et $330$ en produits de facteurs premiers, puis rendre irréductible $\dfrac{252}{330}$.</p>
+<details><summary>Voir la correction</summary><div class="sol">
+<div class="ladders" data-ladders="252,330"></div>
+<p>$252=2^2\times3^2\times7$ et $330=2\times3\times5\times11$.</p>
+<p>$\dfrac{252}{330}=\dfrac{\cancel{2}\times2\times\cancel{3}\times3\times7}{\cancel{2}\times\cancel{3}\times5\times11}=\dfrac{2\times3\times7}{5\times11}=\dfrac{42}{55}$.</p>
+<p>$42=2\times3\times7$ et $55=5\times11$ n'ont aucun facteur commun : la fraction est irréductible.</p></div></details></div>
+<h3 class="sub" id="n-train">S'entraîner</h3>
+<div class="cards">
+<section class="card" data-ex="prem"><h3>Premier ou pas premier ?</h3><p>Attention aux pièges comme $91$ ou $221$, qui n'ont l'air divisibles par rien.</p></section>
+<section class="card" data-ex="decomp"><h3>Décomposer en facteurs premiers</h3><p>Divise successivement par les nombres premiers, du plus petit au plus grand.</p></section>
+<section class="card" data-ex="frac"><h3>Rendre une fraction irréductible</h3><p>Décompose, barre les facteurs communs, conclus.</p></section>
+</div></div></section>
+
+<!-- ===================== CH2 BILAN ===================== -->
+<section class="part band" id="bilan-entiers" data-chap="2" style="padding-top:0"><div class="wrap">
+<div class="parthead"><h2>Bilan de synthèse</h2><div class="jump"><button data-go="q-pb">Problèmes</button><button data-go="q-qcm">QCM aléatoire</button></div></div>
+<p style="max-width:62ch">Ces exercices mélangent les trois parties du chapitre. Cherche d'abord seul, puis compare avec la correction.</p>
+<h3 class="sub" id="q-pb">Problèmes corrigés</h3>
+<div class="ex"><h3>Exercice 1 · Vrai ou faux</h3><ol>
+<li>Tout multiple de $6$ est un multiple de $3$.</li><li>Tout multiple de $3$ est un multiple de $6$.</li><li>Si un entier est divisible par $4$ et par $6$, alors il est divisible par $24$.</li><li>La somme de deux nombres impairs est impaire.</li></ol>
+<details><summary>Voir la correction</summary><div class="sol">
+<p>1. VRAI : si $n=6k$, alors $n=3\times(2k)$ avec $2k$ entier.</p>
+<p>2. FAUX : $9$ est un multiple de $3$, mais pas de $6$. Un seul contre-exemple suffit.</p>
+<p>3. FAUX : $12$ est divisible par $4$ et par $6$, mais pas par $24$.</p>
+<p>4. FAUX : $3+5=8$ est pair. Plus généralement, $(2k+1)+(2k'+1)=2(k+k'+1)$.</p></div></details></div>
+<div class="ex"><h3>Exercice 2 · Le plus petit nombre qui convient</h3><ol>
+<li>Quel est le plus petit entier non nul divisible à la fois par $2$, $3$, $4$, $5$ et $6$ ?</li>
+<li>Quel est le plus petit entier supérieur à $1$ qui laisse un reste de $1$ quand on le divise par $2$, $3$, $4$, $5$ ou $6$ ? Est-il premier ?</li></ol>
+<details><summary>Voir la correction</summary><div class="sol">
+<p>1. Il doit contenir $2^2$ (pour $4$), $3$ et $5$ dans sa décomposition, et cela suffit pour $2$ et $6$. Le plus petit est $2^2\times3\times5=60$.</p>
+<p>2. Si $n-1$ est divisible par $2, 3, 4, 5, 6$, alors $n-1=60$ au minimum, donc $n=61$. $\sqrt{61}\approx7{,}8$ et ni $2$, ni $3$, ni $5$, ni $7$ ne divisent $61$ : il est premier.</p></div></details></div>
+<div class="ex"><h3>Exercice 3 · Une suite de démonstrations</h3><ol>
+<li>Montrer que, pour tout entier $n$, $n^2+n$ est pair.</li><li>En déduire que $n^2+n+1$ n'est jamais divisible par $2$.</li><li>$n^2+n+1$ peut-il être divisible par $4$ ?</li></ol>
+<details><summary>Voir la correction</summary><div class="sol">
+<p>1. $n^2+n=n(n+1)$, produit de deux entiers consécutifs, est pair.</p>
+<p>2. $n^2+n+1$ = pair + $1$, donc il est impair : il n'est pas divisible par $2$.</p>
+<p>3. Non : un multiple de $4$ s'écrit $4k=2\times(2k)$, il est pair. Or $n^2+n+1$ est toujours impair.</p></div></details></div>
+<div class="ex"><h3>Exercice 4 · Multiples de 5</h3>
+<p class="stmt">$m$ et $n$ sont deux entiers multiples de $5$. Montrer que $m+n$ est un multiple de $5$, puis que $m\times n$ est un multiple de $25$.</p>
+<details><summary>Voir la correction</summary><div class="sol">
+<p>On écrit $m=5a$ et $n=5b$ avec $a$ et $b$ entiers.</p>
+<p>$m+n=5a+5b=5(a+b)$, avec $a+b$ entier : c'est un multiple de $5$.</p>
+<p>$m\times n=5a\times5b=25\times(ab)$, avec $ab$ entier : c'est un multiple de $25$.</p></div></details></div>
+<div class="ex"><h3>Exercice 5 · Quand $n^2-1$ est-il premier ?</h3>
+<p class="stmt">$n$ est un entier naturel. On admet que $n^2-1=(n-1)(n+1)$. Pour quelles valeurs de $n$ le nombre $n^2-1$ est-il premier ?</p>
+<details><summary>Voir la correction</summary><div class="sol">
+<p>Si $n=0$ ou $n=1$, $n^2-1$ vaut $-1$ ou $0$ : pas premier.</p>
+<p>Si $n=2$ : $n^2-1=3$, qui est premier.</p>
+<p>Si $n\geq3$ : $n-1\geq2$ et $n+1\geq4$. $n^2-1$ est le produit de deux entiers supérieurs ou égaux à $2$, il a donc un diviseur autre que $1$ et lui-même : pas premier.</p>
+<p class="ccl" style="color:var(--red)">Seul $n=2$ convient.</p></div></details></div>
+<div class="ex"><h3>Exercice 6 · Le cadenas à l'envers</h3>
+<p class="stmt">Le code d'un cadenas est un nombre premier à deux chiffres qui reste premier quand on inverse ses deux chiffres ($13$ et $31$ conviennent, par exemple). Trouver tous les codes possibles.</p>
+<details><summary>Voir la correction</summary><div class="sol">
+<p>Les deux chiffres doivent être impairs et différents de $5$ : sinon, l'un des deux nombres serait pair ou multiple de $5$. Il reste les chiffres $1, 3, 7, 9$.</p>
+<p>On teste les nombres premiers formés avec ces chiffres : $11, 13, 17, 19, 31, 37, 71, 73, 79, 97$. Seul $19$ échoue, car $91=7\times13$.</p>
+<p class="ccl" style="color:var(--red)">Codes possibles : $11, 13, 17, 31, 37, 71, 73, 79, 97$.</p></div></details></div>
+<div class="ex"><h3>Exercice 7 · Un produit de fractions</h3>
+<p class="stmt">Écrire sous forme de fraction irréductible $\dfrac{14}{15}\times\dfrac{25}{42}\times\dfrac{9}{10}$.</p>
+<details><summary>Voir la correction</summary><div class="sol">
+<p>On décompose chaque nombre avant de multiplier : $\dfrac{2\times7}{3\times5}\times\dfrac{5\times5}{2\times3\times7}\times\dfrac{3\times3}{2\times5}$.</p>
+<p>Au numérateur : $2\times3^2\times5^2\times7$. Au dénominateur : $2^2\times3^2\times5^2\times7$.</p>
+<p>Tout se simplifie sauf un $2$ au dénominateur : le résultat est $\dfrac{1}{2}$.</p></div></details></div>
+<h3 class="sub" id="q-qcm">QCM aléatoire</h3>
+<div class="cards">
+<section class="card" data-ex="qcm2"><h3>Bilan flash</h3><p>Huit questions sur tout le chapitre. Une erreur, et la correction s'ouvre.</p></section>
+</div></div></section>

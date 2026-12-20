@@ -1,0 +1,167 @@
+<!-- ===================== CHAPITRE 3 : HERO ===================== -->
+<header class="hero band" data-chap="3"><div class="wrap">
+<div class="chsw"></div>
+<p class="kick">Seconde · Chapitre 3 · Nombres et calculs</p><h1>Calcul littéral</h1>
+<p class="lead">Développer pour transformer un produit en somme, factoriser pour faire l'inverse, et reconnaître les trois identités remarquables qui font gagner du temps dans les deux sens.</p>
+<div class="tiles">
+<a class="tile" href="#developper"><span class="glyph">a(b+c)</span><span><b>1. Développer</b><small>Distributivité simple et double, méthode du tableau</small></span></a>
+<a class="tile" href="#factoriser"><span class="glyph">k(…)</span><span><b>2. Factoriser</b><small>Facteur commun, le « 1 caché »</small></span></a>
+<a class="tile" href="#identites"><span class="glyph">(a+b)²</span><span><b>3. Identités remarquables</b><small>Développer, factoriser, calcul mental</small></span></a>
+<a class="tile" href="#bilan-calcul"><span class="glyph">✓</span><span><b>Bilan de synthèse</b><small>Problèmes mêlés et QCM aléatoire</small></span></a>
+</div></div></header>
+
+<!-- ===================== CH3 PARTIE 1 ===================== -->
+<section class="part band" id="developper" data-chap="3" style="padding-top:0"><div class="wrap">
+<div class="parthead"><h2>1. Développer</h2><div class="jump"><button data-go="d-lecon">Leçon</button><button data-go="d-types">Exercices-types</button><button data-go="d-train">S'entraîner</button></div></div>
+<h3 class="sub" id="d-lecon">La leçon</h3>
+<div class="lesson">
+<article class="def"><div class="sym">→</div><div><h3>Développer, c'est quoi ?</h3>
+<p><b>Développer</b> une expression, c'est transformer un produit en une somme. On dit aussi « supprimer les parenthèses ».</p>
+<div class="key">Distributivité simple : $\;k(a+b)=k\times a+k\times b$.</div>
+<ul><li>$7(x+3)=7x+21$.</li><li>$-4(2x-5)=-8x+20$ : le facteur $-4$ multiplie aussi le $-5$, et $(-4)\times(-5)=+20$.</li>
+<li>$-(x-6)=-x+6$ : un signe $-$ devant une parenthèse change tous les signes à l'intérieur.</li></ul></div></article>
+<article class="def"><div class="sym">⊞</div><div><h3>Double distributivité et méthode du tableau</h3>
+<div class="key">$(a+b)(c+d)=ac+ad+bc+bd$ : chaque terme du premier facteur multiplie chaque terme du second. Il y a toujours <b>quatre</b> produits.</div>
+<p>Pour n'en oublier aucun, on peut ranger les produits dans un tableau. Exemple avec $(3x+2)(x-4)$ :</p>
+<div class="scroll"><table class="grid3"><tbody><tr><th>×</th><th>$x$</th><th>$-4$</th></tr><tr><th>$3x$</th><td>$3x^2$</td><td>$-12x$</td></tr><tr><th>$2$</th><td>$2x$</td><td>$-8$</td></tr></tbody></table></div>
+<p>On additionne les quatre cases : $(3x+2)(x-4)=3x^2-12x+2x-8=3x^2-10x-8$.</p></div></article>
+<article class="def"><div class="sym">▶</div><div><h3>Animation : développer pas à pas</h3>
+<p>Choisis le type de développement, puis avance étape par étape (ou lance la lecture automatique). Chaque flèche relie deux termes qui se multiplient.</p>
+<div class="adv" id="adv"></div></div></article>
+<div class="method"><h3>Astuce : vérifier un développement avec $x=1$</h3>
+<p style="margin:8px 0 0">Remplace $x$ par $1$ des deux côtés. Avec l'exemple ci-dessus : à gauche $(3+2)(1-4)=5\times(-3)=-15$ ; à droite $3-10-8=-15$. Les deux valeurs sont égales, le calcul est cohérent. Si elles sont différentes, il y a forcément une erreur.</p></div>
+</div>
+<h3 class="sub" id="d-types">Exercices-types corrigés</h3>
+<div class="ex"><h3>Exercice-type 1 · Distributivité simple</h3>
+<p class="stmt">Développer $A=5(2x-3)$, $\;B=-3x(x+4)$, $\;C=-(6-x)$.</p>
+<details><summary>Voir la correction</summary><div class="sol">
+<p>$A=5\times2x+5\times(-3)=10x-15$.</p>
+<p>$B=(-3x)\times x+(-3x)\times4=-3x^2-12x$.</p>
+<p>$C=-6+x$ : le signe $-$ change les deux signes de la parenthèse.</p></div></details></div>
+<div class="ex"><h3>Exercice-type 2 · Double distributivité</h3>
+<p class="stmt">Développer et réduire $D=(x+2)(3x-5)$ et $E=(4-x)(2x+1)$.</p>
+<details><summary>Voir la correction</summary><div class="sol">
+<p>$D=x\times3x+x\times(-5)+2\times3x+2\times(-5)=3x^2-5x+6x-10=3x^2+x-10$.</p>
+<p>$E=4\times2x+4\times1+(-x)\times2x+(-x)\times1=8x+4-2x^2-x=-2x^2+7x+4$.</p>
+<p>Vérification avec $x=1$ pour $E$ : $(4-1)(2+1)=9$ et $-2+7+4=9$. ✓</p></div></details></div>
+<h3 class="sub" id="d-train">S'entraîner</h3>
+<div class="cards">
+<section class="card" data-ex="dev1"><h3>Distributivité simple</h3><p>Développe chaque expression.</p></section>
+<section class="card" data-ex="dev2"><h3>Double distributivité</h3><p>Développe et réduis. La correction montre le tableau des quatre produits.</p></section>
+<section class="card" data-ex="erreur"><h3>Trouve l'erreur</h3><p>Un élève a développé. A-t-il juste ? Teste avec une valeur de $x$ avant de répondre.</p></section>
+</div></div></section>
+
+<!-- ===================== CH3 PARTIE 2 ===================== -->
+<section class="part band" id="factoriser" data-chap="3" style="padding-top:0"><div class="wrap">
+<div class="parthead"><h2>2. Factoriser</h2><div class="jump"><button data-go="f-lecon">Leçon</button><button data-go="f-types">Exercices-types</button><button data-go="f-train">S'entraîner</button></div></div>
+<h3 class="sub" id="f-lecon">La leçon</h3>
+<div class="lesson">
+<article class="def"><div class="sym">←</div><div><h3>Factoriser, c'est quoi ?</h3>
+<p><b>Factoriser</b>, c'est transformer une somme en un produit : c'est le chemin inverse du développement. On utilise $k\times a+k\times b=k(a+b)$ en repérant le <b>facteur commun</b> $k$.</p>
+<ul><li>$12x+18=6\times2x+6\times3=6(2x+3)$.</li><li>$5x^2-3x=x\times5x-x\times3=x(5x-3)$.</li>
+<li>Le facteur commun peut être une parenthèse entière : $(x+2)(3x-1)+(x+2)(x+5)=(x+2)\big[(3x-1)+(x+5)\big]=(x+2)(4x+4)$.</li></ul></div></article>
+<article class="def"><div class="sym">▶</div><div><h3>Animation : factoriser pas à pas</h3>
+<p>Factoriser, c'est le chemin inverse : on repère ce qui est commun aux deux termes, puis on le « sort » devant une parenthèse.</p>
+<div class="adv" id="afac"></div></div></article>
+<article class="def"><div class="sym">?</div><div><h3>Factorisée ou pas : la dernière opération</h3>
+<p>Imagine que tu calcules l'expression pour une valeur de $x$. Si la <b>dernière</b> opération est une multiplication, l'expression est factorisée. Si c'est une addition ou une soustraction, elle ne l'est pas.</p>
+<ul><li>$(x-1)(2x+3)$ : on finit par multiplier les deux parenthèses, elle est factorisée.</li>
+<li>$(x-1)(2x+3)+4$ : on finit par ajouter $4$, elle n'est pas factorisée.</li></ul></div></article>
+<div class="method"><h3>Deux pièges classiques</h3>
+<ol><li><b>Le « 1 caché »</b> : $(x+5)(2x+1)+(x+5)=(x+5)(2x+1)+(x+5)\times1=(x+5)(2x+2)$. Sans le $1$, on perdrait un terme.</li>
+<li><b>Le signe moins</b> : $(2x-1)(x+4)-(2x-1)(3x-2)=(2x-1)\big[(x+4)-(3x-2)\big]=(2x-1)(x+4-3x+2)=(2x-1)(-2x+6)$. Le $-$ change les signes de toute la seconde parenthèse.</li></ol></div>
+</div>
+<h3 class="sub" id="f-types">Exercices-types corrigés</h3>
+<div class="ex"><h3>Exercice-type 1 · Facteur commun simple</h3>
+<p class="stmt">Factoriser $A=15x-10$ et $B=7x^2+x$.</p>
+<details><summary>Voir la correction</summary><div class="sol">
+<p>$A=5\times3x-5\times2=5(3x-2)$.</p>
+<p>$B=x\times7x+x\times1=x(7x+1)$. Attention, le second terme $x$ vaut $x\times1$ : encore un « 1 caché ».</p></div></details></div>
+<div class="ex"><h3>Exercice-type 2 · Une parenthèse en facteur</h3>
+<p class="stmt">Factoriser et réduire $C=(3x+1)(x-2)+(3x+1)(2x+7)$ et $D=(x-4)^2-(x-4)(2x+1)$.</p>
+<details><summary>Voir la correction</summary><div class="sol">
+<p>$C=(3x+1)\big[(x-2)+(2x+7)\big]=(3x+1)(3x+5)$.</p>
+<p>$D=(x-4)(x-4)-(x-4)(2x+1)=(x-4)\big[(x-4)-(2x+1)\big]=(x-4)(x-4-2x-1)=(x-4)(-x-5)$.</p></div></details></div>
+<h3 class="sub" id="f-train">S'entraîner</h3>
+<div class="cards">
+<section class="card" data-ex="facornot"><h3>Factorisée ou pas ?</h3><p>Cherche la dernière opération.</p></section>
+<section class="card" data-ex="fac1"><h3>Facteur commun simple</h3><p>Un nombre, $x$, ou les deux à la fois.</p></section>
+<section class="card" data-ex="fac2"><h3>Une parenthèse en facteur</h3><p>Repère la parenthèse commune, puis réduis l'intérieur des crochets.</p></section>
+</div></div></section>
+
+<!-- ===================== CH3 PARTIE 3 ===================== -->
+<section class="part band" id="identites" data-chap="3" style="padding-top:0"><div class="wrap">
+<div class="parthead"><h2>3. Identités remarquables</h2><div class="jump"><button data-go="r-lecon">Leçon</button><button data-go="r-types">Exercices-types</button><button data-go="r-train">S'entraîner</button></div></div>
+<h3 class="sub" id="r-lecon">La leçon</h3>
+<div class="lesson">
+<article class="def"><div class="sym">≡</div><div><h3>Les trois identités</h3>
+<div class="scroll"><table class="rules ir"><tbody>
+<tr><td>$(a+b)^2$</td><td>$=a^2+2ab+b^2$</td></tr><tr><td>$(a-b)^2$</td><td>$=a^2-2ab+b^2$</td></tr><tr><td>$(a+b)(a-b)$</td><td>$=a^2-b^2$</td></tr></tbody></table></div>
+<p>De gauche à droite, on <b>développe</b>. De droite à gauche, on <b>factorise</b>.</p>
+<div class="key"><span class="hand">Erreur n°1</span><br>$(a+b)^2\neq a^2+b^2$. Avec $a=3$ et $b=4$ : $(3+4)^2=49$, alors que $3^2+4^2=25$. Il manque le double produit $2ab=24$.</div></div></article>
+<article class="def"><div class="sym">▣</div><div><h3>Animation : voir les identités avec des aires</h3>
+<p>Chaque identité se lit sur un carré découpé. Choisis une identité et avance étape par étape. À la fin, on l'applique à une expression avec des $x$.</p>
+<div class="adv" id="air"></div></div></article>
+<div class="method"><h3>Calcul mental grâce aux identités</h3>
+<ul style="margin:8px 0 0;padding-left:20px"><li>$51^2=(50+1)^2=2\,500+100+1=2\,601$.</li><li>$98^2=(100-2)^2=10\,000-400+4=9\,604$.</li><li>$61\times59=(60+1)(60-1)=3\,600-1=3\,599$.</li></ul></div>
+</div>
+<h3 class="sub" id="r-types">Exercices-types corrigés</h3>
+<div class="ex"><h3>Exercice-type 1 · Développer</h3>
+<p class="stmt">Développer $(x+6)^2$, $\;(2x-3)^2$, $\;(5+x)(5-x)$.</p>
+<details><summary>Voir la correction</summary><div class="sol">
+<p>$(x+6)^2=x^2+2\times x\times6+6^2=x^2+12x+36$.</p>
+<p>$(2x-3)^2=(2x)^2-2\times2x\times3+3^2=4x^2-12x+9$. Attention : $(2x)^2=4x^2$, et non $2x^2$.</p>
+<p>$(5+x)(5-x)=5^2-x^2=25-x^2$.</p></div></details></div>
+<div class="ex"><h3>Exercice-type 2 · Factoriser</h3>
+<p class="stmt">Factoriser $x^2-14x+49$, $\;16x^2-9$, $\;(2x+1)^2-25$.</p>
+<details><summary>Voir la correction</summary><div class="sol">
+<p>$x^2-14x+49=x^2-2\times x\times7+7^2=(x-7)^2$.</p>
+<p>$16x^2-9=(4x)^2-3^2=(4x-3)(4x+3)$.</p>
+<p>$(2x+1)^2-25=(2x+1)^2-5^2=\big[(2x+1)-5\big]\big[(2x+1)+5\big]=(2x-4)(2x+6)$.</p></div></details></div>
+<h3 class="sub" id="r-train">S'entraîner</h3>
+<div class="cards">
+<section class="card" data-ex="devir"><h3>Développer avec les identités</h3><p>Repère $A$ et $B$, puis applique la bonne formule.</p></section>
+<section class="card" data-ex="facir"><h3>Factoriser avec les identités</h3><p>Cherche deux carrés, puis vérifie le double produit.</p></section>
+<section class="card" data-ex="mental"><h3>Calcul mental</h3><p>Écris le nombre sous la forme d'une identité remarquable.</p></section>
+</div></div></section>
+
+<!-- ===================== CH3 BILAN ===================== -->
+<section class="part band" id="bilan-calcul" data-chap="3" style="padding-top:0"><div class="wrap">
+<div class="parthead"><h2>Bilan de synthèse</h2><div class="jump"><button data-go="c-pb">Problèmes</button><button data-go="c-qcm">QCM aléatoire</button></div></div>
+<p style="max-width:62ch">Ces exercices mélangent les trois parties du chapitre. Cherche d'abord seul, puis compare avec la correction.</p>
+<h3 class="sub" id="c-pb">Problèmes corrigés</h3>
+<div class="ex"><h3>Exercice 1 · Développer et réduire</h3>
+<p class="stmt">$A=3x(x-2)-(x+4)(x-1)$ et $B=(2x-5)^2-4(x-1)(x+1)$.</p>
+<details><summary>Voir la correction</summary><div class="sol">
+<p>$A=3x^2-6x-(x^2-x+4x-4)=3x^2-6x-x^2-3x+4=2x^2-9x+4$.</p>
+<p>$B=4x^2-20x+25-4(x^2-1)=4x^2-20x+25-4x^2+4=-20x+29$. Les termes en $x^2$ disparaissent.</p></div></details></div>
+<div class="ex"><h3>Exercice 2 · Démontrer une égalité</h3>
+<p class="stmt">Montrer que, pour tout réel $x$, $(x+3)^2-(x-3)^2=12x$.</p>
+<details><summary>Voir la correction</summary><div class="sol">
+<p>Méthode 1 : on développe. $(x^2+6x+9)-(x^2-6x+9)=x^2+6x+9-x^2+6x-9=12x$.</p>
+<p>Méthode 2 : on factorise avec $A^2-B^2$. $\big[(x+3)-(x-3)\big]\big[(x+3)+(x-3)\big]=6\times2x=12x$.</p></div></details></div>
+<div class="ex"><h3>Exercice 3 · Un tour de magie</h3>
+<p class="stmt">« Choisis un nombre. Ajoute-lui $1$ et élève le résultat au carré. Enlève le carré du nombre choisi, puis enlève $1$. Divise enfin par $2$. » Explique pourquoi on retombe toujours sur le nombre de départ.</p>
+<details><summary>Voir la correction</summary><div class="sol">
+<p>On appelle $n$ le nombre choisi. Le calcul donne $\dfrac{(n+1)^2-n^2-1}{2}$.</p>
+<p>$(n+1)^2-n^2-1=n^2+2n+1-n^2-1=2n$, et $\dfrac{2n}{2}=n$. On retrouve bien le nombre de départ, quel qu'il soit.</p></div></details></div>
+<div class="ex"><h3>Exercice 4 · Choisir la bonne forme</h3>
+<p class="stmt">$A(x)=(2x-3)^2-16$.</p><ol><li>Développer $A(x)$.</li><li>Factoriser $A(x)$.</li><li>En choisissant à chaque fois la forme la plus pratique, calculer $A(0)$, $A\!\left(\dfrac{3}{2}\right)$, puis trouver les valeurs de $x$ pour lesquelles $A(x)=0$.</li></ol>
+<details><summary>Voir la correction</summary><div class="sol">
+<p>1. $A(x)=4x^2-12x+9-16=4x^2-12x-7$.</p>
+<p>2. $A(x)=(2x-3)^2-4^2=(2x-3-4)(2x-3+4)=(2x-7)(2x+1)$.</p>
+<p>3. Forme développée : $A(0)=-7$. Forme de départ : $A\!\left(\frac{3}{2}\right)=0^2-16=-16$. Forme factorisée : un produit est nul quand l'un de ses facteurs est nul, donc $2x-7=0$ ou $2x+1=0$, soit $x=\dfrac{7}{2}$ ou $x=-\dfrac{1}{2}$.</p></div></details></div>
+<div class="ex"><h3>Exercice 5 · Calcul mental</h3>
+<p class="stmt">Calculer sans calculatrice $999^2$ et $47\times53$.</p>
+<details><summary>Voir la correction</summary><div class="sol">
+<p>$999^2=(1\,000-1)^2=1\,000\,000-2\,000+1=998\,001$.</p>
+<p>$47\times53=(50-3)(50+3)=2\,500-9=2\,491$.</p></div></details></div>
+<div class="ex"><h3>Exercice 6 · Un carré évidé</h3>
+<p class="stmt">On découpe un carré de côté $3$ dans le coin d'un carré de côté $x+3$ (avec $x>0$). Exprimer l'aire restante de deux façons, puis montrer qu'elle est égale à l'aire d'un rectangle dont on donnera les dimensions.</p>
+<details><summary>Voir la correction</summary><div class="sol">
+<p>Aire restante : $(x+3)^2-9$. En développant : $x^2+6x+9-9=x^2+6x$.</p>
+<p>En factorisant : $x^2+6x=x(x+6)$. C'est l'aire d'un rectangle de largeur $x$ et de longueur $x+6$.</p></div></details></div>
+<h3 class="sub" id="c-qcm">QCM aléatoire</h3>
+<div class="cards">
+<section class="card" data-ex="qcm3"><h3>Bilan flash</h3><p>Huit questions sur tout le chapitre. Une erreur, et la correction s'ouvre.</p></section>
+</div></div></section>

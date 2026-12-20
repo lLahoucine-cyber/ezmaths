@@ -1,0 +1,203 @@
+<!-- ===================== CHAPITRE 15 ===================== -->
+<header class="hero band" data-chap="15"><div class="wrap">
+<div class="chsw"></div>
+<p class="kick">Seconde · Chapitre 15 · Statistiques</p><h1>Statistiques descriptives</h1>
+<p class="lead">Résumer une série par quelques nombres : où se situent les valeurs (moyenne, médiane), et à quel point elles sont dispersées (écart interquartile, écart type). Puis deux outils du programme de 2026 : les séries regroupées en classes et les tableaux croisés.</p>
+<div class="tiles">
+<a class="tile" href="#moyenne-mediane"><span class="glyph">x̄</span><span><b>1. Moyenne, médiane, étendue</b><small>Et l'effet d'une valeur ajoutée</small></span></a>
+<a class="tile" href="#quartiles"><span class="glyph">Q₁ Q₃</span><span><b>2. Quartiles</b><small>Écart interquartile, boîte à moustaches</small></span></a>
+<a class="tile" href="#ecart-type"><span class="glyph">σ</span><span><b>3. Écart type</b><small>Mesurer la dispersion autour de la moyenne</small></span></a>
+<a class="tile" href="#classes"><span class="glyph">▥</span><span><b>4. Séries en classes</b><small>Histogramme, classe médiane, estimation</small></span></a>
+<a class="tile" href="#tableaux-croises"><span class="glyph">⊞</span><span><b>5. Tableaux croisés</b><small>Fréquences marginales et conditionnelles</small></span></a>
+<a class="tile" href="#bilan-stats"><span class="glyph">✓</span><span><b>Bilan de synthèse</b><small>Problèmes et QCM aléatoire</small></span></a>
+</div></div></header>
+
+<section class="part band" id="moyenne-mediane" data-chap="15" style="padding-top:0"><div class="wrap">
+<div class="parthead"><h2>1. Moyenne, médiane, étendue</h2><div class="jump"><button data-go="p15a-lecon">Leçon</button><button data-go="p15a-types">Exercices-types</button><button data-go="p15a-train">S'entraîner</button></div></div>
+<h3 class="sub" id="p15a-lecon">La leçon</h3>
+<div class="lesson">
+<article class="def"><div class="sym">x̄</div><div><h3>Moyenne</h3>
+<p>La moyenne d'une série est $\bar x=\dfrac{\text{somme des valeurs}}{\text{effectif total}}$. Notes de Lina : $9$ ; $14$ ; $11$ ; $16$ ; $10$, donc $\bar x=\dfrac{60}{5}=12$.</p>
+<p>Si les valeurs $x_1,x_2,\dots$ ont pour effectifs (ou coefficients) $n_1,n_2,\dots$, c'est une <b>moyenne pondérée</b> : $\bar x=\dfrac{n_1x_1+n_2x_2+\dots}{n_1+n_2+\dots}$.</p></div></article>
+<article class="def"><div class="sym">Me</div><div><h3>Médiane et étendue</h3>
+<p>On <b>range</b> les $N$ valeurs dans l'ordre croissant. La <b>médiane</b> partage la série en deux groupes de même effectif :</p>
+<ul><li>si $N$ est impair, c'est la valeur de rang $\dfrac{N+1}{2}$ ;</li><li>si $N$ est pair, c'est la moyenne des valeurs de rangs $\dfrac N2$ et $\dfrac N2+1$.</li></ul>
+<p>L'<b>étendue</b> est la différence entre la plus grande et la plus petite valeur.</p></div></article>
+<article class="def"><div class="sym">ax+b</div><div><h3>Linéarité de la moyenne</h3>
+<p>Si on multiplie toutes les valeurs par $a$ puis qu'on ajoute $b$, la moyenne devient $a\bar x+b$.</p>
+<p>Exemple : la température moyenne d'une semaine est de $15$ °C. En degrés Fahrenheit, $F=1{,}8\,C+32$, donc la moyenne vaut $1{,}8\times15+32=59$ °F, sans recalculer les sept valeurs.</p></div></article>
+<article class="def"><div class="sym">+1</div><div><h3>Ajouter ou retirer une valeur</h3>
+<p>Pour la moyenne, on raisonne sur la <b>somme</b> : somme $=N\times\bar x$. Cinq notes ont pour moyenne $12$ (somme $60$). Si on ajoute un $18$, la somme devient $78$ et la moyenne $\dfrac{78}{6}=13$.</p>
+<p>La médiane, elle, bouge peu : une seule valeur ajoutée la décale d'au plus « une demi-place » dans la série rangée.</p>
+<p><b>À toi de jouer.</b> Six élèves mettent 12, 15, 15, 18, 20 et 22 minutes pour venir au lycée. Fais varier le temps du septième élève.</p>
+<div class="traceur" id="aberr"><div class="trow"><label>Temps du septième élève <input type="range" min="5" max="120" step="1" value="25" data-k="v"></label></div><p class="tout" aria-live="polite"></p><div class="tplot"></div></div>
+<p>La moyenne est sensible aux valeurs extrêmes, la médiane beaucoup moins : on dit qu'elle est <b>robuste</b>.</p></div></article>
+</div>
+<h3 class="sub" id="p15a-types">Exercices-types corrigés</h3>
+<div class="ex"><h3>Exercice-type 1 · Les trois indicateurs</h3><p class="stmt">Temps de sommeil, en heures, de 10 élèves une nuit de semaine : $7$ ; $8{,}5$ ; $6$ ; $9$ ; $7{,}5$ ; $8$ ; $6{,}5$ ; $10$ ; $7$ ; $8$. Calculer la moyenne, la médiane et l'étendue.</p>
+<details><summary>Voir la correction</summary><div class="sol"><p>Moyenne : $\dfrac{77{,}5}{10}=7{,}75$ h.</p><p>Série rangée : $6$ ; $6{,}5$ ; $7$ ; $7$ ; $\mathbf{7{,}5}$ ; $\mathbf 8$ ; $8$ ; $8{,}5$ ; $9$ ; $10$. $N=10$ est pair : la médiane est la moyenne des 5<sup>e</sup> et 6<sup>e</sup> valeurs, $\dfrac{7{,}5+8}{2}=7{,}75$ h.</p><p>Étendue : $10-6=4$ h.</p></div></details></div>
+<div class="ex"><h3>Exercice-type 2 · Moyenne pondérée</h3><p class="stmt">Âges des 25 joueurs d'un club :</p><div class="scroll"><table class="stab"><tr><th>Âge</th><td>15</td><td>16</td><td>17</td><td>18</td></tr><tr><th>Effectif</th><td>4</td><td>9</td><td>8</td><td>4</td></tr></table></div><p class="stmt">Calculer l'âge moyen.</p>
+<details><summary>Voir la correction</summary><div class="sol"><p>$\bar x=\dfrac{4\times15+9\times16+8\times17+4\times18}{25}=\dfrac{412}{25}=16{,}48$ ans.</p></div></details></div>
+<div class="ex"><h3>Exercice-type 3 · La note qu'il faut</h3><p class="stmt">Après 4 contrôles, Sami a 11 de moyenne. Quelle note doit-il obtenir au 5<sup>e</sup> contrôle pour avoir 12 de moyenne ?</p>
+<details><summary>Voir la correction</summary><div class="sol"><p>Pour l'instant, la somme de ses notes vaut $4\times11=44$. Pour une moyenne de $12$ sur 5 notes, il faut une somme de $5\times12=60$.</p><p>Il lui faut donc $60-44=16$.</p></div></details></div>
+<h3 class="sub" id="p15a-train">S'entraîner</h3>
+<div class="cards">
+<section class="card" data-ex="moymed15"><h3>Moyenne, médiane, étendue</h3><p>À partir d'une liste de valeurs.</p></section>
+<section class="card" data-ex="pond15"><h3>Moyenne pondérée</h3><p>À partir d'un tableau d'effectifs ou de coefficients.</p></section>
+<section class="card" data-ex="ajout15"><h3>Ajouter, retirer, transformer</h3><p>Raisonner sur la somme, ou utiliser la linéarité.</p></section>
+</div>
+</div></section>
+
+<section class="part band" id="quartiles" data-chap="15" style="padding-top:0"><div class="wrap">
+<div class="parthead"><h2>2. Quartiles et boîte à moustaches</h2><div class="jump"><button data-go="p15b-lecon">Leçon</button><button data-go="p15b-types">Exercices-types</button><button data-go="p15b-train">S'entraîner</button></div></div>
+<h3 class="sub" id="p15b-lecon">La leçon</h3>
+<div class="lesson">
+<article class="def"><div class="sym">Q</div><div><h3>Quartiles</h3>
+<p>La série est rangée dans l'ordre croissant.</p>
+<ul><li>Le <b>premier quartile</b> $Q_1$ est la plus petite valeur telle qu'au moins $25\,\%$ des valeurs lui soient inférieures ou égales. C'est la valeur de rang $\dfrac N4$, arrondi à l'entier supérieur si besoin.</li>
+<li>Le <b>troisième quartile</b> $Q_3$ est la plus petite valeur telle qu'au moins $75\,\%$ des valeurs lui soient inférieures ou égales : la valeur de rang $\dfrac{3N}{4}$, arrondi à l'entier supérieur si besoin.</li></ul>
+<p>L'<b>écart interquartile</b> $Q_3-Q_1$ mesure la dispersion de la moitié centrale des valeurs.</p></div></article>
+<article class="def"><div class="sym">⊢□⊣</div><div><h3>La boîte à moustaches</h3>
+<p>Elle résume la série en cinq nombres. Chacun des quatre morceaux contient environ un quart des valeurs.</p>
+<div id="f15a"></div>
+<div class="key"><span class="hand">Phrases à savoir écrire</span><br>« Au moins $25\,\%$ des valeurs sont inférieures ou égales à $Q_1$. » « Au moins $75\,\%$ des valeurs sont inférieures ou égales à $Q_3$. » « Environ la moitié des valeurs sont comprises entre $Q_1$ et $Q_3$. »</div></div></article>
+</div>
+<h3 class="sub" id="p15b-types">Exercices-types corrigés</h3>
+<div class="ex"><h3>Exercice-type 1 · Quartiles d'une liste</h3><p class="stmt">Nombre de messages envoyés en une journée par 11 élèves : $3$ ; $18$ ; $7$ ; $25$ ; $12$ ; $9$ ; $40$ ; $15$ ; $10$ ; $6$ ; $21$. Déterminer la médiane, les quartiles et l'écart interquartile, puis tracer la boîte à moustaches.</p>
+<details><summary>Voir la correction</summary><div class="sol"><p>Série rangée : $3$ ; $6$ ; $\mathbf 7$ ; $9$ ; $10$ ; $\mathbf{12}$ ; $15$ ; $18$ ; $\mathbf{21}$ ; $25$ ; $40$, avec $N=11$.</p><p>Médiane : valeur de rang $6$, donc $12$. &nbsp;$\dfrac{11}{4}=2{,}75$, arrondi à $3$ : $Q_1$ est la 3<sup>e</sup> valeur, $7$. &nbsp;$\dfrac{3\times11}{4}=8{,}25$, arrondi à $9$ : $Q_3$ est la 9<sup>e</sup> valeur, $21$.</p><p>Écart interquartile : $21-7=14$.</p><div id="f15b"></div></div></details></div>
+<div class="ex"><h3>Exercice-type 2 · Quartiles avec un tableau d'effectifs</h3><p class="stmt">Pointures de 40 élèves :</p><div class="scroll"><table class="stab"><tr><th>Pointure</th><td>37</td><td>38</td><td>39</td><td>40</td><td>41</td><td>42</td></tr><tr><th>Effectif</th><td>4</td><td>7</td><td>10</td><td>9</td><td>6</td><td>4</td></tr></table></div><p class="stmt">Déterminer la médiane et les quartiles.</p>
+<details><summary>Voir la correction</summary><div class="sol"><p>On ajoute la ligne des effectifs cumulés croissants :</p><div class="scroll"><table class="stab"><tr><th>Pointure</th><td>37</td><td>38</td><td>39</td><td>40</td><td>41</td><td>42</td></tr><tr><th>Effectifs cumulés</th><td>4</td><td>11</td><td>21</td><td>30</td><td>36</td><td>40</td></tr></table></div>
+<p>$\dfrac{40}{4}=10$ : la 10<sup>e</sup> valeur est $38$, car les valeurs de rang 5 à 11 valent $38$. Donc $Q_1=38$.</p><p>Médiane : moyenne des 20<sup>e</sup> et 21<sup>e</sup> valeurs, qui valent toutes deux $39$, donc $Me=39$.</p><p>$\dfrac{3\times40}{4}=30$ : la 30<sup>e</sup> valeur est $40$, donc $Q_3=40$.</p></div></details></div>
+<h3 class="sub" id="p15b-train">S'entraîner</h3>
+<div class="cards">
+<section class="card" data-ex="quart15"><h3>Médiane et quartiles</h3><p>D'une liste ou d'un tableau d'effectifs.</p></section>
+<section class="card" data-ex="box15"><h3>Lire une boîte à moustaches</h3><p>Vrai ou faux : que peut-on affirmer ?</p></section>
+</div>
+</div></section>
+
+<section class="part band" id="ecart-type" data-chap="15" style="padding-top:0"><div class="wrap">
+<div class="parthead"><h2>3. Écart type</h2><div class="jump"><button data-go="p15c-lecon">Leçon</button><button data-go="p15c-types">Exercices-types</button><button data-go="p15c-train">S'entraîner</button></div></div>
+<h3 class="sub" id="p15c-lecon">La leçon</h3>
+<div class="lesson">
+<article class="def"><div class="sym">σ</div><div><h3>Variance et écart type</h3>
+<p>Pour une série de moyenne $\bar x$, de valeurs $x_i$ et d'effectifs $n_i$ (effectif total $N$) :</p>
+<p>la <b>variance</b> est $V=\dfrac{n_1(x_1-\bar x)^2+n_2(x_2-\bar x)^2+\dots}{N}$, et l'<b>écart type</b> est $\sigma=\sqrt V$.</p>
+<p>L'écart type mesure la dispersion des valeurs autour de la moyenne. Il s'exprime dans la même unité que les valeurs.</p>
+<div class="key"><span class="hand">Pourquoi des carrés ?</span><br>La moyenne des écarts $x_i-\bar x$ vaut toujours $0$ : les écarts positifs et négatifs se compensent, puisque $\sum n_i(x_i-\bar x)=\sum n_ix_i-N\bar x=0$. En les élevant au carré, on les rend tous positifs, puis la racine carrée ramène à l'unité de départ.</div></div></article>
+<article class="def"><div class="sym">⇄</div><div><h3>Comparer deux séries</h3>
+<p>On utilise un couple d'indicateurs : <b>(moyenne ; écart type)</b> ou <b>(médiane ; écart interquartile)</b>. Le second couple résiste mieux aux valeurs extrêmes.</p>
+<p>Série A : $9$ ; $10$ ; $10$ ; $11$. Série B : $4$ ; $8$ ; $12$ ; $16$. Elles ont la même moyenne, $10$, mais $\sigma_A\approx0{,}71$ et $\sigma_B\approx4{,}47$ : les valeurs de B sont beaucoup plus dispersées.</p></div></article>
+</div>
+<h3 class="sub" id="p15c-types">Exercices-types corrigés</h3>
+<div class="ex"><h3>Exercice-type 1 · Calculer un écart type</h3><div class="scroll"><table class="stab"><tr><th>$x_i$</th><td>8</td><td>10</td><td>12</td><td>14</td></tr><tr><th>$n_i$</th><td>2</td><td>4</td><td>4</td><td>2</td></tr></table></div><p class="stmt">Calculer la moyenne, la variance et l'écart type de cette série.</p>
+<details><summary>Voir la correction</summary><div class="sol"><p>$\bar x=\dfrac{16+40+48+28}{12}=\dfrac{132}{12}=11$.</p>
+<div class="scroll"><table class="stab"><tr><th>$x_i$</th><td>8</td><td>10</td><td>12</td><td>14</td></tr><tr><th>$n_i$</th><td>2</td><td>4</td><td>4</td><td>2</td></tr><tr><th>$x_i-\bar x$</th><td>$-3$</td><td>$-1$</td><td>$1$</td><td>$3$</td></tr><tr><th>$(x_i-\bar x)^2$</th><td>9</td><td>1</td><td>1</td><td>9</td></tr><tr><th>$n_i(x_i-\bar x)^2$</th><td>18</td><td>4</td><td>4</td><td>18</td></tr></table></div>
+<p>$V=\dfrac{18+4+4+18}{12}=\dfrac{44}{12}\approx3{,}67$ et $\sigma=\sqrt{V}\approx1{,}91$.</p></div></details></div>
+<div class="ex"><h3>Exercice-type 2 · Deux machines</h3><p class="stmt">Deux machines remplissent des paquets de riz de 500 g. Sur une journée, la machine A donne une moyenne de 500 g avec un écart type de 2 g, et la machine B une moyenne de 501 g avec un écart type de 9 g. Laquelle faut-il régler ?</p>
+<details><summary>Voir la correction</summary><div class="sol"><p>Les moyennes sont presque identiques, mais l'écart type de B est plus de quatre fois plus grand. Les paquets de B sont beaucoup plus irréguliers : certains sont trop légers, d'autres trop lourds. C'est la machine B qu'il faut régler.</p></div></details></div>
+<div class="ex"><h3>Exercice-type 3 · L'écart type en Python</h3><p class="stmt">Écrire un programme qui calcule la moyenne et l'écart type de la série de l'exercice-type 1.</p>
+<details><summary>Voir la correction</summary><div class="sol"><pre class="code"><code>from math import sqrt
+x = [8, 10, 12, 14]
+n = [2, 4, 4, 2]
+N = sum(n)
+m = 0
+for i in range(len(x)):
+    m = m + n[i] * x[i]
+m = m / N
+V = 0
+for i in range(len(x)):
+    V = V + n[i] * (x[i] - m)**2
+V = V / N
+print(m, sqrt(V))   # 11.0 1.9148...</code></pre></div></details></div>
+<h3 class="sub" id="p15c-train">S'entraîner</h3>
+<div class="cards">
+<section class="card" data-ex="sigma15"><h3>Calculer un écart type</h3><p>Avec le tableau des écarts.</p></section>
+<section class="card" data-ex="cmp15"><h3>Quelle série est la plus dispersée ?</h3><p>Même moyenne, dispersions différentes.</p></section>
+</div>
+</div></section>
+
+<section class="part band" id="classes" data-chap="15" style="padding-top:0"><div class="wrap">
+<div class="parthead"><h2>4. Séries regroupées en classes</h2><div class="jump"><button data-go="p15d-lecon">Leçon</button><button data-go="p15d-types">Exercices-types</button><button data-go="p15d-train">S'entraîner</button></div></div>
+<h3 class="sub" id="p15d-lecon">La leçon</h3>
+<div class="lesson">
+<article class="def"><div class="sym">▥</div><div><h3>Histogramme</h3>
+<p>Quand les valeurs sont très nombreuses ou continues (tailles, durées, masses), on les regroupe en <b>classes</b> $[a\,;b[$ de même amplitude. On les représente par un <b>histogramme</b> : des rectangles accolés, dont la hauteur est proportionnelle à l'effectif.</p>
+<p>Exemple : temps de trajet domicile-lycée de 50 élèves, en minutes.</p>
+<div class="scroll"><table class="stab"><tr><th>Temps</th><td>$[0\,;10[$</td><td>$[10\,;20[$</td><td>$[20\,;30[$</td><td>$[30\,;40[$</td><td>$[40\,;50[$</td></tr><tr><th>Effectif</th><td>8</td><td>14</td><td>15</td><td>8</td><td>5</td></tr></table></div>
+<div id="f15c"></div></div></article>
+<article class="def"><div class="sym">x̄</div><div><h3>Moyenne d'une série en classes</h3>
+<p>Si l'on connaît la moyenne de chaque classe, la moyenne globale est la <b>moyenne pondérée</b> de ces moyennes par les effectifs.</p>
+<p>Si l'on suppose les valeurs <b>réparties uniformément</b> dans chaque classe, la moyenne de chaque classe est son <b>centre</b> $\dfrac{a+b}{2}$. Ici : $\bar x=\dfrac{8\times5+14\times15+15\times25+8\times35+5\times45}{50}=\dfrac{1\,130}{50}=22{,}6$ min.</p></div></article>
+<article class="def"><div class="sym">Me</div><div><h3>Classe médiane et estimation de la médiane</h3>
+<p>Effectifs cumulés : $8$ ; $22$ ; $37$ ; $45$ ; $50$. La $25$<sup>e</sup> valeur ($\frac N2=25$) se trouve dans $[20\,;30[$ : c'est la <b>classe médiane</b>.</p>
+<p>Si les $15$ valeurs de cette classe sont réparties uniformément, il faut avancer de $25-22=3$ valeurs sur $15$, donc de $\frac{3}{15}$ de l'amplitude : $Me\approx20+\frac{3}{15}\times10=22$ min.</p>
+<p>Le <b>polygone des fréquences cumulées croissantes</b> relie les points (borne supérieure ; fréquence cumulée). On y lit la même estimation à $50\,\%$ : c'est la même idée, faite graphiquement.</p>
+<div id="f15d"></div></div></article>
+</div>
+<h3 class="sub" id="p15d-types">Exercices-types corrigés</h3>
+<div class="ex"><h3>Exercice-type 1 · Des pommes en classes</h3><p class="stmt">Masses de 40 pommes, en grammes :</p><div class="scroll"><table class="stab"><tr><th>Masse</th><td>$[120\,;140[$</td><td>$[140\,;160[$</td><td>$[160\,;180[$</td><td>$[180\,;200[$</td><td>$[200\,;220[$</td></tr><tr><th>Effectif</th><td>6</td><td>11</td><td>14</td><td>7</td><td>2</td></tr></table></div><p class="stmt">1. Tracer l'histogramme. 2. Estimer la masse moyenne. 3. Déterminer la classe médiane et estimer la médiane.</p>
+<details><summary>Voir la correction</summary><div class="sol"><div id="f15e"></div><p>2. Avec les centres $130$, $150$, $170$, $190$, $210$ : $\bar x\approx\dfrac{780+1\,650+2\,380+1\,330+420}{40}=\dfrac{6\,560}{40}=164$ g.</p><p>3. Effectifs cumulés : $6$ ; $17$ ; $31$ ; $38$ ; $40$. La 20<sup>e</sup> valeur est dans $[160\,;180[$, la classe médiane. Estimation : $Me\approx160+\dfrac{20-17}{14}\times20\approx164{,}3$ g.</p></div></details></div>
+<div class="ex"><h3>Exercice-type 2 · La moyenne de deux classes</h3><p class="stmt">La 2<sup>de</sup> A (30 élèves) a eu $10{,}6$ de moyenne à un devoir commun, la 2<sup>de</sup> B (20 élèves) $13{,}1$. Quelle est la moyenne de l'ensemble des 50 élèves ?</p>
+<details><summary>Voir la correction</summary><div class="sol"><p>On pondère par les effectifs : $\dfrac{30\times10{,}6+20\times13{,}1}{50}=\dfrac{318+262}{50}=11{,}6$.</p><p>Et non $\dfrac{10{,}6+13{,}1}{2}=11{,}85$ : la 2<sup>de</sup> A compte plus d'élèves, elle pèse plus lourd.</p></div></details></div>
+<h3 class="sub" id="p15d-train">S'entraîner</h3>
+<div class="cards">
+<section class="card" data-ex="classes15"><h3>Moyenne et classe médiane</h3><p>Avec les centres des classes.</p></section>
+<section class="card" data-ex="medest15"><h3>Estimer la médiane</h3><p>Répartition uniforme dans la classe médiane.</p></section>
+<section class="card" data-ex="histo15"><h3>Lire un histogramme</h3><p>Effectifs, pourcentages, classe médiane.</p></section>
+</div>
+</div></section>
+
+<section class="part band" id="tableaux-croises" data-chap="15" style="padding-top:0"><div class="wrap">
+<div class="parthead"><h2>5. Tableaux croisés</h2><div class="jump"><button data-go="p15e-lecon">Leçon</button><button data-go="p15e-types">Exercices-types</button><button data-go="p15e-train">S'entraîner</button></div></div>
+<h3 class="sub" id="p15e-lecon">La leçon</h3>
+<div class="lesson">
+<article class="def"><div class="sym">⊞</div><div><h3>Tableau croisé d'effectifs</h3>
+<p>On observe deux caractères qualitatifs sur les mêmes individus. Le tableau croisé donne l'effectif de chaque combinaison, avec les totaux en marge. Exemple : 350 élèves d'un lycée.</p>
+<div class="scroll"><table class="stab"><tr><th></th><th>2<sup>de</sup></th><th>1<sup>re</sup></th><th>T<sup>le</sup></th><th>Total</th></tr><tr><th>Sport en club</th><td>60</td><td>45</td><td>30</td><td>135</td></tr><tr><th>Pas de club</th><td>90</td><td>75</td><td>50</td><td>215</td></tr><tr><th>Total</th><td>150</td><td>120</td><td>80</td><td>350</td></tr></table></div></div></article>
+<article class="def"><div class="sym">f</div><div><h3>Fréquences marginale et conditionnelle</h3>
+<ul><li>Une <b>fréquence marginale</b> utilise un total de la marge : la fréquence des élèves de 2<sup>de</sup> est $\dfrac{150}{350}\approx42{,}9\,\%$.</li>
+<li>Une <b>fréquence conditionnelle</b> se calcule à l'intérieur d'une sous-population : parmi les élèves de 2<sup>de</sup>, la fréquence de ceux qui font du sport en club est $\dfrac{60}{150}=40\,\%$.</li></ul>
+<div class="key"><span class="hand">La langue compte</span><br>« $40\,\%$ des élèves de 2<sup>de</sup> font du sport en club » : on divise par le nombre d'élèves de 2<sup>de</sup>, $\frac{60}{150}$.<br>« $44{,}4\,\%$ des sportifs en club sont en 2<sup>de</sup> » : on divise par le nombre de sportifs, $\frac{60}{135}$.<br>Le groupe qui suit « parmi » ou « des » est la population de référence : c'est lui qui va au dénominateur.</div></div></article>
+</div>
+<h3 class="sub" id="p15e-types">Exercices-types corrigés</h3>
+<div class="ex"><h3>Exercice-type 1 · Lire des fréquences</h3><p class="stmt">On a demandé à 400 personnes leur moyen de transport principal :</p><div class="scroll"><table class="stab"><tr><th></th><th>Vélo</th><th>Voiture</th><th>Transports en commun</th></tr><tr><th>Ville</th><td>60</td><td>70</td><td>110</td></tr><tr><th>Campagne</th><td>20</td><td>120</td><td>20</td></tr></table></div><p class="stmt">a) Quelle est la fréquence des habitants de la campagne ? b) Parmi les habitants des villes, quelle proportion utilise les transports en commun ? c) Parmi les automobilistes, quelle proportion habite à la campagne ?</p>
+<details><summary>Voir la correction</summary><div class="sol"><p>Totaux : ville $240$, campagne $160$ ; vélo $80$, voiture $190$, transports en commun $130$.</p><p>a) $\dfrac{160}{400}=40\,\%$ (fréquence marginale). &nbsp;b) $\dfrac{110}{240}\approx45{,}8\,\%$. &nbsp;c) $\dfrac{120}{190}\approx63{,}2\,\%$.</p></div></details></div>
+<div class="ex"><h3>Exercice-type 2 · Compléter un tableau croisé</h3><p class="stmt">Un lycée compte 600 élèves, dont 45 % de filles. 40 % des filles et 30 % des garçons sont demi-pensionnaires. Compléter le tableau croisé, puis calculer la proportion de filles parmi les demi-pensionnaires.</p>
+<details><summary>Voir la correction</summary><div class="sol"><p>Filles : $0{,}45\times600=270$ ; garçons : $330$. Demi-pensionnaires : $0{,}4\times270=108$ filles et $0{,}3\times330=99$ garçons.</p><div class="scroll"><table class="stab"><tr><th></th><th>Filles</th><th>Garçons</th><th>Total</th></tr><tr><th>Demi-pensionnaires</th><td>108</td><td>99</td><td>207</td></tr><tr><th>Externes</th><td>162</td><td>231</td><td>393</td></tr><tr><th>Total</th><td>270</td><td>330</td><td>600</td></tr></table></div><p>Parmi les demi-pensionnaires, la proportion de filles est $\dfrac{108}{207}\approx52{,}2\,\%$, et non $40\,\%$.</p></div></details></div>
+<h3 class="sub" id="p15e-train">S'entraîner</h3>
+<div class="cards">
+<section class="card" data-ex="croise15"><h3>Fréquences marginales et conditionnelles</h3><p>Dans les deux sens.</p></section>
+<section class="card" data-ex="complete15"><h3>Compléter un tableau croisé</h3><p>À partir de pourcentages.</p></section>
+<section class="card" data-ex="langue15"><h3>La phrase est-elle exacte ?</h3><p>Les formulations des médias.</p></section>
+</div>
+</div></section>
+
+<section class="part band" id="bilan-stats" data-chap="15" style="padding-top:0"><div class="wrap">
+<div class="parthead"><h2>Bilan de synthèse</h2><div class="jump"><button data-go="b15-pb">Problèmes</button><button data-go="b15-qcm">QCM aléatoire</button></div></div>
+<h3 class="sub" id="b15-pb">Problèmes corrigés</h3>
+<div class="ex"><h3>Exercice 1 · Le défi des trois indicateurs</h3><p class="stmt">Trouver 5 notes entières sur 20 dont la moyenne vaut 10, la médiane 12 et l'étendue 15.</p>
+<details><summary>Voir la correction</summary><div class="sol"><p>Rangées : $a\leq b\leq12\leq d\leq e$, avec $e-a=15$ et $a+b+12+d+e=50$.</p><p>Avec $a=2$ et $e=17$, il faut $b+d=19$ avec $b\leq12\leq d$ : par exemple $b=7$ et $d=12$. Une solution : $2$ ; $7$ ; $12$ ; $12$ ; $17$. Il y en a beaucoup d'autres, comme $2$ ; $5$ ; $12$ ; $14$ ; $17$.</p></div></details></div>
+<div class="ex"><h3>Exercice 2 · Salaire moyen ou salaire médian ?</h3><p class="stmt">Une petite entreprise compte 9 salariés payés 1 900 € et une dirigeante payée 12 000 € par mois. Calculer le salaire moyen et le salaire médian. Lequel décrit le mieux la situation des salariés ?</p>
+<details><summary>Voir la correction</summary><div class="sol"><p>Moyenne : $\dfrac{9\times1\,900+12\,000}{10}=\dfrac{29\,100}{10}=2\,910$ €. Médiane : $1\,900$ €.</p><p>La moyenne est tirée vers le haut par une seule valeur extrême : aucun salarié ne gagne 2 910 €. La médiane décrit mieux la situation. C'est pour cela que l'Insee publie souvent un salaire médian.</p></div></details></div>
+<div class="ex"><h3>Exercice 3 · Deux classes, deux boîtes</h3><p class="stmt">Voici les boîtes à moustaches des notes d'un devoir commun dans deux classes.</p><div id="f15f"></div><p class="stmt">1. Quelle classe a la meilleure médiane ? 2. Quelle classe est la plus homogène ? 3. Vrai ou faux : « au moins un quart des élèves de B ont eu 14 ou plus ».</p>
+<details><summary>Voir la correction</summary><div class="sol"><p>1. Médiane de A : $11$ ; de B : $12$. C'est B.</p><p>2. Écart interquartile de A : $13-9=4$ ; de B : $15-8=7$. La classe A est la plus homogène : ses notes centrales sont plus resserrées.</p><p>3. Vrai : $Q_3=15$ dans B, donc au moins un quart des notes sont supérieures ou égales à 15, donc à 14.</p></div></details></div>
+<div class="ex"><h3>Exercice 4 · L'erreur de saisie</h3><p class="stmt">Dans la série $11$ ; $12$ ; $13$ ; $14$ ; $15$, on a tapé $150$ au lieu de $15$. Quels indicateurs sont faussés : moyenne, médiane, étendue, écart interquartile ?</p>
+<details><summary>Voir la correction</summary><div class="sol"><p>Moyenne : $13$ devient $40$. Étendue : $4$ devient $139$. La médiane ($13$) et les quartiles ($Q_1=12$, $Q_3=14$) ne bougent pas, car $150$ reste la plus grande valeur, à la même place.</p><p>Un écart type ou une moyenne étranges doivent faire vérifier les données.</p></div></details></div>
+<div class="ex"><h3>Exercice 5 · Du tableau croisé au pourcentage de pourcentage</h3><p class="stmt">Dans un lycée, 30 % des élèves sont en terminale, et parmi eux, 25 % viennent en bus. Quel pourcentage des élèves du lycée sont des terminales qui viennent en bus ?</p>
+<details><summary>Voir la correction</summary><div class="sol"><p>Fréquence marginale × fréquence conditionnelle : $0{,}3\times0{,}25=0{,}075$, soit $7{,}5\,\%$ des élèves. C'est le « pourcentage de pourcentage » du chapitre 14, et ce sera le calcul sur un arbre de probabilités au chapitre 16.</p></div></details></div>
+<div class="ex"><h3>Exercice 6 · Un tableau croisé en Python</h3><p class="stmt">Chaque élève est décrit par deux listes de même longueur : <code>niveau</code> et <code>club</code>. Écrire un programme qui compte les élèves de 2<sup>de</sup> inscrits en club, puis calcule la fréquence conditionnelle correspondante.</p>
+<details><summary>Voir la correction</summary><div class="sol"><pre class="code"><code>niveau = ["2de", "1re", "2de", "Tle", "2de", "1re", "2de", "Tle"]
+club   = ["oui", "non", "non", "oui", "oui", "oui", "non", "non"]
+
+nb_2de = 0
+nb_2de_club = 0
+for i in range(len(niveau)):
+    if niveau[i] == "2de":
+        nb_2de = nb_2de + 1
+        if club[i] == "oui":
+            nb_2de_club = nb_2de_club + 1
+
+print(nb_2de_club, nb_2de_club / nb_2de)   # 2 0.5</code></pre><p>Le test des deux conditions réalise un filtre « niveau = 2<sup>de</sup> <b>ET</b> club = oui ». En divisant par le nombre d'élèves de 2<sup>de</sup>, on obtient la fréquence conditionnelle.</p></div></details></div>
+<h3 class="sub" id="b15-qcm">QCM aléatoire</h3>
+<div class="cards"><section class="card" data-ex="qcm15"><h3>Bilan flash</h3><p>Huit questions sur tout le chapitre.</p></section></div>
+</div></section>

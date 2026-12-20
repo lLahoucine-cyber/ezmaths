@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EZ Maths · Collège et lycée</title>
+<meta name="description" content="EZ Maths : leçons, exercices corrigés et entraînement sans fin en mathématiques, de la 6e à la terminale.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;700&family=Caveat:wght@600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&family=Atkinson+Hyperlegible:wght@400;700&display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+<link rel="stylesheet" href="css/site.css">
+<script>try{const p=JSON.parse(localStorage.getItem('carreau-style')||'{}'),h=document.documentElement;h.dataset.style=p.style||'blanc';h.dataset.font=p.font||'lexend';h.dataset.grid=p.grid||'non';h.dataset.size=p.size||'normal'}catch(e){const h=document.documentElement;h.dataset.style='blanc';h.dataset.grid='non'}</script>
+</head>
+<body>
+<nav><div class="wrap"><a class="brand" href="#accueil">EZ<span>Maths</span></a>
+<div class="tabs" id="tabs"></div><div class="subnav" id="subnav" role="tablist" aria-label="Sections de la partie" hidden></div><button type="button" class="stbtn" data-tool="pres" aria-label="Projeter le cours" title="Projeter" hidden><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" d="M3 4h18v12H3zM12 16v4M8 20h8"/><path fill="currentColor" d="M10 7.5v5l4.5-2.5z"/></svg></button><button type="button" class="stbtn" data-tool="print" aria-label="Imprimer ou exporter en PDF" title="Imprimer" hidden><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" d="M7 8V3h10v5M7 17H4V9h16v8h-3M7 13h10v8H7z"/></svg></button><button type="button" class="stbtn" data-open-style aria-label="Réglages"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M19.4 13a7.5 7.5 0 0 0 0-2l2-1.6-2-3.4-2.4 1a7.6 7.6 0 0 0-1.7-1L15 3.5h-4l-.4 2.5a7.6 7.6 0 0 0-1.7 1l-2.4-1-2 3.4L6.6 11a7.5 7.5 0 0 0 0 2l-2 1.6 2 3.4 2.4-1c.5.4 1.1.7 1.7 1l.4 2.5h4l.4-2.5c.6-.3 1.2-.6 1.7-1l2.4 1 2-3.4zM13 15.5A3.5 3.5 0 1 1 13 8.5a3.5 3.5 0 0 1 0 7z" transform="translate(-1 0)"/></svg></button></div></nav>
+<div class="sp" id="stylep" hidden><div class="sp-in" role="dialog" aria-modal="true" aria-labelledby="sp-t">
+<div class="sp-h"><h3 id="sp-t">Réglages</h3><button type="button" data-close>Fermer</button></div>
+<h4 class="sp-sub">Style</h4><p style="color:var(--mut);margin:6px 0 0">Touche un aperçu : tout le site change aussitôt. Ton choix est gardé sur cet appareil.</p>
+<div class="sw"><button type="button" class="pv" data-set-style="blanc" data-style="blanc" data-grid="non"><span class="pv-pg"><b class="pv-t">Nombres réels</b><span class="pv-d"><i>ℚ</i><span><span class="pv-l"></span><span class="pv-l s"></span></span></span><span class="pv-row"><span class="pv-b">Nouvel énoncé</span><span class="pv-c">Correction</span></span></span><span class="pv-n"><b>Blanc épuré</b><small>Beaucoup d’air, ombres légères</small></span></button><button type="button" class="pv" data-set-style="beige" data-style="beige" data-grid="non"><span class="pv-pg"><b class="pv-t">Nombres réels</b><span class="pv-d"><i>ℚ</i><span><span class="pv-l"></span><span class="pv-l s"></span></span></span><span class="pv-row"><span class="pv-b">Nouvel énoncé</span><span class="pv-c">Correction</span></span></span><span class="pv-n"><b>Papier beige</b><small>Chaud, doux pour les yeux</small></span></button><button type="button" class="pv" data-set-style="cahier" data-style="cahier" data-grid="oui"><span class="pv-pg"><b class="pv-t">Nombres réels</b><span class="pv-d"><i>ℚ</i><span><span class="pv-l"></span><span class="pv-l s"></span></span></span><span class="pv-row"><span class="pv-b">Nouvel énoncé</span><span class="pv-c">Correction</span></span></span><span class="pv-n"><b>Cahier à carreaux</b><small>Quadrillage bleu, stylo rouge</small></span></button><button type="button" class="pv" data-set-style="surligneur" data-style="surligneur" data-grid="non"><span class="pv-pg"><b class="pv-t">Nombres réels</b><span class="pv-d"><i>ℚ</i><span><span class="pv-l"></span><span class="pv-l s"></span></span></span><span class="pv-row"><span class="pv-b">Nouvel énoncé</span><span class="pv-c">Correction</span></span></span><span class="pv-n"><b>Noir et surligneur</b><small>Sobre, contrasté, jaune fluo</small></span></button><button type="button" class="pv" data-set-style="tableau" data-style="tableau" data-grid="oui"><span class="pv-pg"><b class="pv-t">Nombres réels</b><span class="pv-d"><i>ℚ</i><span><span class="pv-l"></span><span class="pv-l s"></span></span></span><span class="pv-row"><span class="pv-b">Nouvel énoncé</span><span class="pv-c">Correction</span></span></span><span class="pv-n"><b>Tableau vert</b><small>Craie sur ardoise, fond sombre</small></span></button></div>
+<h4 class="sp-sub">Lecture</h4><div class="opts">
+<div class="opt"><span>Police</span><div class="seg"><button type="button" data-set-font="lexend" style="font-family:Lexend">Ronde</button><button type="button" data-set-font="serif" style="font-family:'Source Serif 4',serif">Manuel</button><button type="button" data-set-font="lisible" style="font-family:'Atkinson Hyperlegible',sans-serif">Très lisible</button></div></div>
+<div class="opt"><span>Quadrillage</span><div class="seg"><button type="button" data-set-grid="oui">Oui</button><button type="button" data-set-grid="non">Non</button></div></div>
+<div class="opt"><span>Taille du texte</span><div class="seg"><button type="button" data-set-size="normal">Normale</button><button type="button" data-set-size="grand">Grande</button></div></div>
+</div></div></div>
+
+<div class="sp" id="toolp" hidden><div class="sp-in" role="dialog" aria-modal="true" aria-labelledby="tp-t">
+<div class="sp-h"><h3 id="tp-t">Projeter</h3><button type="button" data-tclose>Fermer</button></div><div class="tbody opts"></div></div></div>
+<div id="printroot"></div>
+<main>
+<section class="band acc" id="accueil"><div class="wrap">
+<h1>Les maths, sans prise de tête.</h1>
+<p class="lead">Leçons, exercices corrigés et entraînement sans fin, de la 6<sup>e</sup> à la terminale.</p>
+<div id="levels"></div></div></section>
+<section class="part band som" id="sommaire"><div class="wrap">
+<p class="crumb"><a href="#accueil">← Toutes les classes</a></p><p class="kick">Lycée · Classe de seconde</p><h1>Sommaire de seconde</h1>
+<p class="lead">Chaque chapitre contient une leçon, des exercices-types corrigés, des exercices qui changent à chaque clic et un bilan de synthèse.</p>
+<p class="stat" id="somstat"></p>
+<div class="pgrid" id="pgrid"></div>
+<div id="offi-som"></div></div></section>
+<section class="band som" id="classe" hidden></section>
+<div id="chapitres"></div>
+</main>
+<footer class="band"><div class="wrap" style="color:var(--mut);font-size:14px;border-top:1px solid var(--line);padding-top:18px">EZ Maths · mathématiques du collège au lycée. Leçons et exercices rédigés pour ce site. · <a href="mentions-legales.html" style="color:inherit">Mentions légales</a></div></footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
+<script src="js/engine.js"></script>
+<script src="seconde/programme.js"></script>
+<script src="js/officiels.js"></script>
+<script src="js/outils.js"></script>
+<script>boot()</script>
+</body>
+</html>

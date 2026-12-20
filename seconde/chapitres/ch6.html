@@ -1,0 +1,118 @@
+<!-- ===================== CHAPITRE 6 ===================== -->
+<header class="hero band" data-chap="6"><div class="wrap">
+<div class="chsw"></div>
+<p class="kick">Seconde · Chapitre 6 · Nombres et calculs</p><h1>Inéquations</h1>
+<p class="lead">Comme une équation, mais avec $\lt$, $\leq$, $\gt$ ou $\geq$ : les solutions forment en général un intervalle entier. Deux réflexes à acquérir : changer le sens quand on divise par un négatif, et dresser un tableau de signes pour les produits et les quotients.</p>
+<div class="tiles">
+<a class="tile" href="#ineq1"><span class="glyph">ax&lt;b</span><span><b>1. Premier degré</b><small>Le sens qui change, la droite graduée, les tarifs</small></span></a>
+<a class="tile" href="#ineq-produit"><span class="glyph">+ − +</span><span><b>2. Inéquation-produit</b><small>Le tableau de signes</small></span></a>
+<a class="tile" href="#ineq-quotient"><span class="glyph">‖</span><span><b>3. Inéquation-quotient</b><small>Valeur interdite et double barre</small></span></a>
+<a class="tile" href="#bilan-inequations"><span class="glyph">✓</span><span><b>Bilan de synthèse</b><small>Problèmes mêlés et QCM aléatoire</small></span></a>
+</div></div></header>
+
+<section class="part band" id="ineq1" data-chap="6" style="padding-top:0"><div class="wrap">
+<div class="parthead"><h2>1. Inéquations du premier degré</h2><div class="jump"><button data-go="i1-lecon">Leçon</button><button data-go="i1-types">Exercices-types</button><button data-go="i1-train">S'entraîner</button></div></div>
+<h3 class="sub" id="i1-lecon">La leçon</h3>
+<div class="lesson">
+<article class="def"><div class="sym">&lt;</div><div><h3>Qu'est-ce qu'une inéquation ?</h3>
+<p>Une inéquation est une inégalité qui contient une inconnue. La résoudre, c'est trouver <b>toutes</b> les valeurs de $x$ qui la rendent vraie. Pour $2x+1\gt 7$, les solutions sont tous les réels strictement supérieurs à $3$ : on écrit $S=]3\,;+\infty[$.</p></div></article>
+<article class="def"><div class="sym">⇄</div><div><h3>Les règles, et le piège du signe moins</h3>
+<ul><li>Ajouter ou soustraire un même nombre aux deux membres ne change pas le sens.</li>
+<li>Multiplier ou diviser par un nombre <b>positif</b> ne change pas le sens.</li>
+<li>Multiplier ou diviser par un nombre <b>négatif</b> <b>change le sens</b> de l'inégalité.</li></ul>
+<div class="key"><span class="hand">Pourquoi ?</span><br>$2\lt 5$, mais $-2\gt -5$. Multiplier par $-1$ fait passer chaque nombre de l'autre côté de $0$, comme dans un miroir : celui qui était le plus à gauche se retrouve le plus à droite.</div></div></article>
+<div class="method"><h3>Méthode</h3>
+<ol><li>Développer si besoin, puis regrouper les $x$ d'un côté et les nombres de l'autre.</li><li>Diviser par le coefficient de $x$ en surveillant son signe.</li><li>Écrire $S$ sous forme d'intervalle et le représenter sur une droite graduée (chapitre 1).</li></ol></div>
+</div>
+<h3 class="sub" id="i1-types">Exercices-types corrigés</h3>
+<div class="ex"><h3>Exercice-type 1 · Résoudre</h3>
+<p class="stmt">$4x-7\gt 2x+1$ et $2(x+4)\geq 5x+13$.</p>
+<details><summary>Voir la correction</summary><div class="sol">
+<p>$4x-2x\gt 1+7$, soit $2x\gt 8$ et $x\gt 4$ : $S=]4\,;+\infty[$.</p>
+<p>$2x+8\geq 5x+13$, soit $-3x\geq 5$. On divise par $-3$, négatif : $x\leq -\dfrac53$. $\;S=\left]-\infty\,;-\dfrac53\right]$.</p><div class="ax" id="ax6a"></div></div></details></div>
+<div class="ex"><h3>Exercice-type 2 · Comparer deux tarifs</h3>
+<p class="stmt">Une médiathèque propose une carte annuelle à $15$ € puis $1$ € par film emprunté, ou $2{,}50$ € par film sans carte. À partir de combien de films la carte est-elle avantageuse ?</p>
+<details><summary>Voir la correction</summary><div class="sol">
+<p>Avec $x$ films : $15+x\lt 2{,}5x$, soit $15\lt 1{,}5x$, donc $x\gt 10$.</p><p>Il faut emprunter au moins $11$ films (à $10$ films, les deux options coûtent $25$ €).</p></div></details></div>
+<h3 class="sub" id="i1-train">S'entraîner</h3>
+<div class="cards">
+<section class="card" data-ex="in1"><h3>Résoudre</h3><p>La correction indique quand le sens change et trace l'ensemble des solutions.</p></section>
+<section class="card" data-ex="inpb"><h3>Quel tarif choisir ?</h3><p>Abonnements, forfaits, locations : les prix changent à chaque clic.</p></section>
+</div></div></section>
+
+<section class="part band" id="ineq-produit" data-chap="6" style="padding-top:0"><div class="wrap">
+<div class="parthead"><h2>2. Inéquation-produit</h2><div class="jump"><button data-go="i2-lecon">Leçon</button><button data-go="i2-types">Exercices-types</button><button data-go="i2-train">S'entraîner</button></div></div>
+<h3 class="sub" id="i2-lecon">La leçon</h3>
+<div class="lesson">
+<article class="def"><div class="sym">ax+b</div><div><h3>Le signe de $ax+b$</h3>
+<p>$ax+b$ s'annule pour $x=-\dfrac{b}{a}$. <b>À droite de cette racine, il a le signe de $a$</b> ; à gauche, le signe contraire.</p>
+<ul><li>$2x-6$ : racine $3$, et $a=2\gt 0$, donc négatif avant $3$, positif après.</li>
+<li>$4-x$ : racine $4$, et $a=-1\lt 0$, donc positif avant $4$, négatif après.</li></ul></div></article>
+<article class="def"><div class="sym">±</div><div><h3>Le tableau de signes</h3>
+<p>Pour un produit, on place les racines dans l'ordre, on remplit une ligne par facteur, puis la règle des signes donne la dernière ligne. Exemple avec $(2x-6)(4-x)$ :</p>
+<div id="st6a"></div>
+<p>Donc $(2x-6)(4-x)\geq 0$ pour $x\in[3\,;4]$.</p>
+<div class="key"><span class="hand">Vérification</span><br>Prends une valeur dans chaque zone : avec $x=3{,}5$, on obtient $1\times0{,}5=0{,}5\gt 0$, ce qui confirme le $+$ du milieu.</div></div></article>
+</div>
+<h3 class="sub" id="i2-types">Exercice-type corrigé</h3>
+<div class="ex"><h3>Résoudre $(3-x)(2x+5)\lt 0$</h3>
+<details><summary>Voir la correction</summary><div class="sol">
+<p>$3-x=0$ pour $x=3$ ; $2x+5=0$ pour $x=-\dfrac52$.</p>
+<p>$3-x$ est positif avant $3$, négatif après ; $2x+5$ est négatif avant $-\dfrac52$, positif après. Le produit est négatif aux deux extrémités.</p>
+<p>$S=\left]-\infty\,;-\dfrac52\right[\cup\,]3\,;+\infty[$.</p></div></details></div>
+<h3 class="sub" id="i2-train">S'entraîner</h3>
+<div class="cards">
+<section class="card" data-ex="sgtab"><h3>Dresser un tableau de signes</h3><p>Trouve les racines, le signe de chaque facteur, puis du produit.</p></section>
+<section class="card" data-ex="inprod"><h3>Inéquations-produits</h3><p>Factorise si besoin, puis lis le tableau de signes.</p></section>
+</div></div></section>
+
+<section class="part band" id="ineq-quotient" data-chap="6" style="padding-top:0"><div class="wrap">
+<div class="parthead"><h2>3. Inéquation-quotient</h2><div class="jump"><button data-go="i3-lecon">Leçon</button><button data-go="i3-types">Exercices-types</button><button data-go="i3-train">S'entraîner</button></div></div>
+<h3 class="sub" id="i3-lecon">La leçon</h3>
+<div class="lesson">
+<article class="def"><div class="sym">‖</div><div><h3>Même tableau, avec une valeur interdite</h3>
+<p>Un quotient a le même signe qu'un produit (même règle des signes). La seule différence : la valeur qui annule le dénominateur est interdite. On la marque d'une <b>double barre</b>, et elle n'est jamais dans l'ensemble des solutions.</p>
+<div id="st6b"></div>
+<p>Donc $\dfrac{5x-10}{x+3}\leq 0$ pour $x\in\,]-3\,;2]$ : $2$ est inclus (le quotient y vaut $0$), $-3$ est exclu.</p></div></article>
+<div class="method"><h3>Piège : $\dfrac{A}{B}\lt k$</h3>
+<p style="margin:8px 0 0">On ne multiplie jamais par $B$, car on ne connaît pas son signe. On ramène tout à gauche, $\dfrac{A}{B}-k\lt 0$, puis on met au même dénominateur : $\dfrac{A-kB}{B}\lt 0$.</p></div>
+</div>
+<h3 class="sub" id="i3-types">Exercice-type corrigé</h3>
+<div class="ex"><h3>Résoudre $\dfrac{x+1}{x-2}\geq 3$</h3>
+<details><summary>Voir la correction</summary><div class="sol">
+<p>$\dfrac{x+1}{x-2}-3\geq 0$, soit $\dfrac{x+1-3(x-2)}{x-2}=\dfrac{-2x+7}{x-2}\geq 0$.</p>
+<p>$-2x+7$ s'annule en $\dfrac72$ (positif avant, négatif après) ; $x-2$ s'annule en $2$, valeur interdite.</p>
+<p>Le quotient est positif ou nul entre les deux : $S=\left]2\,;\dfrac72\right]$.</p></div></details></div>
+<h3 class="sub" id="i3-train">S'entraîner</h3>
+<div class="cards">
+<section class="card" data-ex="inquot"><h3>Inéquations-quotients</h3><p>Double barre pour la valeur interdite. Les dernières demandent de tout ramener à gauche.</p></section>
+</div></div></section>
+
+<section class="part band" id="bilan-inequations" data-chap="6" style="padding-top:0"><div class="wrap">
+<div class="parthead"><h2>Bilan de synthèse</h2><div class="jump"><button data-go="b6-pb">Problèmes</button><button data-go="b6-qcm">QCM aléatoire</button></div></div>
+<h3 class="sub" id="b6-pb">Problèmes corrigés</h3>
+<div class="ex"><h3>Exercice 1 · Vrai ou faux</h3><ol><li>Si $x\gt -3$, alors $x\gt -4$.</li><li>Si $x\gt -4$, alors $x\gt -3$.</li><li>Si $x\lt 2$, alors $-5x\lt -10$.</li></ol>
+<details><summary>Voir la correction</summary><div class="sol">
+<p>1. VRAI : un nombre plus grand que $-3$ est forcément plus grand que $-4$, qui est à sa gauche.</p>
+<p>2. FAUX : $-3{,}5\gt -4$ mais $-3{,}5\lt -3$.</p>
+<p>3. FAUX : en multipliant par $-5$, le sens change : $-5x\gt -10$.</p></div></details></div>
+<div class="ex"><h3>Exercice 2 · Avec une identité remarquable</h3><p class="stmt">Résoudre $(2x-1)^2\leq 9$.</p>
+<details><summary>Voir la correction</summary><div class="sol">
+<p>$(2x-1)^2-3^2\leq 0$, soit $(2x-4)(2x+2)\leq 0$.</p><p>Racines $2$ et $-1$, coefficients de $x$ positifs : le produit est négatif ou nul entre les racines. $S=[-1\,;2]$.</p></div></details></div>
+<div class="ex"><h3>Exercice 3 · Une simplification piégée</h3><p class="stmt">Résoudre $\dfrac{x^2-9}{x+3}\gt 0$.</p>
+<details><summary>Voir la correction</summary><div class="sol">
+<p>Valeur interdite : $-3$. Pour $x\neq-3$, $\dfrac{(x-3)(x+3)}{x+3}=x-3$.</p><p>$x-3\gt 0$ donne $x\gt 3$, qui ne contient pas $-3$ : $S=]3\,;+\infty[$.</p></div></details></div>
+<div class="ex"><h3>Exercice 4 · Un rectangle sous contraintes</h3>
+<p class="stmt">Un rectangle a pour côtés $x$ et $x+4$ (en m, $x\gt 0$). On veut un périmètre inférieur à $30$ m et une aire supérieure à $21$ m². On admet que $x^2+4x-21=(x+7)(x-3)$. Quelles valeurs de $x$ conviennent ?</p>
+<details><summary>Voir la correction</summary><div class="sol">
+<p>Périmètre : $2(2x+4)\lt 30$, soit $4x\lt 22$ et $x\lt 5{,}5$.</p>
+<p>Aire : $x(x+4)\gt 21$, soit $(x+7)(x-3)\gt 0$. Comme $x\gt 0$, $x+7$ est positif : il faut $x-3\gt 0$, donc $x\gt 3$.</p>
+<p class="ccl" style="color:var(--red)">Les deux conditions ensemble : $x\in\,]3\,;5{,}5[$.</p></div></details></div>
+<div class="ex"><h3>Exercice 5 · Trois inéquations, trois méthodes</h3><p class="stmt">Résoudre $3(x-2)\leq 5x+4$, $\;(1-2x)(x+3)\gt 0$, $\;\dfrac{2-x}{2x-5}\leq 0$.</p>
+<details><summary>Voir la correction</summary><div class="sol">
+<p>$3x-6\leq 5x+4$, soit $-2x\leq 10$ et $x\geq -5$ : $S=[-5\,;+\infty[$.</p>
+<p>Racines $\dfrac12$ et $-3$. $1-2x$ est positif avant $\dfrac12$, $x+3$ positif après $-3$ : le produit est positif entre les deux. $S=\left]-3\,;\dfrac12\right[$.</p>
+<p>Racine $2$ et valeur interdite $\dfrac52$. Le quotient est positif entre $2$ et $\dfrac52$, négatif ailleurs : $S=]-\infty\,;2]\cup\left]\dfrac52\,;+\infty\right[$.</p></div></details></div>
+<h3 class="sub" id="b6-qcm">QCM aléatoire</h3>
+<div class="cards"><section class="card" data-ex="qcm6"><h3>Bilan flash</h3><p>Huit questions sur tout le chapitre.</p></section></div>
+</div></section>

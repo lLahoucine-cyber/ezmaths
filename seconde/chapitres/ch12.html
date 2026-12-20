@@ -1,0 +1,124 @@
+<!-- ===================== CHAPITRE 12 ===================== -->
+<header class="hero band" data-chap="12"><div class="wrap">
+<div class="chsw"></div>
+<p class="kick">Seconde · Chapitre 12 · Géométrie</p><h1>Droites</h1>
+<p class="lead">Une droite, c'est un point et une direction. Le déterminant du chapitre 11 transforme cette idée en équation : on peut alors tracer une droite, savoir si un point lui appartient, et comparer deux droites par le calcul.</p>
+<div class="tiles">
+<a class="tile" href="#eq-cartesienne"><span class="glyph">ax+by+c</span><span><b>1. Équation cartésienne</b><small>Vecteur directeur, équation, position relative</small></span></a>
+<a class="tile" href="#eq-reduite"><span class="glyph">y=mx+p</span><span><b>2. Équation réduite et pente</b><small>Pente, tracé, droites parallèles</small></span></a>
+<a class="tile" href="#projete"><span class="glyph">⊥</span><span><b>3. Projeté orthogonal</b><small>Le point le plus proche</small></span></a>
+<a class="tile" href="#bilan-droites"><span class="glyph">✓</span><span><b>Bilan de synthèse</b><small>Problèmes et QCM aléatoire</small></span></a>
+</div></div></header>
+
+<section class="part band" id="eq-cartesienne" data-chap="12" style="padding-top:0"><div class="wrap">
+<div class="parthead"><h2>1. Vecteur directeur et équation cartésienne</h2><div class="jump"><button data-go="p12a-lecon">Leçon</button><button data-go="p12a-types">Exercices-types</button><button data-go="p12a-train">S'entraîner</button></div></div>
+<h3 class="sub" id="p12a-lecon">La leçon</h3>
+<div class="lesson">
+<article class="def"><div class="sym">→</div><div><h3>Vecteur directeur</h3>
+<p>Un <b>vecteur directeur</b> d'une droite $d$ est un vecteur non nul qui a la direction de $d$. Si $A$ et $B$ sont deux points distincts de $d$, $\overrightarrow{AB}$ en est un.</p>
+<div id="f12a"></div>
+<p>Une droite a une infinité de vecteurs directeurs, tous colinéaires : ici $\vec u\begin{pmatrix}2\\1\end{pmatrix}$, mais aussi $\begin{pmatrix}4\\2\end{pmatrix}$ ou $\begin{pmatrix}-2\\-1\end{pmatrix}$.</p></div></article>
+<article class="def"><div class="sym">=0</div><div><h3>Équation cartésienne</h3>
+<p>Toute droite a une équation de la forme $ax+by+c=0$, avec $a$ et $b$ non tous les deux nuls : un point $M(x\,;y)$ est sur la droite si et seulement si ses coordonnées vérifient l'équation.</p>
+<p>Réciproquement, $ax+by+c=0$ est l'équation d'une droite de vecteur directeur $\vec u\begin{pmatrix}-b\\a\end{pmatrix}$.</p>
+<div class="key"><span class="hand">D'où vient l'équation ?</span><br>Soit $d$ passant par $A(x_A\,;y_A)$, de vecteur directeur $\vec u\begin{pmatrix}\alpha\\\beta\end{pmatrix}$. Un point $M(x\,;y)$ est sur $d$ si et seulement si $\overrightarrow{AM}$ et $\vec u$ sont colinéaires, c'est-à-dire<br>$\det(\overrightarrow{AM},\vec u)=(x-x_A)\beta-(y-y_A)\alpha=0$.<br>En développant, on obtient bien $ax+by+c=0$ avec $a=\beta$ et $b=-\alpha$.</div>
+<p>Une droite a une infinité d'équations cartésiennes : on peut tout multiplier par un même nombre non nul. $\;2x-y+3=0$ et $4x-2y+6=0$ décrivent la même droite.</p></div></article>
+<article class="def"><div class="sym">∥</div><div><h3>Position relative</h3>
+<p>Deux droites sont <b>parallèles</b> si et seulement si leurs vecteurs directeurs sont colinéaires (déterminant nul). Sinon, elles sont <b>sécantes</b> : elles se coupent en un seul point.</p></div></article>
+</div>
+<h3 class="sub" id="p12a-types">Exercices-types corrigés</h3>
+<div class="ex"><h3>Exercice-type 1 · Équation par la méthode du déterminant</h3><p class="stmt">Déterminer une équation cartésienne de la droite $d$ passant par $A(2\,;-1)$ et de vecteur directeur $\vec u\begin{pmatrix}3\\4\end{pmatrix}$.</p>
+<details><summary>Voir la correction</summary><div class="sol"><p>$M(x\,;y)\in d$ si et seulement si $\det(\overrightarrow{AM},\vec u)=0$, avec $\overrightarrow{AM}\begin{pmatrix}x-2\\y+1\end{pmatrix}$.</p>
+<p>$\begin{vmatrix}x-2&3\\y+1&4\end{vmatrix}=4(x-2)-3(y+1)=4x-8-3y-3=4x-3y-11$.</p><p>Une équation de $d$ : $4x-3y-11=0$. Vérification avec $A$ : $8+3-11=0$ ✓.</p></div></details></div>
+<div class="ex"><h3>Exercice-type 2 · Par deux points</h3><p class="stmt">Déterminer une équation cartésienne de la droite $(BC)$ avec $B(-1\,;3)$ et $C(3\,;1)$.</p>
+<details><summary>Voir la correction</summary><div class="sol"><p>$\overrightarrow{BC}\begin{pmatrix}4\\-2\end{pmatrix}$ est un vecteur directeur. $M(x\,;y)\in(BC)$ si et seulement si $\begin{vmatrix}x+1&4\\y-3&-2\end{vmatrix}=-2(x+1)-4(y-3)=0$.</p>
+<p>Soit $-2x-4y+10=0$, ou en divisant par $-2$ : $x+2y-5=0$.</p></div></details></div>
+<div class="ex"><h3>Exercice-type 3 · Tracer à partir de l'équation</h3><p class="stmt">Tracer la droite $d$ d'équation $2x-3y+6=0$.</p>
+<details><summary>Voir la correction</summary><div class="sol"><p>Un point : pour $x=0$, $-3y+6=0$ donne $y=2$. Le point $A(0\,;2)$ est sur $d$.</p><p>Un vecteur directeur : $a=2$, $b=-3$, donc $\vec u\begin{pmatrix}3\\2\end{pmatrix}$. Depuis $A$, on avance de $3$ et on monte de $2$ : on arrive en $(3\,;4)$.</p><div id="f12c"></div></div></details></div>
+<h3 class="sub" id="p12a-train">S'entraîner</h3>
+<div class="cards">
+<section class="card" data-ex="vdirlire"><h3>Lire un vecteur directeur</h3><p>Sur une droite tracée dans un repère.</p></section>
+<section class="card" data-ex="vdireq"><h3>Vecteur directeur et équation</h3><p>Le réflexe $\begin{pmatrix}-b\\a\end{pmatrix}$.</p></section>
+<section class="card" data-ex="eqcart"><h3>Trouver une équation cartésienne</h3><p>Un point et un vecteur, ou deux points.</p></section>
+<section class="card" data-ex="posrel"><h3>Parallèles ou sécantes ?</h3><p>Avec les équations cartésiennes.</p></section>
+</div>
+</div></section>
+
+<section class="part band" id="eq-reduite" data-chap="12" style="padding-top:0"><div class="wrap">
+<div class="parthead"><h2>2. Équation réduite et pente</h2><div class="jump"><button data-go="p12b-lecon">Leçon</button><button data-go="p12b-types">Exercices-types</button><button data-go="p12b-train">S'entraîner</button></div></div>
+<h3 class="sub" id="p12b-lecon">La leçon</h3>
+<div class="lesson">
+<article class="def"><div class="sym">y=</div><div><h3>Deux sortes de droites</h3>
+<ul><li>Si $d$ n'est pas parallèle à l'axe des ordonnées, elle a une unique équation de la forme $y=mx+p$, son <b>équation réduite</b>. $m$ est la <b>pente</b> (ou coefficient directeur), $p$ l'<b>ordonnée à l'origine</b>. C'est la courbe de la fonction affine $x\mapsto mx+p$ du chapitre 9.</li>
+<li>Si $d$ est parallèle à l'axe des ordonnées, son équation est de la forme $x=n$ : tous ses points ont la même abscisse, et elle n'a pas de pente.</li></ul>
+<p>Pour passer d'une équation cartésienne à l'équation réduite, on isole $y$ : $\;4x+2y-1=0\iff y=-2x+\frac12$.</p></div></article>
+<article class="def"><div class="sym">m</div><div><h3>Le traceur de droites</h3>
+<p>Fais varier la pente $m$ et l'ordonnée à l'origine $p$, et regarde la droite bouger.</p>
+<div class="traceur" id="traceur"><div class="trow"><label>$m$ <input type="range" min="-4" max="4" step="0.5" value="1" data-k="m"></label><label>$p$ <input type="range" min="-4" max="4" step="1" value="1" data-k="p"></label></div><p class="tout" aria-live="polite"></p><div class="tplot"></div></div>
+<p>Retiens : $m\gt0$, la droite monte ; $m\lt0$, elle descend ; $m=0$, elle est horizontale. Plus $|m|$ est grand, plus elle est raide. Le vecteur $\begin{pmatrix}1\\m\end{pmatrix}$ est toujours un vecteur directeur.</p></div></article>
+<article class="def"><div class="sym">Δy/Δx</div><div><h3>Pente par deux points et parallélisme</h3>
+<p>Si $A$ et $B$ sont sur $d$ avec $x_A\neq x_B$, la pente est $m=\dfrac{y_B-y_A}{x_B-x_A}$ : la variation verticale divisée par la variation horizontale.</p>
+<p>Deux droites d'équations $y=mx+p$ et $y=m'x+p'$ sont <b>parallèles</b> si et seulement si $m=m'$. Deux droites $x=n$ et $x=n'$ sont toujours parallèles.</p></div></article>
+</div>
+<h3 class="sub" id="p12b-types">Exercices-types corrigés</h3>
+<div class="ex"><h3>Exercice-type 1 · Équation réduite par deux points</h3><p class="stmt">$A(-2\,;7)$ et $B(3\,;-3)$. Déterminer l'équation réduite de $(AB)$.</p>
+<details><summary>Voir la correction</summary><div class="sol"><p>$m=\dfrac{-3-7}{3-(-2)}=\dfrac{-10}{5}=-2$, donc $y=-2x+p$.</p><p>$A$ est sur la droite : $7=-2\times(-2)+p$, d'où $p=3$. &nbsp;Équation réduite : $y=-2x+3$.</p></div></details></div>
+<div class="ex"><h3>Exercice-type 2 · Le point appartient-il à la droite ?</h3><p class="stmt">$d$ : $y=6x-17$. Les points $E(25\,;133)$ et $F(-40\,;-258)$ sont-ils sur $d$ ?</p>
+<details><summary>Voir la correction</summary><div class="sol"><p>$6\times25-17=133$ : les coordonnées de $E$ vérifient l'équation, $E\in d$.</p><p>$6\times(-40)-17=-257\neq-258$ : $F\notin d$, même s'il en est très proche.</p></div></details></div>
+<div class="ex"><h3>Exercice-type 3 · Une parallèle passant par un point</h3><p class="stmt">Déterminer l'équation réduite de la droite $d'$ parallèle à $d$ : $y=\frac12x-4$ et passant par $C(6\,;1)$.</p>
+<details><summary>Voir la correction</summary><div class="sol"><p>Parallèles : même pente, donc $d'$ : $y=\frac12x+p$. Avec $C$ : $1=3+p$, soit $p=-2$. &nbsp;$d'$ : $y=\frac12x-2$.</p></div></details></div>
+<h3 class="sub" id="p12b-train">S'entraîner</h3>
+<div class="cards">
+<section class="card" data-ex="eqred"><h3>Cartésienne vers réduite</h3><p>Isoler $y$, ou reconnaître $x=n$.</p></section>
+<section class="card" data-ex="pente2p"><h3>Équation réduite par deux points</h3><p>Pente, puis ordonnée à l'origine.</p></section>
+<section class="card" data-ex="apparty"><h3>Le point est-il sur la droite ?</h3><p>Avec de grands nombres, pas de lecture graphique possible.</p></section>
+<section class="card" data-ex="posred"><h3>Parallèles ou sécantes ?</h3><p>Avec les équations réduites, parfois écrites dans le désordre.</p></section>
+<section class="card" data-ex="inter12"><h3>Point d'intersection</h3><p>Deux droites sécantes données par leur équation réduite.</p></section>
+</div>
+</div></section>
+
+<section class="part band" id="projete" data-chap="12" style="padding-top:0"><div class="wrap">
+<div class="parthead"><h2>3. Projeté orthogonal d'un point sur une droite</h2><div class="jump"><button data-go="p12c-lecon">Leçon</button><button data-go="p12c-types">Exercice-type</button><button data-go="p12c-train">S'entraîner</button></div></div>
+<h3 class="sub" id="p12c-lecon">La leçon</h3>
+<p class="key"><b>À noter.</b> Le projeté orthogonal ne figure plus dans le programme de seconde de 2026. Cette partie est gardée en approfondissement, car elle relie Pythagore et la notion de distance.</p>
+<div class="lesson">
+<article class="def"><div class="sym">⊥</div><div><h3>Définition</h3>
+<p>Le <b>projeté orthogonal</b> d'un point $M$ sur une droite $d$ est le point $H$ où la perpendiculaire à $d$ passant par $M$ coupe $d$. Si $M$ est sur $d$, son projeté est $M$ lui-même.</p><div id="f12d"></div></div></article>
+<article class="def"><div class="sym">min</div><div><h3>Le point le plus proche</h3>
+<p>$H$ est le point de $d$ le plus proche de $M$. La longueur $MH$ s'appelle la <b>distance</b> du point $M$ à la droite $d$.</p>
+<div class="key"><span class="hand">Démonstration</span><br>Soit $N$ un autre point de $d$. Le triangle $MHN$ est rectangle en $H$, donc par Pythagore $MN^2=MH^2+HN^2\gt MH^2$, puisque $HN\neq0$. Ainsi $MN\gt MH$.</div></div></article>
+</div>
+<h3 class="sub" id="p12c-types">Exercice-type corrigé</h3>
+<div class="ex"><h3>Lire des projetés sur un quadrillage</h3><div id="f12e"></div><p class="stmt">Donner le projeté orthogonal de : &nbsp;a) $N$ sur $(AB)$ &nbsp;b) $G$ sur $(AD)$ &nbsp;c) $D$ sur $(AF)$ &nbsp;d) $B$ sur $(EF)$.</p>
+<details><summary>Voir la correction</summary><div class="sol"><p>a) $(AB)$ est horizontale : on descend verticalement depuis $N$, on arrive en $L$.</p><p>b) $(AD)$ est verticale : on se déplace horizontalement depuis $G$, on arrive en $I$.</p><p>c) $AEFD$ est un carré : ses diagonales $(AF)$ et $(DE)$ sont perpendiculaires et se coupent en $G$. Le projeté de $D$ sur $(AF)$ est $G$.</p><p>d) $(EF)$ est verticale : depuis $B$, on se déplace horizontalement jusqu'en $E$.</p></div></details></div>
+<h3 class="sub" id="p12c-train">S'entraîner</h3>
+<div class="cards">
+<section class="card" data-ex="projq"><h3>Quel est le projeté ?</h3><p>Quatre questions tirées au hasard sur la figure.</p></section>
+</div>
+</div></section>
+
+<section class="part band" id="bilan-droites" data-chap="12" style="padding-top:0"><div class="wrap">
+<div class="parthead"><h2>Bilan de synthèse</h2><div class="jump"><button data-go="b12-pb">Problèmes</button><button data-go="b12-qcm">QCM aléatoire</button></div></div>
+<h3 class="sub" id="b12-pb">Problèmes corrigés</h3>
+<div class="ex"><h3>Exercice 1 · Le point d'intersection</h3><p class="stmt">$d_1$ : $y=2x-3$ et $d_2$ : $y=-x+6$. Justifier que les droites sont sécantes et calculer les coordonnées de leur point d'intersection.</p>
+<details><summary>Voir la correction</summary><div class="sol"><p>Les pentes $2$ et $-1$ sont différentes : les droites sont sécantes.</p><p>Au point d'intersection, les deux $y$ sont égaux : $2x-3=-x+6$, donc $3x=9$ et $x=3$. Puis $y=2\times3-3=3$.</p><div id="f12f"></div><p>Le point d'intersection est $K(3\,;3)$. Vérification dans $d_2$ : $-3+6=3$ ✓. Le chapitre 13 généralise cette méthode avec les systèmes.</p></div></details></div>
+<div class="ex"><h3>Exercice 2 · La trajectoire du drone</h3><p class="stmt">Un drone vole en ligne droite de $A(-1\,;2)$ à $B(5\,;5)$. 1. Donner l'équation réduite de sa trajectoire. 2. Passe-t-il au-dessus de la balise $C(3\,;4)$ ? 3. En quel point coupe-t-il l'axe des ordonnées ?</p>
+<details><summary>Voir la correction</summary><div class="sol"><p>1. $m=\dfrac{5-2}{5-(-1)}=\dfrac12$. Avec $A$ : $2=-\frac12+p$, donc $p=\frac52$. Trajectoire : $y=\frac12x+\frac52$.</p><p>2. $\frac12\times3+\frac52=4$ : oui, $C$ est sur la trajectoire.</p><p>3. En $x=0$ : $y=p=2{,}5$. Le point $(0\,;2{,}5)$.</p></div></details></div>
+<div class="ex"><h3>Exercice 3 · Une parallèle par un point extérieur</h3><p class="stmt">$d$ : $y=-3x+2$ et $P(2\,;1)$. 1. Justifier que $P\notin d$. 2. Donner l'équation de la parallèle $d_1$ à $d$ passant par $P$. 3. La droite $d_2$ de vecteur directeur $\begin{pmatrix}-2\\6\end{pmatrix}$ est-elle parallèle à $d_1$ ?</p>
+<details><summary>Voir la correction</summary><div class="sol"><p>1. $-3\times2+2=-4\neq1$ : $P\notin d$.</p><p>2. $d_1$ : $y=-3x+p$ et $1=-6+p$, donc $p=7$ : $y=-3x+7$.</p><p>3. Sa pente est $\frac{6}{-2}=-3$ : même pente que $d_1$, donc parallèle (ou confondue).</p></div></details></div>
+<div class="ex"><h3>Exercice 4 · Alignés grâce à une équation</h3><p class="stmt">$A(-2\,;-7)$, $B(1\,;-1)$, $C(4\,;5)$. Déterminer l'équation de $(BC)$, puis conclure sur l'alignement de $A$, $B$, $C$.</p>
+<details><summary>Voir la correction</summary><div class="sol"><p>$m=\frac{5-(-1)}{4-1}=2$ et $-1=2+p$ donne $p=-3$ : $(BC)$ : $y=2x-3$.</p><p>$2\times(-2)-3=-7$ : les coordonnées de $A$ vérifient l'équation. Les trois points sont alignés.</p></div></details></div>
+<div class="ex"><h3>Exercice 5 · Distance d'un point à une droite</h3><p class="stmt">$ABC$ est un triangle avec $AB=8$, $BC=15$ et $AC=17$. Quelle est la distance du point $C$ à la droite $(AB)$ ?</p>
+<details><summary>Voir la correction</summary><div class="sol"><p>$AB^2+BC^2=64+225=289=17^2=AC^2$ : le triangle est rectangle en $B$, donc $(BC)\perp(AB)$.</p><p>Le projeté de $C$ sur $(AB)$ est donc $B$, et la distance cherchée est $CB=15$.</p></div></details></div>
+<div class="ex"><h3>Exercice 6 · Un programme pour l'équation réduite</h3><p class="stmt">Écrire une fonction Python qui reçoit deux points d'abscisses différentes et renvoie la pente et l'ordonnée à l'origine de la droite qui les relie.</p>
+<details><summary>Voir la correction</summary><div class="sol"><pre class="code"><code>def equation_reduite(xA, yA, xB, yB):
+    m = (yB - yA) / (xB - xA)
+    p = yA - m * xA
+    return m, p
+
+print(equation_reduite(-2, 7, 3, -3))   # (-2.0, 3.0)</code></pre><p>Si $x_A=x_B$, Python provoque une division par zéro : c'est le cas d'une droite d'équation $x=n$, qui n'a pas de pente.</p></div></details></div>
+<div class="ex"><h3>Exercice 7 · Approfondissement : au-dessus ou au-dessous ?</h3><p class="stmt">$d$ : $y=2x-1$. 1. Le point $P(1\,;3)$ est-il au-dessus ou au-dessous de $d$ ? Et $Q(3\,;2)$ ? 2. Décrire l'ensemble des points $M(x\,;y)$ tels que $y\gt2x-1$.</p>
+<details><summary>Voir la correction</summary><div class="sol"><p>1. Le point de $d$ d'abscisse $1$ a pour ordonnée $2\times1-1=1$. Celle de $P$ vaut $3\gt1$ : $P$ est au-dessus de $d$. Pour $x=3$ : $2\times3-1=5$ et $2\lt5$, donc $Q$ est au-dessous.</p><p>2. $M$ est au-dessus de $d$ exactement quand son ordonnée dépasse celle du point de $d$ de même abscisse, c'est-à-dire quand $y\gt2x-1$. C'est le demi-plan colorié, droite exclue.</p><div id="f12g"></div></div></details></div>
+<h3 class="sub" id="b12-qcm">QCM aléatoire</h3>
+<div class="cards"><section class="card" data-ex="qcm12"><h3>Bilan flash</h3><p>Huit questions sur tout le chapitre.</p></section></div>
+</div></section>

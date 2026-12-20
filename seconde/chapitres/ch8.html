@@ -1,0 +1,147 @@
+<!-- ===================== CHAPITRE 8 ===================== -->
+<header class="hero band" data-chap="8"><div class="wrap">
+<div class="chsw"></div>
+<p class="kick">Seconde · Chapitre 8 · Fonctions</p><h1>Les fonctions de référence</h1>
+<p class="lead">Six courbes à connaître par cœur : carré, racine carrée, valeur absolue, inverse, cube, et leurs symétries. Une fois qu'on les a en tête, on résout beaucoup d'équations d'un simple coup d'œil.</p>
+<div class="tiles">
+<a class="tile" href="#paire-impaire"><span class="glyph">f(−x)</span><span><b>1. Paire, impaire</b><small>Symétries d'une courbe, démonstration par le calcul</small></span></a>
+<a class="tile" href="#carre-racine"><span class="glyph">x²</span><span><b>2. Carré, racine, valeur absolue</b><small>Courbes, comparaisons, $x^2=a$</small></span></a>
+<a class="tile" href="#inverse-cube"><span class="glyph">1/x</span><span><b>3. Inverse et cube</b><small>Hyperbole, images, antécédents, inéquations</small></span></a>
+<a class="tile" href="#bilan-reference"><span class="glyph">✓</span><span><b>Bilan de synthèse</b><small>Problèmes et QCM aléatoire</small></span></a>
+</div></div></header>
+
+<section class="part band" id="paire-impaire" data-chap="8" style="padding-top:0"><div class="wrap">
+<div class="parthead"><h2>1. Fonction paire, fonction impaire</h2><div class="jump"><button data-go="p8a-lecon">Leçon</button><button data-go="p8a-types">Exercices-types</button><button data-go="p8a-train">S'entraîner</button></div></div>
+<h3 class="sub" id="p8a-lecon">La leçon</h3>
+<div class="lesson">
+<article class="def"><div class="sym">⟷</div><div><h3>Paire : la courbe a un miroir vertical</h3>
+<p>Une fonction $f$ est <b>paire</b> lorsque sa courbe est <b>symétrique par rapport à l'axe des ordonnées</b>. Plier la feuille le long de cet axe superpose les deux moitiés.</p>
+<p>Par le calcul : pour tout $x$ de l'ensemble de définition, $-x$ en fait aussi partie et $\;f(-x)=f(x)$.</p>
+<div id="pl8a"></div>
+<p>Ici $f(x)=\frac12x^2-1$ : les points d'abscisses $-2$ et $2$ ont la même ordonnée, $f(-2)=f(2)=1$.</p></div></article>
+<article class="def"><div class="sym">↻</div><div><h3>Impaire : la courbe tient en faisant un demi-tour</h3>
+<p>Une fonction $f$ est <b>impaire</b> lorsque sa courbe est <b>symétrique par rapport à l'origine</b> du repère : un demi-tour autour de $O$ la laisse inchangée.</p>
+<p>Par le calcul : pour tout $x$ de l'ensemble de définition, $-x$ en fait aussi partie et $\;f(-x)=-f(x)$.</p>
+<div id="pl8b"></div>
+<p>Ici $f(x)=\frac14x^3-\frac12x$ : $f(2)=1$ et $f(-2)=-1$. Une fonction impaire définie en $0$ vérifie toujours $f(0)=0$.</p></div></article>
+<div class="method"><h3>Méthode · Étudier la parité en trois temps</h3>
+<ol><li><b>Le domaine</b> : il doit être symétrique par rapport à $0$ ($\mathbb{R}$, $\mathbb{R}\setminus\{0\}$, $[-3\,;3]$…). Sinon, la fonction n'est ni paire ni impaire.</li>
+<li><b>Le calcul</b> : on écrit $f(-x)$ en mettant $-x$ <b>entre parenthèses</b>, puis on simplifie avec $(-x)^2=x^2$, $(-x)^3=-x^3$.</li>
+<li><b>La comparaison</b> : si on retrouve $f(x)$, elle est paire ; si on retrouve $-f(x)$, elle est impaire.</li></ol>
+<div class="key"><span class="hand">Pour prouver « ni l'une ni l'autre »</span><br>Un seul contre-exemple suffit : un nombre $a$ tel que $f(-a)\neq f(a)$ <b>et</b> $f(-a)\neq -f(a)$.</div>
+<div class="key"><span class="hand">Le test des exposants</span><br>Une somme de termes en $x^0, x^2, x^4\ldots$ est paire. Une somme de termes en $x, x^3, x^5\ldots$ est impaire. Un mélange des deux n'est ni paire ni impaire.</div></div>
+</div>
+<h3 class="sub" id="p8a-types">Exercices-types corrigés</h3>
+<div class="ex"><h3>Exercice-type 1 · Démontrer qu'une fonction est paire</h3><p class="stmt">$f$ est définie sur $\mathbb{R}$ par $f(x)=2x^2-5$. Montrer que $f$ est paire.</p>
+<details><summary>Voir la correction</summary><div class="sol"><p>$\mathbb{R}$ est symétrique par rapport à $0$.</p><p>$f(-x)=2(-x)^2-5=2x^2-5=f(x)$.</p><p>Donc $f$ est paire : sa courbe est symétrique par rapport à l'axe des ordonnées.</p></div></details></div>
+<div class="ex"><h3>Exercice-type 2 · Démontrer qu'une fonction est impaire</h3><p class="stmt">$g$ est définie sur $\mathbb{R}$ par $g(x)=x^3+4x$. Montrer que $g$ est impaire.</p>
+<details><summary>Voir la correction</summary><div class="sol"><p>$g(-x)=(-x)^3+4\times(-x)=-x^3-4x$.</p><p>Et $-g(x)=-(x^3+4x)=-x^3-4x$.</p><p>On a bien $g(-x)=-g(x)$ : $g$ est impaire, sa courbe est symétrique par rapport à l'origine.</p></div></details></div>
+<div class="ex"><h3>Exercice-type 3 · Ni paire, ni impaire</h3><p class="stmt">$h$ est définie sur $\mathbb{R}$ par $h(x)=x^2+x$. Montrer que $h$ n'est ni paire ni impaire.</p>
+<details><summary>Voir la correction</summary><div class="sol"><p>On teste avec $a=1$ : $h(1)=1+1=2$ et $h(-1)=1-1=0$.</p><p>$h(-1)\neq h(1)$ : $h$ n'est pas paire. $\;h(-1)\neq -h(1)=-2$ : $h$ n'est pas impaire.</p></div></details></div>
+<h3 class="sub" id="p8a-train">S'entraîner</h3>
+<div class="cards">
+<section class="card" data-ex="parg"><h3>Lire la parité sur une courbe</h3><p>Miroir vertical, demi-tour autour de l'origine, ou rien du tout ?</p></section>
+<section class="card" data-ex="parc"><h3>Étudier la parité par le calcul</h3><p>Calcule $f(-x)$, puis compare.</p></section>
+<section class="card" data-ex="parv"><h3>Utiliser la parité</h3><p>Connaître $f(a)$ suffit-il pour connaître $f(-a)$ ?</p></section>
+</div>
+</div></section>
+
+<section class="part band" id="carre-racine" data-chap="8" style="padding-top:0"><div class="wrap">
+<div class="parthead"><h2>2. Fonctions carré, racine carrée et valeur absolue</h2><div class="jump"><button data-go="p8b-lecon">Leçon</button><button data-go="p8b-types">Exercices-types</button><button data-go="p8b-train">S'entraîner</button></div></div>
+<h3 class="sub" id="p8b-lecon">La leçon</h3>
+<div class="lesson">
+<article class="def"><div class="sym">x²</div><div><h3>La fonction carré</h3>
+<p>Elle est définie sur $\mathbb{R}$ par $f(x)=x^2$. Sa courbe s'appelle une <b>parabole</b>.</p>
+<ul><li><b>Paire</b> : $(-x)^2=x^2$, la parabole est symétrique par rapport à l'axe des ordonnées.</li>
+<li><b>Toujours positive</b> : $x^2\geq0$, avec un minimum $0$ atteint en $x=0$.</li>
+<li><b>Pour comparer deux carrés</b>, on compare les distances à $0$ : plus un nombre est loin de $0$, plus son carré est grand. Ainsi $(-3)^2\gt 2^2$ car $-3$ est plus loin de $0$ que $2$.</li></ul></div></article>
+<article class="def"><div class="sym">x²=a</div><div><h3>Combien de solutions pour $x^2=a$ ?</h3>
+<p>On trace la droite horizontale $y=a$ et on compte ses points communs avec la parabole.</p>
+<div id="pl8c"></div>
+<ul><li>Si $a\lt 0$ : <b>aucune solution</b> (la droite passe sous la parabole).</li><li>Si $a=0$ : <b>une solution</b>, $x=0$.</li><li>Si $a\gt 0$ : <b>deux solutions</b>, $x=\sqrt{a}$ et $x=-\sqrt{a}$.</li></ul></div></article>
+<article class="def"><div class="sym">√x</div><div><h3>La fonction racine carrée</h3>
+<p>Elle est définie sur $[0\,;+\infty[$ par $f(x)=\sqrt{x}$ : on ne prend pas la racine carrée d'un nombre négatif. Elle n'est donc ni paire ni impaire.</p>
+<p>Sur $[0\,;+\infty[$, elle « défait » le carré : $\sqrt{x^2}=x$. Les deux courbes y sont symétriques par rapport à la droite $y=x$.</p>
+<div id="pl8d"></div>
+<div class="key"><span class="hand">Qui est au-dessus ?</span><br>Sur $[0\,;1]$ : $\;x^2\leq x\leq \sqrt{x}$. Sur $[1\,;+\infty[$ : $\;\sqrt{x}\leq x\leq x^2$. Par exemple $0{,}5^2=0{,}25$ mais $3^2=9$.<br><b>Démonstration</b> pour $x\geq0$ : $x^2-x=x(x-1)$. Le facteur $x$ est positif, et $x-1$ est négatif sur $[0\,;1]$, positif ensuite.</div></div></article>
+<article class="def"><div class="sym">|x|</div><div><h3>La fonction valeur absolue</h3>
+<p>Elle est définie sur $\mathbb{R}$ par $f(x)=|x|$, la distance de $x$ à $0$ (chapitre 1) : $|x|=x$ si $x\geq0$ et $|x|=-x$ si $x\lt 0$.</p>
+<div id="pl8e"></div>
+<p>Sa courbe est un « V » formé de deux demi-droites. Elle est <b>paire</b>, car $|-x|=|x|$, et toujours positive. Le lien avec la racine carrée : $\sqrt{x^2}=|x|$ pour tout réel $x$.</p></div></article>
+</div>
+<h3 class="sub" id="p8b-types">Exercices-types corrigés</h3>
+<div class="ex"><h3>Exercice-type 1 · Comparer sans calculatrice</h3><p class="stmt">Comparer $(-2{,}7)^2$ et $1{,}9^2$, puis $\sqrt{0{,}3}$ et $\sqrt{0{,}03}$.</p>
+<details><summary>Voir la correction</summary><div class="sol"><p>$-2{,}7$ est à la distance $2{,}7$ de $0$, et $1{,}9$ à la distance $1{,}9$. Le plus éloigné de $0$ a le plus grand carré : $(-2{,}7)^2\gt 1{,}9^2$.</p><p>La racine carrée range les nombres positifs dans le même ordre : $0{,}03\lt 0{,}3$ donc $\sqrt{0{,}03}\lt\sqrt{0{,}3}$.</p></div></details></div>
+<div class="ex"><h3>Exercice-type 2 · Résoudre des équations avec un carré</h3><p class="stmt">Résoudre : 1. $\;3x^2-7=41$ &nbsp; 2. $\;(2x-1)^2=25$ &nbsp; 3. $\;x^2+6=2$</p>
+<details><summary>Voir la correction</summary><div class="sol"><p>1. $3x^2=48$, donc $x^2=16$ : $S=\{-4\,;4\}$.</p><p>2. Le carré de $2x-1$ vaut $25$, donc $2x-1=5$ ou $2x-1=-5$. D'où $x=3$ ou $x=-2$ : $S=\{-2\,;3\}$.</p><p>3. $x^2=-4$ : un carré n'est jamais négatif, $S=\varnothing$.</p></div></details></div>
+<div class="ex"><h3>Exercice-type 3 · Inéquations avec carré et racine</h3><p class="stmt">Résoudre : 1. $\;x^2\leq 9$ &nbsp; 2. $\;\sqrt{x}\gt 2$</p>
+<details><summary>Voir la correction</summary><div class="sol"><p>1. La parabole est sous la droite $y=9$ entre ses deux points communs d'abscisses $-3$ et $3$ : $S=[-3\,;3]$.</p><p>2. $\sqrt{x}$ dépasse $2$ dès que $x$ dépasse $2^2=4$ (et $x$ doit être positif) : $S=]4\,;+\infty[$.</p></div></details></div>
+<h3 class="sub" id="p8b-train">S'entraîner</h3>
+<div class="cards">
+<section class="card" data-ex="sqcomp"><h3>Comparer des images</h3><p>Carré, racine carrée ou valeur absolue : qui est le plus grand ?</p></section>
+<section class="card" data-ex="sqeq"><h3>Équations avec un carré</h3><p>Aucune, une ou deux solutions ?</p></section>
+<section class="card" data-ex="sqineq"><h3>Inéquations de référence</h3><p>Carré, racine carrée, valeur absolue.</p></section>
+</div>
+</div></section>
+
+<section class="part band" id="inverse-cube" data-chap="8" style="padding-top:0"><div class="wrap">
+<div class="parthead"><h2>3. Fonction inverse, fonction cube</h2><div class="jump"><button data-go="p8c-lecon">Leçon</button><button data-go="p8c-types">Exercices-types</button><button data-go="p8c-train">S'entraîner</button></div></div>
+<h3 class="sub" id="p8c-lecon">La leçon</h3>
+<div class="lesson">
+<article class="def"><div class="sym">1/x</div><div><h3>La fonction inverse</h3>
+<p>Elle est définie sur $\mathbb{R}\setminus\{0\}$ par $f(x)=\dfrac1x$ : on ne divise jamais par $0$. Sa courbe s'appelle une <b>hyperbole</b>, en deux morceaux.</p>
+<div id="pl8f"></div>
+<ul><li><b>Impaire</b> : $\dfrac{1}{-x}=-\dfrac1x$, l'hyperbole est symétrique par rapport à l'origine.</li>
+<li><b>Même signe que $x$</b> : $\dfrac1x\gt0$ si $x\gt0$, et $\dfrac1x\lt0$ si $x\lt0$.</li>
+<li><b>Jamais nulle</b> : $0$ n'a aucun antécédent. Pour $k\neq0$, l'équation $\dfrac1x=k$ a une seule solution : $x=\dfrac1k$.</li></ul>
+<div class="scroll"><table class="vtable"><tr><th>$x$</th><td>$0{,}01$</td><td>$0{,}5$</td><td>$1$</td><td>$2$</td><td>$10$</td><td>$100$</td></tr><tr><th>$\frac1x$</th><td>$100$</td><td>$2$</td><td>$1$</td><td>$0{,}5$</td><td>$0{,}1$</td><td>$0{,}01$</td></tr></table></div>
+<p>Plus $x$ positif est grand, plus son inverse est petit, et inversement.</p></div></article>
+<article class="def"><div class="sym">x³</div><div><h3>La fonction cube</h3>
+<p>Elle est définie sur $\mathbb{R}$ par $f(x)=x^3$. Elle est <b>impaire</b> : $(-x)^3=-x^3$.</p>
+<div id="pl8h"></div>
+<div class="key"><span class="hand">La grande différence avec le carré</span><br>Par la fonction cube, <b>chaque nombre a exactement un antécédent</b>, même un nombre négatif : $x^3=8$ donne $x=2$ et $x^3=-27$ donne $x=-3$. Le cube garde le signe, le carré l'efface.</div></div></article>
+<div class="method"><h3>Méthode · Inéquation avec la fonction inverse</h3>
+<ol><li>On trace la droite $y=k$ et on repère où l'hyperbole est au-dessus (ou au-dessous).</li><li>On n'oublie jamais que $x=0$ est <b>exclu</b> : c'est un bord ouvert.</li><li>Piège : on ne multiplie pas par $x$ sans connaître son signe. Le graphique évite l'erreur.</li></ol></div>
+</div>
+<h3 class="sub" id="p8c-types">Exercices-types corrigés</h3>
+<div class="ex"><h3>Exercice-type 1 · Images et antécédent avec un inverse</h3><p class="stmt">$f$ est définie sur $\mathbb{R}\setminus\{0\}$ par $f(x)=4-\dfrac6x$. Calculer $f(2)$ et $f(-3)$, puis l'antécédent de $7$.</p>
+<details><summary>Voir la correction</summary><div class="sol"><p>$f(2)=4-\dfrac62=4-3=1$ et $f(-3)=4-\dfrac{6}{-3}=4+2=6$.</p><p>$4-\dfrac6x=7$ donne $-\dfrac6x=3$, puis $\dfrac6x=-3$ et $x=\dfrac{6}{-3}=-2$.</p><p>Vérification : $f(-2)=4+3=7$. ✓ L'antécédent de $7$ est $-2$.</p></div></details></div>
+<div class="ex"><h3>Exercice-type 2 · Avec un cube</h3><p class="stmt">$g$ est définie sur $\mathbb{R}$ par $g(x)=2x^3-5$. Calculer $g(-2)$, puis l'antécédent de $49$.</p>
+<details><summary>Voir la correction</summary><div class="sol"><p>$g(-2)=2\times(-2)^3-5=2\times(-8)-5=-21$.</p><p>$2x^3-5=49$ donne $2x^3=54$, puis $x^3=27$, donc $x=3$ (le seul nombre dont le cube vaut $27$).</p></div></details></div>
+<div class="ex"><h3>Exercice-type 3 · Le piège du signe</h3><p class="stmt">Résoudre $\dfrac1x\geq 2$.</p>
+<details><summary>Voir la correction</summary><div class="sol"><div id="pl8g"></div><p>L'hyperbole est au-dessus de la droite $y=2$ seulement pour $x$ entre $0$ (exclu) et $\frac12$ (inclus, car $\frac{1}{1/2}=2$). Pour $x\lt0$, $\frac1x$ est négatif, donc jamais supérieur à $2$.</p><p>$S=\left]0\,;\frac12\right]$. Erreur classique : écrire $x\leq\frac12$, ce qui ajouterait à tort tous les nombres négatifs.</p></div></details></div>
+<h3 class="sub" id="p8c-train">S'entraîner</h3>
+<div class="cards">
+<section class="card" data-ex="invcube"><h3>Images et antécédents</h3><p>Avec un inverse ou un cube.</p></section>
+<section class="card" data-ex="ineq3"><h3>Inéquations avec inverse et cube</h3><p>Attention au signe et à la valeur interdite.</p></section>
+</div>
+</div></section>
+
+<section class="part band" id="bilan-reference" data-chap="8" style="padding-top:0"><div class="wrap">
+<div class="parthead"><h2>Bilan de synthèse</h2><div class="jump"><button data-go="b8-pb">Problèmes</button><button data-go="b8-qcm">QCM aléatoire</button></div></div>
+<h3 class="sub" id="b8-pb">Problèmes corrigés</h3>
+<div class="ex"><h3>Exercice 1 · Devinettes</h3><p class="stmt">Retrouver la fonction de référence qui parle.</p>
+<ol><li>« Je suis définie partout, paire, et ma courbe est faite de deux demi-droites. »</li><li>« Je suis impaire, mais je ne suis pas définie en $0$. »</li><li>« Je ne suis ni paire ni impaire, car je refuse les nombres négatifs. »</li><li>« Je suis impaire et tout nombre a exactement un antécédent par moi. »</li><li>« Je suis paire, et $-4$ n'a aucun antécédent par moi, mais $4$ en a deux. »</li></ol>
+<details><summary>Voir la correction</summary><div class="sol"><p>1. La valeur absolue. &nbsp;2. L'inverse. &nbsp;3. La racine carrée. &nbsp;4. Le cube. &nbsp;5. Le carré (antécédents de $4$ : $-2$ et $2$). Le carré et la valeur absolue sont les deux paires, mais seule la valeur absolue a une courbe en « V ».</p></div></details></div>
+<div class="ex"><h3>Exercice 2 · Une courbe en deux morceaux</h3>
+<p class="stmt">$f$ est définie sur $[-2\,;4]$ par $f(x)=x^2$ si $x\leq1$ et $f(x)=\dfrac1x$ si $x\gt1$.</p>
+<ol><li>Calculer $f(-1{,}5)$, $f(1)$ et $f(3)$.</li><li>Tracer la courbe de $f$.</li><li>Quels nombres ont pour image $\frac14$ ?</li></ol>
+<details><summary>Voir la correction</summary><div class="sol">
+<p>1. $f(-1{,}5)=(-1{,}5)^2=2{,}25$ ; $\;f(1)=1^2=1$ ; $\;f(3)=\frac13$.</p><div id="pl8i"></div>
+<p>2. Un morceau de parabole sur $[-2\,;1]$, puis un morceau d'hyperbole sur $]1\,;4]$. Les deux se raccordent au point $(1\,;1)$.</p>
+<p>3. Sur $[-2\,;1]$ : $x^2=\frac14$ donne $x=-\frac12$ ou $x=\frac12$. Sur $]1\,;4]$ : $\frac1x=\frac14$ donne $x=4$. Trois antécédents : $-\frac12$, $\frac12$ et $4$.</p></div></details></div>
+<div class="ex"><h3>Exercice 3 · Compléter grâce à la parité</h3>
+<p class="stmt">$f$ est impaire sur $\mathbb{R}$. Compléter le tableau sans connaître l'expression de $f$.</p>
+<div class="scroll"><table class="vtable"><tr><th>$x$</th><td>$-4$</td><td>$-1$</td><td>$0$</td><td>$1$</td><td>$2$</td><td>$4$</td></tr><tr><th>$f(x)$</th><td>$\ldots$</td><td>$3$</td><td>$\ldots$</td><td>$\ldots$</td><td>$-5$</td><td>$7$</td></tr></table></div>
+<details><summary>Voir la correction</summary><div class="sol"><p>$f(-x)=-f(x)$ : $f(-4)=-f(4)=-7$, $f(1)=-f(-1)=-3$, et $f(0)=-f(0)$ impose $f(0)=0$. On en déduit aussi $f(-2)=5$.</p></div></details></div>
+<div class="ex"><h3>Exercice 4 · $x$, $x^2$ ou $x^3$ : qui gagne ?</h3>
+<p class="stmt">1. Calculer $x$, $x^2$ et $x^3$ pour $x=0{,}5$ puis pour $x=3$. &nbsp;2. Démontrer que pour $x\geq0$, $x^3-x^2$ a le même signe que $x-1$. &nbsp;3. Conclure.</p>
+<details><summary>Voir la correction</summary><div class="sol"><p>1. Pour $0{,}5$ : $0{,}5$ ; $0{,}25$ ; $0{,}125$. Pour $3$ : $3$ ; $9$ ; $27$.</p><div id="pl8j"></div>
+<p>2. $x^3-x^2=x^2(x-1)$, et $x^2\geq0$ : le signe est celui de $x-1$.</p><p>3. Sur $[0\,;1]$ : $x^3\leq x^2\leq x$. Sur $[1\,;+\infty[$ : $x\leq x^2\leq x^3$. Les trois courbes se croisent en $(0\,;0)$ et en $(1\,;1)$.</p></div></details></div>
+<div class="ex"><h3>Exercice 5 · Le carrelage</h3>
+<p class="stmt">Un carreau carré a un côté de $x$ cm. Son aire est $A(x)=x^2$.</p>
+<ol><li>Quelle est l'aire d'un carreau de $15$ cm de côté ?</li><li>Quel côté donne une aire de $900\text{ cm}^2$ ? de $500\text{ cm}^2$ (au mm près) ?</li><li>Quand on double le côté, que devient l'aire ?</li></ol>
+<details><summary>Voir la correction</summary><div class="sol"><p>1. $A(15)=225\text{ cm}^2$.</p><p>2. $x^2=900$ avec $x\gt0$ (une longueur) : $x=\sqrt{900}=30$ cm. Et $x=\sqrt{500}\approx22{,}4$ cm. La racine carrée est la fonction qui « remonte » de l'aire au côté.</p><p>3. $A(2x)=(2x)^2=4x^2$ : l'aire est multipliée par $4$, pas par $2$.</p></div></details></div>
+<h3 class="sub" id="b8-qcm">QCM aléatoire</h3>
+<div class="cards"><section class="card" data-ex="qcm8"><h3>Bilan flash</h3><p>Huit questions sur tout le chapitre.</p></section></div>
+</div></section>

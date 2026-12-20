@@ -1,0 +1,122 @@
+<!-- ===================== CHAPITRE 13 ===================== -->
+<header class="hero band" data-chap="13"><div class="wrap">
+<div class="chsw"></div>
+<p class="kick">Seconde · Chapitre 13 · Géométrie et calcul</p><h1>Systèmes d'équations</h1>
+<p class="lead">Deux inconnues, deux équations : c'est un système. On apprend deux méthodes de calcul. Avec les droites du chapitre 12, on comprend aussi pourquoi un système a une solution, aucune solution ou une infinité de solutions.</p>
+<div class="tiles">
+<a class="tile" href="#substitution"><span class="glyph">x = …</span><span><b>1. Substitution</b><small>Isoler, remplacer, résoudre</small></span></a>
+<a class="tile" href="#combinaisons"><span class="glyph">±</span><span><b>2. Combinaisons</b><small>Éliminer une inconnue</small></span></a>
+<a class="tile" href="#systemes-droites"><span class="glyph">✕</span><span><b>3. Systèmes et droites</b><small>Une, aucune ou une infinité de solutions</small></span></a>
+<a class="tile" href="#bilan-systemes"><span class="glyph">✓</span><span><b>Bilan de synthèse</b><small>Problèmes et QCM aléatoire</small></span></a>
+</div></div></header>
+
+<section class="part band" id="substitution" data-chap="13" style="padding-top:0"><div class="wrap">
+<div class="parthead"><h2>1. Méthode de substitution</h2><div class="jump"><button data-go="p13a-lecon">Leçon</button><button data-go="p13a-types">Exercices-types</button><button data-go="p13a-train">S'entraîner</button></div></div>
+<h3 class="sub" id="p13a-lecon">La leçon</h3>
+<p class="key"><b>À noter.</b> Le programme de seconde de 2026 ne cite plus les systèmes en tant que tels. Il demande seulement de trouver le point d'intersection de deux droites données par leur équation réduite (chapitre 12). Ce chapitre est donc un approfondissement. Il sert beaucoup en physique-chimie et en SES, et les systèmes reviennent en terminale.</p>
+<div class="lesson">
+<article class="def"><div class="sym">{</div><div><h3>Système et solution</h3>
+<p>Un <b>système de deux équations à deux inconnues</b> $x$ et $y$ s'écrit avec une accolade. Une <b>solution</b> est un couple $(x\,;y)$ qui vérifie <b>les deux</b> équations à la fois.</p>
+<p>Exemple : « deux nombres ont pour somme $10$ et pour différence $4$ » se traduit par $\begin{cases}x+y=10\\x-y=4\end{cases}$. Le couple $(7\,;3)$ est solution, car $7+3=10$ et $7-3=4$.</p>
+<div class="key"><span class="hand">Piège</span><br>Le couple $(6\,;4)$ vérifie la première équation, mais pas la seconde : il n'est <b>pas</b> solution. Il faut toujours tester les deux équations.</div></div></article>
+<article class="def"><div class="sym">x=</div><div><h3>La méthode de substitution</h3>
+<ol><li><b>Isoler</b> une inconnue dans une des équations. On choisit de préférence une inconnue dont le coefficient vaut $1$ ou $-1$.</li>
+<li><b>Remplacer</b> cette inconnue par son expression dans l'autre équation : il ne reste qu'une inconnue.</li>
+<li><b>Résoudre</b> cette équation du premier degré.</li>
+<li><b>Revenir</b> à l'expression isolée pour trouver la seconde inconnue, puis vérifier dans les deux équations.</li></ol></div></article>
+</div>
+<h3 class="sub" id="p13a-types">Exercices-types corrigés</h3>
+<div class="ex"><h3>Exercice-type 1 · Le couple est-il solution ?</h3><p class="stmt">$\begin{cases}2x+3y=12\\5x-y=13\end{cases}$. Les couples $(3\,;2)$ et $(0\,;4)$ sont-ils solutions ?</p>
+<details><summary>Voir la correction</summary><div class="sol"><p>Pour $(3\,;2)$ : $2\times3+3\times2=12$ ✓ et $5\times3-2=13$ ✓. C'est une solution.</p><p>Pour $(0\,;4)$ : $2\times0+3\times4=12$ ✓, mais $5\times0-4=-4\neq13$ ✗. Ce n'est pas une solution.</p></div></details></div>
+<div class="ex"><h3>Exercice-type 2 · Résoudre par substitution</h3><p class="stmt">Résoudre $\begin{cases}x-2y=1\\3x+4y=23\end{cases}$.</p>
+<details><summary>Voir la correction</summary><div class="sol"><p>Dans la 1<sup>re</sup> équation, $x$ a pour coefficient $1$ : on l'isole, $x=1+2y$.</p><p>On remplace dans la 2<sup>e</sup> : $3(1+2y)+4y=23$, soit $3+10y=23$, donc $10y=20$ et $y=2$.</p><p>On revient à $x=1+2\times2=5$.</p><p>Vérification : $5-4=1$ ✓ et $15+8=23$ ✓. &nbsp;$S=\{(5\,;2)\}$.</p></div></details></div>
+<div class="ex"><h3>Exercice-type 3 · Mettre en équation</h3><p class="stmt">Au CDI, Inès achète 2 cahiers et 3 stylos pour 9,10 €. Malo achète 1 cahier et 4 stylos pour 6,80 €. Quel est le prix d'un cahier et celui d'un stylo ?</p>
+<details><summary>Voir la correction</summary><div class="sol"><p>On note $x$ le prix d'un cahier et $y$ celui d'un stylo, en euros : $\begin{cases}2x+3y=9{,}1\\x+4y=6{,}8\end{cases}$.</p><p>On isole $x$ dans la 2<sup>e</sup> équation : $x=6{,}8-4y$. Dans la 1<sup>re</sup> : $2(6{,}8-4y)+3y=9{,}1$, soit $13{,}6-5y=9{,}1$, donc $y=0{,}9$.</p><p>Puis $x=6{,}8-3{,}6=3{,}2$. Un cahier coûte 3,20 € et un stylo 0,90 €. Vérification : $6{,}4+2{,}7=9{,}1$ ✓.</p></div></details></div>
+<h3 class="sub" id="p13a-train">S'entraîner</h3>
+<div class="cards">
+<section class="card" data-ex="verif13"><h3>Le couple est-il solution ?</h3><p>Tester les deux équations, sans en oublier une.</p></section>
+<section class="card" data-ex="subst13"><h3>Résoudre par substitution</h3><p>Une inconnue a pour coefficient $1$ ou $-1$.</p></section>
+</div>
+</div></section>
+
+<section class="part band" id="combinaisons" data-chap="13" style="padding-top:0"><div class="wrap">
+<div class="parthead"><h2>2. Méthode des combinaisons</h2><div class="jump"><button data-go="p13b-lecon">Leçon</button><button data-go="p13b-types">Exercices-types</button><button data-go="p13b-train">S'entraîner</button></div></div>
+<h3 class="sub" id="p13b-lecon">La leçon</h3>
+<div class="lesson">
+<article class="def"><div class="sym">±</div><div><h3>Éliminer une inconnue</h3>
+<p>On multiplie les équations par des nombres bien choisis pour qu'une inconnue ait le <b>même coefficient</b> dans les deux, puis on <b>soustrait</b> les équations membre à membre. Si les coefficients sont <b>opposés</b>, on les <b>additionne</b>. L'inconnue disparaît.</p>
+<div class="key"><span class="hand">Pourquoi a-t-on le droit ?</span><br>Si $A=B$ et $C=D$, alors $A+C=B+D$ et $A-C=B-D$ : on ajoute des quantités égales des deux côtés. Et si $A=B$, alors $kA=kB$ pour tout nombre $k$.</div></div></article>
+<article class="def"><div class="sym">?</div><div><h3>Quelle méthode choisir ?</h3>
+<ul><li>Une inconnue a pour coefficient $1$ ou $-1$ : la <b>substitution</b> est rapide.</li>
+<li>Deux coefficients sont déjà égaux ou opposés : une <b>combinaison</b> directe, sans multiplier.</li>
+<li>Sinon : <b>combinaisons</b>. On multiplie chaque équation par le coefficient de $x$ de l'autre, pour éviter les fractions.</li></ul></div></article>
+</div>
+<h3 class="sub" id="p13b-types">Exercices-types corrigés</h3>
+<div class="ex"><h3>Exercice-type 1 · Des coefficients opposés</h3><p class="stmt">Résoudre $\begin{cases}4x+3y=6\\2x-3y=12\end{cases}$.</p>
+<details><summary>Voir la correction</summary><div class="sol"><p>Les coefficients de $y$ sont opposés : on additionne. $\;6x=18$, donc $x=3$.</p><p>Dans la 1<sup>re</sup> équation : $12+3y=6$, donc $3y=-6$ et $y=-2$.</p><p>Vérification dans la 2<sup>e</sup> : $6+6=12$ ✓. &nbsp;$S=\{(3\,;-2)\}$.</p></div></details></div>
+<div class="ex"><h3>Exercice-type 2 · Multiplier avant de soustraire</h3><p class="stmt">Résoudre $\begin{cases}3x+4y=2\\5x+6y=4\end{cases}$.</p>
+<details><summary>Voir la correction</summary><div class="sol"><p>On multiplie la 1<sup>re</sup> équation par $5$ et la 2<sup>e</sup> par $3$ : $\begin{cases}15x+20y=10\\15x+18y=12\end{cases}$.</p><p>On soustrait : $2y=-2$, donc $y=-1$.</p><p>Dans la 1<sup>re</sup> équation : $3x-4=2$, donc $x=2$. Vérification : $10-6=4$ ✓. &nbsp;$S=\{(2\,;-1)\}$.</p></div></details></div>
+<div class="ex"><h3>Exercice-type 3 · Le QCM à points négatifs</h3><p class="stmt">Un QCM compte 20 questions. Une bonne réponse rapporte 3 points, une mauvaise en retire 1. Léa a répondu à toutes les questions et obtient 32 points. Combien de bonnes réponses a-t-elle données ?</p>
+<details><summary>Voir la correction</summary><div class="sol"><p>$x$ bonnes réponses, $y$ mauvaises : $\begin{cases}x+y=20\\3x-y=32\end{cases}$.</p><p>Les coefficients de $y$ sont opposés : on additionne, $4x=52$, donc $x=13$ et $y=7$.</p><p>Vérification : $39-7=32$ ✓. Léa a 13 bonnes réponses.</p></div></details></div>
+<h3 class="sub" id="p13b-train">S'entraîner</h3>
+<div class="cards">
+<section class="card" data-ex="combi13"><h3>Résoudre par combinaisons</h3><p>Aucun coefficient ne vaut $\pm1$.</p></section>
+<section class="card" data-ex="pb13"><h3>Mettre en équation</h3><p>Choisir le système qui traduit l'énoncé.</p></section>
+</div>
+</div></section>
+
+<section class="part band" id="systemes-droites" data-chap="13" style="padding-top:0"><div class="wrap">
+<div class="parthead"><h2>3. Systèmes et droites</h2><div class="jump"><button data-go="p13c-lecon">Leçon</button><button data-go="p13c-types">Exercices-types</button><button data-go="p13c-train">S'entraîner</button></div></div>
+<h3 class="sub" id="p13c-lecon">La leçon</h3>
+<div class="lesson">
+<article class="def"><div class="sym">✕</div><div><h3>Chaque équation est une droite</h3>
+<p>Une équation $ax+by=c$, avec $a$ et $b$ non tous les deux nuls, est l'équation cartésienne d'une droite (chapitre 12). Résoudre le système, c'est trouver les points communs aux deux droites. Il y a trois cas.</p>
+<div class="vgrid" id="f13a"></div></div></article>
+<article class="def"><div class="sym">det</div><div><h3>Le test du déterminant</h3>
+<p>Le système $\begin{cases}ax+by=c\\a'x+b'y=c'\end{cases}$ a une <b>unique solution</b> si et seulement si $ab'-a'b\neq0$.</p>
+<div class="key"><span class="hand">Pourquoi ?</span><br>$\begin{pmatrix}-b\\a\end{pmatrix}$ et $\begin{pmatrix}-b'\\a'\end{pmatrix}$ dirigent les deux droites. Leur déterminant vaut $-ba'+ab'=ab'-a'b$. S'il n'est pas nul, les droites ne sont pas parallèles : elles se coupent en un seul point.</div>
+<p>Si $ab'-a'b=0$, les droites sont parallèles. On compare alors les équations entières : si elles sont proportionnelles, les droites sont confondues (infinité de solutions), sinon il n'y a aucune solution.</p></div></article>
+<article class="def"><div class="sym">↔</div><div><h3>À toi de jouer</h3>
+<p>La droite $d_1$ : $y=2x-1$ est fixe. Fais varier la pente $m$ et l'ordonnée à l'origine $p$ de $d_2$ : $y=mx+p$, et observe le nombre de solutions du système.</p>
+<div class="traceur" id="sysint"><div class="trow"><label>$m$ <input type="range" min="-3" max="3" step="0.5" value="-1" data-k="m"></label><label>$p$ <input type="range" min="-4" max="4" step="1" value="2" data-k="p"></label></div><p class="tout" aria-live="polite"></p><div class="tplot"></div></div></div></article>
+</div>
+<h3 class="sub" id="p13c-types">Exercices-types corrigés</h3>
+<div class="ex"><h3>Exercice-type 1 · Résoudre graphiquement</h3><p class="stmt">Résoudre graphiquement $\begin{cases}-x+2y=4\\x+y=5\end{cases}$, puis vérifier par le calcul.</p>
+<details><summary>Voir la correction</summary><div class="sol"><p>On isole $y$ dans chaque équation : $\begin{cases}y=\frac12x+2\\y=-x+5\end{cases}$. On trace les deux droites.</p><div id="f13b"></div><p>Elles se coupent en $(2\,;3)$. Vérification : $-2+6=4$ ✓ et $2+3=5$ ✓. &nbsp;$S=\{(2\,;3)\}$.</p></div></details></div>
+<div class="ex"><h3>Exercice-type 2 · Aucune solution</h3><p class="stmt">Démontrer que $\begin{cases}4x-2y=6\\-6x+3y=3\end{cases}$ n'a pas de solution.</p>
+<details><summary>Voir la correction</summary><div class="sol"><p>Déterminant : $4\times3-(-6)\times(-2)=12-12=0$. Les droites sont parallèles.</p><p>Équations réduites : $y=2x-3$ et $y=2x+1$. Même pente, ordonnées à l'origine différentes : les droites sont parallèles et distinctes, sans point commun. &nbsp;$S=\varnothing$.</p></div></details></div>
+<div class="ex"><h3>Exercice-type 3 · Une infinité de solutions</h3><p class="stmt">Démontrer que $\begin{cases}x-3y=2\\-2x+6y=-4\end{cases}$ a une infinité de solutions, et en donner trois.</p>
+<details><summary>Voir la correction</summary><div class="sol"><p>La 2<sup>e</sup> équation est la 1<sup>re</sup> multipliée par $-2$ : les deux équations décrivent la même droite. Le système équivaut à $x-3y=2$.</p><p>Les solutions sont tous les couples $(x\,;y)$ avec $x=2+3y$ : par exemple $(2\,;0)$, $(5\,;1)$, $(-1\,;-1)$.</p></div></details></div>
+<h3 class="sub" id="p13c-train">S'entraîner</h3>
+<div class="cards">
+<section class="card" data-ex="nbsol13"><h3>Combien de solutions ?</h3><p>Une, aucune ou une infinité.</p></section>
+<section class="card" data-ex="graph13"><h3>Lire la solution sur un graphique</h3><p>Puis la vérifier par le calcul.</p></section>
+</div>
+</div></section>
+
+<section class="part band" id="bilan-systemes" data-chap="13" style="padding-top:0"><div class="wrap">
+<div class="parthead"><h2>Bilan de synthèse</h2><div class="jump"><button data-go="b13-pb">Problèmes</button><button data-go="b13-qcm">QCM aléatoire</button></div></div>
+<h3 class="sub" id="b13-pb">Problèmes corrigés</h3>
+<div class="ex"><h3>Exercice 1 · Poules et lapins</h3><p class="stmt">Dans une ferme, on compte 35 têtes et 94 pattes, uniquement des poules et des lapins. Combien y a-t-il de lapins ? <i>(Problème posé en Chine il y a plus de 1 500 ans.)</i></p>
+<details><summary>Voir la correction</summary><div class="sol"><p>$x$ poules et $y$ lapins : $\begin{cases}x+y=35\\2x+4y=94\end{cases}$. On soustrait 2 fois la 1<sup>re</sup> équation à la 2<sup>e</sup> : $2y=24$, donc $y=12$ et $x=23$.</p><p>La méthode du fermier, sans système : si les 35 animaux étaient des poules, on compterait 70 pattes. Il en manque 24, et chaque lapin ajoute 2 pattes : il y a $24\div2=12$ lapins.</p></div></details></div>
+<div class="ex"><h3>Exercice 2 · Abonnement ou pas ?</h3><p class="stmt">Un cinéma propose la formule A : 10 € par mois et 4 € la séance, et la formule B : 7 € la séance, sans abonnement. À partir de combien de séances par mois la formule A est-elle la plus avantageuse ?</p>
+<details><summary>Voir la correction</summary><div class="sol"><p>Pour $x$ séances, le prix est $y=4x+10$ avec A et $y=7x$ avec B. Les deux droites se coupent quand $7x=4x+10$, soit $x=\frac{10}{3}\approx3{,}3$.</p><div id="f13c"></div><p>Un nombre de séances est entier : jusqu'à 3 séances, B est moins chère (21 € contre 22 €). À partir de 4 séances, A l'emporte (26 € contre 28 €).</p></div></details></div>
+<div class="ex"><h3>Exercice 3 · Un système avec un paramètre</h3><p class="stmt">Pour quelles valeurs de $k$ le système $\begin{cases}2x+y=3\\4x+ky=6\end{cases}$ a-t-il une unique solution ? Que se passe-t-il sinon ?</p>
+<details><summary>Voir la correction</summary><div class="sol"><p>Déterminant : $2k-4\times1=2k-4$. Il est non nul si et seulement si $k\neq2$ : il y a alors une unique solution.</p><p>Pour $k=2$, la 2<sup>e</sup> équation est le double de la 1<sup>re</sup> : les droites sont confondues, il y a une infinité de solutions.</p></div></details></div>
+<div class="ex"><h3>Exercice 4 · Chasser les fractions</h3><p class="stmt">Résoudre $\begin{cases}\dfrac x2+\dfrac y3=4\\x-y=3\end{cases}$.</p>
+<details><summary>Voir la correction</summary><div class="sol"><p>On multiplie la 1<sup>re</sup> équation par $6$ : $3x+2y=24$. Dans la 2<sup>e</sup>, $x=y+3$.</p><p>Donc $3(y+3)+2y=24$, soit $5y=15$, $y=3$ et $x=6$. Vérification : $3+1=4$ ✓. &nbsp;$S=\{(6\,;3)\}$.</p></div></details></div>
+<div class="ex"><h3>Exercice 5 · Le défi des âges</h3><p class="stmt">Dans 6 ans, Nora aura le double de l'âge de son frère. Il y a 2 ans, elle avait le triple de son âge. Quels sont leurs âges ?</p>
+<details><summary>Voir la correction</summary><div class="sol"><p>$n$ l'âge de Nora, $f$ celui de son frère : $\begin{cases}n+6=2(f+6)\\n-2=3(f-2)\end{cases}$, soit $\begin{cases}n=2f+6\\n=3f-4\end{cases}$.</p><p>Donc $2f+6=3f-4$, $f=10$ et $n=26$. Vérification : dans 6 ans, $32=2\times16$ ✓ ; il y a 2 ans, $24=3\times8$ ✓.</p></div></details></div>
+<div class="ex"><h3>Exercice 6 · Un solveur en Python</h3><p class="stmt">Écrire une fonction qui résout $\begin{cases}ax+by=c\\dx+ey=f\end{cases}$ lorsque le déterminant n'est pas nul.</p>
+<details><summary>Voir la correction</summary><div class="sol"><pre class="code"><code>def resoudre(a, b, c, d, e, f):
+    det = a*e - b*d
+    if det == 0:
+        return "pas de solution unique"
+    x = (c*e - b*f) / det
+    y = (a*f - c*d) / det
+    return x, y
+
+print(resoudre(1, -2, 1, 3, 4, 23))   # (5.0, 2.0)</code></pre><p>Les formules s'obtiennent par combinaisons. Pour $x$, on multiplie la 1<sup>re</sup> équation par $e$ et la 2<sup>e</sup> par $b$, puis on soustrait : $(ae-bd)x=ce-bf$.</p></div></details></div>
+<h3 class="sub" id="b13-qcm">QCM aléatoire</h3>
+<div class="cards"><section class="card" data-ex="qcm13"><h3>Bilan flash</h3><p>Huit questions sur tout le chapitre.</p></section></div>
+</div></section>

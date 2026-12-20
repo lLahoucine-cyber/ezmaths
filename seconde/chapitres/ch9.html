@@ -1,0 +1,157 @@
+<!-- ===================== CHAPITRE 9 ===================== -->
+<header class="hero band" data-chap="9"><div class="wrap">
+<div class="chsw"></div>
+<p class="kick">Seconde · Chapitre 9 · Fonctions</p><h1>Variations d'une fonction</h1>
+<p class="lead">Une courbe se lit comme le profil d'une randonnée : on monte, on descend, on passe par des sommets et des creux. Ce chapitre donne les mots et les outils pour le dire avec précision.</p>
+<div class="tiles">
+<a class="tile" href="#croissance"><span class="glyph">↗↘</span><span><b>1. Croissante, décroissante</b><small>Extremums, tableau de variations</small></span></a>
+<a class="tile" href="#affines"><span class="glyph">mx+p</span><span><b>2. Fonctions affines</b><small>Signe de $m$, lecture d'une droite, calcul de $m$ et $p$</small></span></a>
+<a class="tile" href="#var-reference"><span class="glyph">x²</span><span><b>3. Fonctions de référence</b><small>Variations, comparaisons, inéquations</small></span></a>
+<a class="tile" href="#bilan-variations"><span class="glyph">✓</span><span><b>Bilan de synthèse</b><small>Problèmes et QCM aléatoire</small></span></a>
+</div></div></header>
+
+<section class="part band" id="croissance" data-chap="9" style="padding-top:0"><div class="wrap">
+<div class="parthead"><h2>1. Fonctions croissantes, fonctions décroissantes</h2><div class="jump"><button data-go="p9a-lecon">Leçon</button><button data-go="p9a-types">Exercices-types</button><button data-go="p9a-train">S'entraîner</button></div></div>
+<h3 class="sub" id="p9a-lecon">La leçon</h3>
+<div class="lesson">
+<article class="def"><div class="sym">↗</div><div><h3>Monter, descendre : la randonnée</h3>
+<p>On parcourt la courbe de la gauche vers la droite. Fais glisser le randonneur et regarde s'il monte ou s'il descend.</p>
+<div class="rando" id="rando"><div class="rplot"></div><input type="range" min="-3" max="4" step="0.1" value="-2.5" aria-label="Abscisse du randonneur"><p class="rout" aria-live="polite"></p></div>
+<p>Ici $f$ est <b>croissante</b> sur $[-3\,;-1]$ et sur $[2\,;4]$, et <b>décroissante</b> sur $[-1\,;2]$.</p></div></article>
+<article class="def"><div class="sym">a&lt;b</div><div><h3>Les définitions : garder ou renverser l'ordre</h3>
+<p>Soit $f$ une fonction et $I$ un intervalle où elle est définie.</p>
+<ul><li>$f$ est <b>croissante</b> sur $I$ si, pour tous $a$ et $b$ de $I$ : $\;a\lt b\;$ entraîne $\;f(a)\leq f(b)$. Elle <b>garde l'ordre</b>.</li>
+<li>$f$ est <b>décroissante</b> sur $I$ si : $\;a\lt b\;$ entraîne $\;f(a)\geq f(b)$. Elle <b>renverse l'ordre</b>.</li>
+<li>$f$ est <b>constante</b> sur $I$ si $f(a)=f(b)$ pour tous $a$ et $b$ de $I$.</li></ul>
+<p>Avec des inégalités strictes, on dit <b>strictement</b> croissante ou décroissante. Une fonction <b>monotone</b> sur $I$ est soit croissante, soit décroissante sur tout $I$.</p></div></article>
+<article class="def"><div class="sym">M</div><div><h3>Maximum et minimum</h3>
+<ul><li>$M$ est le <b>maximum</b> de $f$ sur $I$ s'il existe $a$ dans $I$ tel que $f(a)=M$, et $f(x)\leq M$ pour tout $x$ de $I$.</li>
+<li>$m$ est le <b>minimum</b> de $f$ sur $I$ s'il existe $b$ dans $I$ tel que $f(b)=m$, et $f(x)\geq m$ pour tout $x$ de $I$.</li></ul>
+<p>Un maximum ou un minimum s'appelle un <b>extremum</b>.</p>
+<div class="key"><span class="hand">L'erreur à ne pas faire</span><br>Le maximum est une <b>ordonnée</b> (une hauteur), atteint en une <b>abscisse</b>. Sur la randonnée : « le maximum est $3$, atteint en $x=-1$ », et surtout pas « le maximum est $-1$ ».</div></div></article>
+<div class="method"><h3>Méthode · Dresser un tableau de variations</h3>
+<ol><li>Première ligne : les bornes de l'ensemble de définition, et entre elles les abscisses où la courbe change de sens.</li>
+<li>Deuxième ligne : une flèche ↗ là où ça monte, ↘ là où ça descend.</li>
+<li>Au bout de chaque flèche, l'ordonnée correspondante : en haut pour un sommet, en bas pour un creux.</li></ol>
+<p>Le tableau de la randonnée :</p><div id="vt9a"></div>
+<p>On y lit directement les extremums : le maximum $3$ (en $-1$) et le minimum $-2$ (en $2$). Les extrémités comptent aussi : en $4$, $f$ vaut $2$, moins que $3$.</p></div>
+</div>
+<h3 class="sub" id="p9a-types">Exercices-types corrigés</h3>
+<div class="ex"><h3>Exercice-type 1 · De la courbe au tableau</h3><div id="pl9b"></div>
+<p class="stmt">1. Sur quel intervalle $f$ est-elle définie ? &nbsp;2. Donner ses variations. &nbsp;3. Donner ses extremums. &nbsp;4. Dresser son tableau de variations.</p>
+<details><summary>Voir la correction</summary><div class="sol"><p>1. Sur $[-4\,;5]$.</p><p>2. $f$ est décroissante sur $[-4\,;-1]$ et sur $[2\,;5]$, croissante sur $[-1\,;2]$.</p><p>3. Le maximum est $4$, atteint en $x=2$. Le minimum est $-3$, atteint en $x=-1$.</p><div id="vt9b"></div></div></details></div>
+<div class="ex"><h3>Exercice-type 2 · Lire un tableau sans courbe</h3><div id="vt9c"></div>
+<p class="stmt">1. Donner le maximum et le minimum de $f$. &nbsp;2. Comparer $f(-4)$ et $f(-2)$. &nbsp;3. Peut-on comparer $f(0)$ et $f(4)$ ? &nbsp;4. Peut-on avoir $f(3)=6$ ?</p>
+<details><summary>Voir la correction</summary><div class="sol"><p>1. Maximum $5$ en $x=2$ ; minimum $-4$ en $x=-1$.</p>
+<p>2. $-4$ et $-2$ sont dans $[-5\,;-1]$, où $f$ est décroissante : elle renverse l'ordre. $-4\lt-2$ donc $f(-4)\geq f(-2)$.</p>
+<p>3. Non : $0$ est dans une montée et $4$ dans une descente. Les deux images peuvent être rangées dans un sens comme dans l'autre.</p>
+<p>4. Non : le maximum de $f$ est $5$, donc $f(x)\leq5$ pour tout $x$.</p></div></details></div>
+<h3 class="sub" id="p9a-train">S'entraîner</h3>
+<div class="cards">
+<section class="card" data-ex="varlire"><h3>De la courbe au tableau</h3><p>Une nouvelle courbe à chaque clic.</p></section>
+<section class="card" data-ex="vtq"><h3>Questions sur un tableau</h3><p>Comparer, trouver un extremum, savoir quand on ne peut pas conclure.</p></section>
+</div>
+</div></section>
+
+<section class="part band" id="affines" data-chap="9" style="padding-top:0"><div class="wrap">
+<div class="parthead"><h2>2. Cas des fonctions affines</h2><div class="jump"><button data-go="p9b-lecon">Leçon</button><button data-go="p9b-types">Exercices-types</button><button data-go="p9b-train">S'entraîner</button></div></div>
+<h3 class="sub" id="p9b-lecon">La leçon</h3>
+<div class="lesson">
+<article class="def"><div class="sym">mx+p</div><div><h3>Fonctions affines et linéaires</h3>
+<p>Une fonction <b>affine</b> est définie sur $\mathbb{R}$ par $f(x)=mx+p$, où $m$ et $p$ sont deux réels. On l'écrit aussi $ax+b$.</p>
+<ul><li>Si $p=0$, $f(x)=mx$ est <b>linéaire</b> : c'est la proportionnalité.</li><li>Si $m=0$, $f(x)=p$ est <b>constante</b>.</li></ul>
+<p>Sa courbe est une <b>droite</b>, qui passe par l'origine quand $f$ est linéaire.</p>
+<div id="pl9c"></div>
+<ul><li>$p=f(0)$ est l'<b>ordonnée à l'origine</b> : la droite coupe l'axe des ordonnées au point $(0\,;p)$.</li>
+<li>$m$ est le <b>coefficient directeur</b>, ou pente : quand $x$ augmente de $1$, $f(x)$ augmente de $m$. Sur le graphique, la droite bleue $y=2x-1$ monte de $2$ à chaque pas, la rouge $y=-\frac12x+2$ descend de $\frac12$.</li></ul></div></article>
+<article class="def"><div class="sym">±</div><div><h3>Le signe de $m$ décide de tout</h3>
+<p>Pour $f(x)=mx+p$ : si $m\gt0$, $f$ est croissante ; si $m\lt0$, $f$ est décroissante ; si $m=0$, $f$ est constante.</p>
+<div class="key"><span class="hand">Démonstration</span><br>Soit $a\lt b$. Alors $f(b)-f(a)=(mb+p)-(ma+p)=m(b-a)$.<br>Or $b-a\gt0$ : la différence $f(b)-f(a)$ a le signe de $m$. Si $m\gt0$, $f(a)\lt f(b)$ et l'ordre est gardé. Si $m\lt0$, il est renversé.</div></div></article>
+<article class="def"><div class="sym">Δy/Δx</div><div><h3>Calculer $m$ avec deux points</h3>
+<p>Si on connaît les images de deux nombres distincts $x_1$ et $x_2$ :</p>
+<p style="text-align:center">$m=\dfrac{f(x_2)-f(x_1)}{x_2-x_1}$, &nbsp;« la variation des images divisée par la variation des abscisses ».</p>
+<p>L'ordre ne compte pas, à condition de garder le même en haut et en bas. Ce quotient s'appelle aussi le <b>taux d'accroissement</b>.</p></div></article>
+</div>
+<h3 class="sub" id="p9b-types">Exercices-types corrigés</h3>
+<div class="ex"><h3>Exercice-type 1 · Variations d'une fonction affine</h3><p class="stmt">Donner les variations de : $\;f(x)=4-3x$, $\;g(x)=\dfrac{2x+5}{3}$, $\;h(x)=-7$.</p>
+<details><summary>Voir la correction</summary><div class="sol"><p>$f(x)=-3x+4$ : $m=-3\lt0$, $f$ est décroissante.</p><p>$g(x)=\frac23x+\frac53$ : $m=\frac23\gt0$, $g$ est croissante.</p><p>$h(x)=0x-7$ : $m=0$, $h$ est constante.</p></div></details></div>
+<div class="ex"><h3>Exercice-type 2 · Lire l'expression sur le graphique</h3><div id="pl9d"></div><p class="stmt">Donner les expressions des fonctions affines représentées par $(d_1)$ et $(d_2)$.</p>
+<details><summary>Voir la correction</summary><div class="sol"><p>$(d_1)$ coupe l'axe des ordonnées en $3$ : $p=3$. En avançant de $1$, elle descend de $2$ : $m=-2$. Donc $f_1(x)=-2x+3$.</p>
+<p>$(d_2)$ coupe l'axe des ordonnées en $-1$. En avançant de $3$, elle monte de $2$ : $m=\frac23$. Donc $f_2(x)=\frac23x-1$.</p>
+<p>Astuce : quand la pente n'est pas entière, on avance d'autant de carreaux qu'il faut pour retomber sur un nœud du quadrillage.</p></div></details></div>
+<div class="ex"><h3>Exercice-type 3 · Trouver $m$ et $p$ par le calcul</h3><p class="stmt">$f$ est affine, $f(-1)=7$ et $f(3)=-1$. Déterminer $f(x)$.</p>
+<details><summary>Voir la correction</summary><div class="sol"><p>$m=\dfrac{f(3)-f(-1)}{3-(-1)}=\dfrac{-1-7}{4}=-2$.</p><p>Donc $f(x)=-2x+p$. Avec $f(-1)=7$ : $-2\times(-1)+p=7$, soit $2+p=7$ et $p=5$.</p><p>$f(x)=-2x+5$. Vérification : $f(3)=-6+5=-1$. ✓</p></div></details></div>
+<h3 class="sub" id="p9b-train">S'entraîner</h3>
+<div class="cards">
+<section class="card" data-ex="affvar"><h3>Croissante ou décroissante ?</h3><p>Repère $m$, même quand l'expression est déguisée.</p></section>
+<section class="card" data-ex="afflire"><h3>Lire une droite</h3><p>Ordonnée à l'origine, puis pente.</p></section>
+<section class="card" data-ex="affcalc"><h3>Deux images, une fonction</h3><p>Calcule $m$, puis $p$.</p></section>
+</div>
+</div></section>
+
+<section class="part band" id="var-reference" data-chap="9" style="padding-top:0"><div class="wrap">
+<div class="parthead"><h2>3. Variations des fonctions de référence</h2><div class="jump"><button data-go="p9c-lecon">Leçon</button><button data-go="p9c-types">Exercices-types</button><button data-go="p9c-train">S'entraîner</button></div></div>
+<h3 class="sub" id="p9c-lecon">La leçon</h3>
+<div class="lesson">
+<article class="def"><div class="sym">↘↗</div><div><h3>Le récapitulatif</h3>
+<div class="vgrid"><div><h4>Carré $x\mapsto x^2$</h4><div id="vt9sq"></div></div><div><h4>Valeur absolue $x\mapsto |x|$</h4><div id="vt9ab"></div></div>
+<div><h4>Inverse $x\mapsto \frac1x$</h4><div id="vt9iv"></div></div><div><h4>Racine carrée $x\mapsto\sqrt{x}$</h4><div id="vt9rc"></div></div><div><h4>Cube $x\mapsto x^3$</h4><div id="vt9cu"></div></div></div>
+<div class="key"><span class="hand">Le piège de l'inverse</span><br>Elle est décroissante sur $]-\infty\,;0[$ <b>et</b> sur $]0\,;+\infty[$, mais pas sur $\mathbb{R}\setminus\{0\}$ tout entier : $-1\lt1$ et pourtant $\frac{1}{-1}\lt\frac11$. La double barre en $0$ coupe le tableau en deux.</div></div></article>
+<article class="def"><div class="sym">∴</div><div><h3>Deux démonstrations</h3>
+<p><b>Carré, sur $[0\,;+\infty[$.</b> Soit $0\leq a\lt b$. Alors $b^2-a^2=(b-a)(b+a)$. Les deux facteurs sont positifs, donc $a^2\lt b^2$ : la fonction carré est croissante. Sur $]-\infty\,;0]$, $b+a\lt0$ et le signe s'inverse.</p>
+<p><b>Inverse, sur $]0\,;+\infty[$.</b> Soit $0\lt a\lt b$. Alors $\dfrac1b-\dfrac1a=\dfrac{a-b}{ab}$. Le numérateur est négatif et le dénominateur positif, donc $\frac1b\lt\frac1a$ : l'ordre est renversé.</p></div></article>
+<div class="method"><h3>Méthode · Comparer sans calculatrice</h3>
+<ol><li>Vérifier que les deux nombres sont dans un <b>même intervalle</b> où la fonction est monotone.</li><li>Si elle y est croissante, les images sont dans le même ordre ; si elle est décroissante, dans l'ordre inverse.</li></ol>
+<p>Exemples : $1{,}2\lt1{,}5$ donne $\sqrt{1{,}2}\lt\sqrt{1{,}5}$ et $\frac{1}{1{,}2}\gt\frac{1}{1{,}5}$.</p></div>
+</div>
+<h3 class="sub" id="p9c-types">Exercices-types corrigés</h3>
+<div class="ex"><h3>Exercice-type 1 · Comparer grâce aux variations</h3><p class="stmt">Comparer $(-2{,}3)^2$ et $(-1{,}7)^2$, puis $\dfrac{1}{0{,}8}$ et $\dfrac{1}{0{,}5}$.</p>
+<details><summary>Voir la correction</summary><div class="sol"><p>$-2{,}3$ et $-1{,}7$ sont dans $]-\infty\,;0]$, où la fonction carré est décroissante. $-2{,}3\lt-1{,}7$ donc $(-2{,}3)^2\gt(-1{,}7)^2$.</p><p>$0{,}5$ et $0{,}8$ sont dans $]0\,;+\infty[$, où la fonction inverse est décroissante. $0{,}5\lt0{,}8$ donc $\frac{1}{0{,}5}\gt\frac{1}{0{,}8}$.</p></div></details></div>
+<div class="ex"><h3>Exercice-type 2 · Une inéquation avec un inverse</h3><p class="stmt">Résoudre $\dfrac6x-1\lt2$, avec $x\gt0$.</p>
+<details><summary>Voir la correction</summary><div class="sol"><p>$\dfrac6x\lt3$, puis en divisant par $6$ : $\dfrac1x\lt\dfrac12$.</p><p>La fonction inverse est décroissante sur $]0\,;+\infty[$ : on renverse l'ordre en passant aux inverses. $x\gt2$.</p><p>$S=]2\,;+\infty[$. Vérification avec $x=3$ : $\frac63-1=1\lt2$. ✓</p></div></details></div>
+<div class="ex"><h3>Exercice-type 3 · Ranger sans calculatrice</h3><p class="stmt">Ranger dans l'ordre croissant : $\sqrt7$, $\;3$, $\;\sqrt{10}$, $\;2\sqrt2$, $\;\sqrt{\frac12}$.</p>
+<details><summary>Voir la correction</summary><div class="sol"><p>On écrit tout sous la forme $\sqrt{\ldots}$ : $3=\sqrt9$ et $2\sqrt2=\sqrt4\times\sqrt2=\sqrt8$.</p><p>La racine carrée est croissante : il suffit de ranger $\frac12\lt7\lt8\lt9\lt10$.</p><p>$\sqrt{\frac12}\lt\sqrt7\lt2\sqrt2\lt3\lt\sqrt{10}$.</p></div></details></div>
+<h3 class="sub" id="p9c-train">S'entraîner</h3>
+<div class="cards">
+<section class="card" data-ex="refcmp"><h3>Comparer des images</h3><p>Avec la bonne fonction de référence.</p></section>
+<section class="card" data-ex="invineq"><h3>Inéquations avec un inverse</h3><p>Pour $x\gt0$, sans se tromper de sens.</p></section>
+<section class="card" data-ex="vtref"><h3>Tableaux de variations</h3><p>De fonctions construites sur les fonctions de référence.</p></section>
+</div>
+</div></section>
+
+<section class="part band" id="bilan-variations" data-chap="9" style="padding-top:0"><div class="wrap">
+<div class="parthead"><h2>Bilan de synthèse</h2><div class="jump"><button data-go="b9-pb">Problèmes</button><button data-go="b9-qcm">QCM aléatoire</button></div></div>
+<h3 class="sub" id="b9-pb">Problèmes corrigés</h3>
+<div class="ex"><h3>Exercice 1 · Le profil d'une randonnée</h3>
+<p class="stmt">La courbe donne l'altitude $h(d)$, en mètres, après $d$ kilomètres de marche.</p><div id="pl9e"></div>
+<ol><li>Dresser le tableau de variations de $h$ sur $[0\,;12]$.</li><li>Quelle est l'altitude du point le plus haut ? Du point le plus bas ?</li><li>Sur quels tronçons descend-on ?</li><li>Sans lire de valeur, comparer $h(1)$ et $h(2)$, puis $h(10)$ et $h(11)$.</li></ol>
+<details><summary>Voir la correction</summary><div class="sol"><div id="vt9e"></div><p>2. Le point le plus haut est à $1\,200$ m (au km $9$), le plus bas à $400$ m (au départ).</p><p>3. On descend du km $3$ au km $5$, puis du km $9$ au km $12$.</p><p>4. $h$ est croissante sur $[0\,;3]$ : $h(1)\leq h(2)$. Elle est décroissante sur $[9\,;12]$ : $h(10)\geq h(11)$.</p></div></details></div>
+<div class="ex"><h3>Exercice 2 · Un tableau à partir d'indices</h3>
+<p class="stmt">$f$ est définie sur $[-6\,;4]$. On sait que : $f(-6)=1$ et $f(4)=2$ ; $f$ est décroissante sur $[-6\,;-3]$ et sur $[1\,;4]$, croissante sur $[-3\,;1]$ ; son maximum est $5$ et son minimum $-2$. Dresser un tableau de variations possible.</p>
+<details><summary>Voir la correction</summary><div class="sol"><p>Le maximum ne peut être qu'au sommet, en $1$ ; le minimum qu'au creux, en $-3$.</p><div id="vt9g"></div><p>On vérifie que $1$ et $2$ sont bien entre $-2$ et $5$.</p></div></details></div>
+<div class="ex"><h3>Exercice 3 · Compter les solutions</h3><div id="vt9h"></div>
+<p class="stmt">La courbe de $f$ est tracée d'un seul trait. Combien de solutions ont les équations $f(x)=0$, $\;f(x)=3$ et $f(x)=5$ ?</p>
+<details><summary>Voir la correction</summary><div class="sol"><p>$f(x)=0$ : sur $[-4\,;0]$, $f$ descend de $3$ à $-2$ et passe une fois par $0$. Sur $[0\,;3]$, elle monte de $-2$ à $4$ et repasse par $0$. Sur $[3\,;6]$, elle reste entre $1$ et $4$. <b>Deux solutions.</b></p>
+<p>$f(x)=3$ : une en $x=-4$, une sur $]0\,;3[$, une sur $]3\,;6[$. <b>Trois solutions.</b></p><p>$f(x)=5$ : le maximum vaut $4$. <b>Aucune solution.</b></p></div></details></div>
+<div class="ex"><h3>Exercice 4 · Le plus grand rectangle</h3>
+<p class="stmt">Un rectangle a un périmètre de $20$ cm. On note $x$ la longueur d'un côté.</p>
+<ol><li>Montrer que l'autre côté mesure $10-x$ et que l'aire vaut $A(x)=10x-x^2$, pour $x$ dans $[0\,;10]$.</li><li>Lire sur la courbe le maximum de $A$.</li><li>Démontrer que $25-A(x)=(x-5)^2$ et conclure.</li><li>Écrire un programme Python qui cherche ce maximum par balayage.</li></ol>
+<details><summary>Voir la correction</summary><div class="sol"><p>1. Deux côtés font ensemble la moitié du périmètre, $10$ cm. L'aire est $x(10-x)=10x-x^2$.</p><div id="pl9f"></div>
+<p>2. Le sommet de la courbe est en $x=5$, avec $A(5)=25$ cm².</p><p>3. $(x-5)^2=x^2-10x+25=25-A(x)$. Un carré est positif, donc $A(x)\leq25$ pour tout $x$, et $A(5)=25$ : le maximum est $25$, pour un carré de $5$ cm de côté.</p>
+<pre class="code"><code>def A(x):
+    return 10*x - x**2
+
+meilleur_x, meilleur_A = 0, A(0)
+x = 0
+while x &lt;= 10:
+    if A(x) &gt; meilleur_A:
+        meilleur_x, meilleur_A = x, A(x)
+    x = x + 0.1
+print(meilleur_x, meilleur_A)</code></pre>
+<p>4. Python affiche un nombre comme $4{,}999\ldots$ au lieu de $5$ : la machine calcule avec des valeurs approchées (chapitre 1).</p></div></details></div>
+<div class="ex"><h3>Exercice 5 · Vrai ou faux ?</h3>
+<ol><li>Si $f$ est croissante sur $[0\,;5]$, alors $f(1)\leq f(4)$.</li><li>Si $f(2)\lt f(5)$, alors $f$ est croissante sur $[2\,;5]$.</li><li>La fonction inverse est décroissante sur $\mathbb{R}\setminus\{0\}$.</li><li>Si le maximum de $f$ sur $[0\,;4]$ vaut $3$, l'équation $f(x)=3$ a au moins une solution.</li></ol>
+<details><summary>Voir la correction</summary><div class="sol"><p>1. Vrai, c'est la définition. &nbsp;2. Faux : la fonction peut descendre puis remonter entre $2$ et $5$. &nbsp;3. Faux : $\frac{1}{-1}\lt\frac11$ alors que $-1\lt1$. &nbsp;4. Vrai : un maximum est toujours atteint.</p></div></details></div>
+<h3 class="sub" id="b9-qcm">QCM aléatoire</h3>
+<div class="cards"><section class="card" data-ex="qcm9"><h3>Bilan flash</h3><p>Huit questions sur tout le chapitre.</p></section></div>
+</div></section>

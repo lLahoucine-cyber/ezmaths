@@ -1,0 +1,124 @@
+<!-- ===================== CHAPITRE 10 ===================== -->
+<header class="hero band" data-chap="10"><div class="wrap">
+<div class="chsw"></div>
+<p class="kick">Seconde · Chapitre 10 · Géométrie</p><h1>Les vecteurs</h1>
+<p class="lead">Un vecteur, c'est un déplacement : « tant de carreaux à droite, tant vers le haut ». On apprend à les reconnaître, à les ajouter bout à bout, puis à les multiplier par un nombre.</p>
+<div class="tiles">
+<a class="tile" href="#notion-vecteur"><span class="glyph">→</span><span><b>1. Notion de vecteur</b><small>Translation, égalité, parallélogramme, milieu</small></span></a>
+<a class="tile" href="#somme-vecteurs"><span class="glyph">+</span><span><b>2. Somme de vecteurs</b><small>Bout à bout, Chasles, différence</small></span></a>
+<a class="tile" href="#colinearite"><span class="glyph">k·u</span><span><b>3. Colinéarité</b><small>Produit par un réel, vecteurs colinéaires</small></span></a>
+<a class="tile" href="#bilan-vecteurs"><span class="glyph">✓</span><span><b>Bilan de synthèse</b><small>Problèmes et QCM aléatoire</small></span></a>
+</div></div></header>
+
+<section class="part band" id="notion-vecteur" data-chap="10" style="padding-top:0"><div class="wrap">
+<div class="parthead"><h2>1. Notion de vecteur</h2><div class="jump"><button data-go="p10a-lecon">Leçon</button><button data-go="p10a-types">Exercices-types</button><button data-go="p10a-train">S'entraîner</button></div></div>
+<h3 class="sub" id="p10a-lecon">La leçon</h3>
+<div class="lesson">
+<article class="def"><div class="sym">↗</div><div><h3>Une translation fait glisser</h3>
+<p>Une <b>translation</b> fait glisser toute une figure, sans la tourner ni la déformer, selon un déplacement donné par une flèche. Ci-dessous, le triangle bleu glisse sur le triangle rouge : chaque point fait le même trajet que la flèche $\overrightarrow{AB}$.</p>
+<div id="f10a"></div></div></article>
+<article class="def"><div class="sym">→</div><div><h3>Un vecteur : direction, sens, longueur</h3>
+<p>La flèche qui définit la translation est un <b>vecteur</b>. Il est déterminé par :</p>
+<ul><li>sa <b>direction</b> : celle de la droite $(AB)$ ;</li><li>son <b>sens</b> : de $A$ vers $B$ ;</li><li>sa <b>longueur</b>, qu'on appelle sa <b>norme</b> et qu'on note $\|\overrightarrow{AB}\|=AB$.</li></ul>
+<div class="key"><span class="hand">Ne pas confondre</span><br>Une droite donne une direction ; une flèche donne en plus un sens. $\overrightarrow{AB}$ et $\overrightarrow{BA}$ ont la même direction et la même longueur, mais des sens contraires.</div>
+<p>Sur un quadrillage, on décrit un vecteur par son <b>code de déplacement</b> : par exemple « $4$ à droite et $1$ en haut ». Deux vecteurs sont <b>égaux</b> quand ils ont le même code, c'est-à-dire même direction, même sens et même longueur. On peut alors les nommer d'une seule lettre : $\vec u=\overrightarrow{AB}=\overrightarrow{CD}$.</p>
+<div id="f10b"></div></div></article>
+<article class="def"><div class="sym">▱</div><div><h3>Parallélogramme et milieu</h3>
+<p><b>Propriété du parallélogramme.</b> $\overrightarrow{AB}=\overrightarrow{DC}$ équivaut à : $ABCD$ est un parallélogramme (éventuellement aplati).</p>
+<p><b>Propriété du milieu.</b> $I$ est le milieu de $[AB]$ équivaut à : $\overrightarrow{AI}=\overrightarrow{IB}$.</p>
+<div class="key"><span class="hand">L'ordre des lettres</span><br>On lit les sommets dans l'ordre du tour : $\overrightarrow{AB}=\overrightarrow{DC}$ pour $ABCD$. Avec $\overrightarrow{AB}=\overrightarrow{CD}$, c'est $ABDC$ le parallélogramme.</div></div></article>
+<article class="def"><div class="sym">0</div><div><h3>Vecteur nul, vecteurs opposés</h3>
+<ul><li>Le <b>vecteur nul</b> $\vec0$ ne déplace rien : $\overrightarrow{AA}=\overrightarrow{BB}=\vec0$.</li>
+<li>Deux vecteurs sont <b>opposés</b> s'ils ont même direction, même longueur et des sens contraires. $\overrightarrow{BA}=-\overrightarrow{AB}$ : c'est le trajet du retour.</li></ul></div></article>
+</div>
+<h3 class="sub" id="p10a-types">Exercices-types corrigés</h3>
+<div class="ex"><h3>Exercice-type 1 · Construire avec des vecteurs égaux</h3><div id="f10c"></div>
+<p class="stmt">$ABCD$ est un parallélogramme. Construire $E$ tel que $\overrightarrow{CE}=\overrightarrow{AB}$, puis $F$ tel que $\overrightarrow{BF}=\overrightarrow{AD}$. Que remarque-t-on pour $F$ ?</p>
+<details><summary>Voir la correction</summary><div class="sol"><p>$\overrightarrow{AB}$ : $4$ à droite. Depuis $C$, on fait $4$ à droite : on obtient $E$.</p><p>$\overrightarrow{AD}$ : $1$ à droite et $3$ en haut. Depuis $B$, on arrive exactement en $C$ : $F=C$.</p><div id="f10c2"></div><p>C'est normal : $ABCD$ est un parallélogramme, donc $\overrightarrow{AD}=\overrightarrow{BC}$.</p></div></details></div>
+<div class="ex"><h3>Exercice-type 2 · Démontrer un milieu</h3><p class="stmt">$ABCD$ et $ABEC$ sont deux parallélogrammes. Démontrer que $C$ est le milieu de $[DE]$.</p>
+<details><summary>Voir la correction</summary><div class="sol"><p>Il suffit de montrer que $\overrightarrow{DC}=\overrightarrow{CE}$.</p><p>$ABCD$ est un parallélogramme, donc $\overrightarrow{DC}=\overrightarrow{AB}$. $ABEC$ est un parallélogramme, donc $\overrightarrow{AB}=\overrightarrow{CE}$.</p><p>Ainsi $\overrightarrow{DC}=\overrightarrow{CE}$ : $C$ est le milieu de $[DE]$. C'est la figure de l'exercice-type 1.</p></div></details></div>
+<h3 class="sub" id="p10a-train">S'entraîner</h3>
+<div class="cards">
+<section class="card" data-ex="vecegal"><h3>Égaux ou pas ?</h3><p>Compare les codes de déplacement.</p></section>
+<section class="card" data-ex="vecconst"><h3>Trouver le bon point</h3><p>Quel point vérifie l'égalité de vecteurs ?</p></section>
+<section class="card" data-ex="milpar"><h3>Vrai ou faux : parallélogramme et milieu</h3><p>Attention à l'ordre des lettres.</p></section>
+</div>
+</div></section>
+
+<section class="part band" id="somme-vecteurs" data-chap="10" style="padding-top:0"><div class="wrap">
+<div class="parthead"><h2>2. Somme de vecteurs</h2><div class="jump"><button data-go="p10b-lecon">Leçon</button><button data-go="p10b-types">Exercices-types</button><button data-go="p10b-train">S'entraîner</button></div></div>
+<h3 class="sub" id="p10b-lecon">La leçon</h3>
+<div class="lesson">
+<article class="def"><div class="sym">+</div><div><h3>Ajouter, c'est enchaîner deux trajets</h3>
+<p>Pour ajouter $\vec u$ et $\vec v$, on les place <b>bout à bout</b> : l'origine du second à l'extrémité du premier. La somme va du départ à l'arrivée.</p>
+<p><b>Relation de Chasles.</b> Pour tous points $A$, $B$, $C$ : $\;\overrightarrow{AB}+\overrightarrow{BC}=\overrightarrow{AC}$. On passe par $B$, on arrive en $C$.</p>
+<div id="f10d"></div>
+<div class="key"><span class="hand">Avec les codes</span><br>On additionne les déplacements : « $2$ à droite, $3$ en haut » puis « $3$ à droite, $1$ en bas » donnent « $5$ à droite, $2$ en haut ».</div></div></article>
+<article class="def"><div class="sym">▱</div><div><h3>La règle du parallélogramme</h3>
+<p>$ABCD$ est un parallélogramme si et seulement si $\;\overrightarrow{AB}+\overrightarrow{AD}=\overrightarrow{AC}$. Les deux côtés issus de $A$ s'ajoutent en la diagonale issue de $A$.</p><div id="f10e"></div></div></article>
+<article class="def"><div class="sym">−</div><div><h3>Soustraire, c'est ajouter l'opposé</h3>
+<p>$\vec u-\vec v=\vec u+(-\vec v)$ : on place $\vec u$, puis $-\vec v$ (le trajet de $\vec v$ à l'envers).</p>
+<p>Astuce : $\overrightarrow{AB}-\overrightarrow{AC}=\overrightarrow{AB}+\overrightarrow{CA}=\overrightarrow{CA}+\overrightarrow{AB}=\overrightarrow{CB}$.</p></div></article>
+</div>
+<h3 class="sub" id="p10b-types">Exercices-types corrigés</h3>
+<div class="ex"><h3>Exercice-type 1 · Construire une somme</h3><div id="f10f"></div><p class="stmt">Construire le point $M$ tel que $\overrightarrow{AM}=\overrightarrow{AB}+\overrightarrow{AC}$. Quelle est la nature de $ABMC$ ?</p>
+<details><summary>Voir la correction</summary><div class="sol"><p>Depuis $A$, on fait le trajet de $\overrightarrow{AB}$ ($4$ à droite, $1$ en haut), puis celui de $\overrightarrow{AC}$ ($1$ à droite, $3$ en haut) : on arrive en $M$.</p><div id="f10f2"></div><p>Par la règle du parallélogramme, $\overrightarrow{AB}+\overrightarrow{AC}=\overrightarrow{AM}$ signifie que $ABMC$ est un parallélogramme.</p></div></details></div>
+<div class="ex"><h3>Exercice-type 2 · Simplifier avec Chasles</h3><p class="stmt">Simplifier $\;\vec u=\overrightarrow{AB}+\overrightarrow{CA}+\overrightarrow{BC}\;$ et $\;\vec v=\overrightarrow{MA}-\overrightarrow{MB}$.</p>
+<details><summary>Voir la correction</summary><div class="sol"><p>On range pour que chaque arrivée soit le départ suivant : $\vec u=\overrightarrow{AB}+\overrightarrow{BC}+\overrightarrow{CA}=\overrightarrow{AA}=\vec0$.</p><p>$\vec v=\overrightarrow{MA}+\overrightarrow{BM}=\overrightarrow{BM}+\overrightarrow{MA}=\overrightarrow{BA}$.</p></div></details></div>
+<h3 class="sub" id="p10b-train">S'entraîner</h3>
+<div class="cards">
+<section class="card" data-ex="chasles"><h3>Chasles express</h3><p>Une somme, un seul vecteur.</p></section>
+<section class="card" data-ex="vsum"><h3>Somme et différence sur quadrillage</h3><p>Quel est le code de déplacement du résultat ?</p></section>
+<section class="card" data-ex="pointsum"><h3>Placer un point défini par une somme</h3><p>Enchaîne les trajets depuis le bon point.</p></section>
+</div>
+</div></section>
+
+<section class="part band" id="colinearite" data-chap="10" style="padding-top:0"><div class="wrap">
+<div class="parthead"><h2>3. Colinéarité de deux vecteurs</h2><div class="jump"><button data-go="p10c-lecon">Leçon</button><button data-go="p10c-types">Exercices-types</button><button data-go="p10c-train">S'entraîner</button></div></div>
+<h3 class="sub" id="p10c-lecon">La leçon</h3>
+<div class="lesson">
+<article class="def"><div class="sym">k·u</div><div><h3>Multiplier un vecteur par un nombre</h3>
+<p>Pour un réel $k$ et un vecteur $\vec u$ non nul, $k\vec u$ a la <b>même direction</b> que $\vec u$ et une longueur multipliée par $|k|$.</p>
+<ul><li>Si $k\gt0$ : même sens que $\vec u$. Par exemple $3\vec u=\vec u+\vec u+\vec u$.</li><li>Si $k\lt0$ : sens contraire. Par exemple $-2\vec u=(-\vec u)+(-\vec u)$.</li></ul>
+<div id="f10g"></div>
+<p>Avec les codes : si $\vec u$ est « $2$ à droite, $1$ en haut », alors $3\vec u$ est « $6$ à droite, $3$ en haut » et $-2\vec u$ est « $4$ à gauche, $2$ en bas ».</p></div></article>
+<article class="def"><div class="sym">∥</div><div><h3>Vecteurs colinéaires</h3>
+<p>Deux vecteurs non nuls $\vec u$ et $\vec v$ sont <b>colinéaires</b> s'ils ont la même direction, c'est-à-dire s'il existe un réel $k$ tel que $\vec u=k\vec v$. Par convention, $\vec0$ est colinéaire à tout vecteur.</p>
+<div class="key"><span class="hand">Avec les codes</span><br>Les déplacements doivent être proportionnels : « $6$ à droite, $4$ en bas » et « $3$ à gauche, $2$ en haut » sont colinéaires ($k=-2$). Mais « $2$ à droite, $1$ en haut » et « $4$ à droite, $3$ en haut » ne le sont pas : $2\times2=4$ mais $1\times2\neq3$.</div>
+<p>À retenir pour la suite : si $\overrightarrow{AB}$ et $\overrightarrow{CD}$ sont colinéaires, les droites $(AB)$ et $(CD)$ sont parallèles. Le chapitre 11 en fera un outil de démonstration.</p></div></article>
+</div>
+<h3 class="sub" id="p10c-types">Exercices-types corrigés</h3>
+<div class="ex"><h3>Exercice-type 1 · Représenter $2\vec u-\vec v$</h3><div id="f10h"></div>
+<details><summary>Voir la correction</summary><div class="sol"><p>On place bout à bout $\vec u$, $\vec u$, puis $-\vec v$ (le trajet de $\vec v$ à l'envers). On relie le départ à l'arrivée.</p><div id="f10h2"></div><p>Avec les codes : $\vec u$ = « $2$ à droite, $1$ en haut », $\vec v$ = « $1$ à droite, $2$ en bas ». $2\vec u-\vec v$ = « $3$ à droite, $4$ en haut ».</p></div></details></div>
+<div class="ex"><h3>Exercice-type 2 · Construire $\overrightarrow{AM}=2\overrightarrow{AB}-\overrightarrow{AC}$</h3><div id="f10i"></div>
+<details><summary>Voir la correction</summary><div class="sol"><p>Depuis $A$ : deux fois le trajet $\overrightarrow{AB}$, puis le trajet $\overrightarrow{CA}$ (l'opposé de $\overrightarrow{AC}$).</p><div id="f10i2"></div></div></details></div>
+<div class="ex"><h3>Exercice-type 3 · Démontrer une colinéarité</h3><p class="stmt">$\vec u$ et $\vec v$ vérifient $5\vec u-2\vec v=\vec0$. Montrer qu'ils sont colinéaires.</p>
+<details><summary>Voir la correction</summary><div class="sol"><p>$5\vec u=2\vec v$, donc $\vec v=\dfrac52\vec u$. Il existe un réel $k=\dfrac52$ tel que $\vec v=k\vec u$ : les vecteurs sont colinéaires, de même sens.</p></div></details></div>
+<h3 class="sub" id="p10c-train">S'entraîner</h3>
+<div class="cards">
+<section class="card" data-ex="kvec"><h3>Le code de $k\vec u$</h3><p>Multiplier un déplacement par un nombre.</p></section>
+<section class="card" data-ex="colin"><h3>Colinéaires ou pas ?</h3><p>Les déplacements sont-ils proportionnels ?</p></section>
+<section class="card" data-ex="combi"><h3>Décomposer un vecteur</h3><p>Écrire $\vec w$ avec $\vec a$ et $\vec b$.</p></section>
+</div>
+</div></section>
+
+<section class="part band" id="bilan-vecteurs" data-chap="10" style="padding-top:0"><div class="wrap">
+<div class="parthead"><h2>Bilan de synthèse</h2><div class="jump"><button data-go="b10-pb">Problèmes</button><button data-go="b10-qcm">QCM aléatoire</button></div></div>
+<h3 class="sub" id="b10-pb">Problèmes corrigés</h3>
+<div class="ex"><h3>Exercice 1 · Le message codé</h3><div id="f10j"></div>
+<p class="stmt">On applique la translation qui envoie $O$ sur $N$ aux points $P$, $E$, $K$, $R$ et $U$, dans cet ordre. Quel mot forment les images ?</p>
+<details><summary>Voir la correction</summary><div class="sol"><p>$\overrightarrow{ON}$ : $3$ à droite et $1$ en haut. On applique ce déplacement à chaque point.</p><p>$P\to M$, $\;E\to A$, $\;K\to T$, $\;R\to H$, $\;U\to S$ : le mot est <b>MATHS</b>.</p></div></details></div>
+<div class="ex"><h3>Exercice 2 · Chasles en cascade</h3><p class="stmt">Simplifier : $\;\vec a=\overrightarrow{AB}+\overrightarrow{CD}+\overrightarrow{BC}+\overrightarrow{DA}$, $\;\vec b=\overrightarrow{AC}-\overrightarrow{BC}-\overrightarrow{AB}$, $\;\vec c=\overrightarrow{MA}+\overrightarrow{MB}-2\overrightarrow{MA}$.</p>
+<details><summary>Voir la correction</summary><div class="sol"><p>$\vec a=\overrightarrow{AB}+\overrightarrow{BC}+\overrightarrow{CD}+\overrightarrow{DA}=\overrightarrow{AA}=\vec0$ : un tour complet ramène au départ.</p><p>$\vec b=\overrightarrow{AC}+\overrightarrow{CB}+\overrightarrow{BA}=\overrightarrow{AA}=\vec0$.</p><p>$\vec c=\overrightarrow{MB}-\overrightarrow{MA}=\overrightarrow{MB}+\overrightarrow{AM}=\overrightarrow{AM}+\overrightarrow{MB}=\overrightarrow{AB}$.</p></div></details></div>
+<div class="ex"><h3>Exercice 3 · Deux robots se rejoignent-ils ?</h3>
+<p class="stmt">Sur un quadrillage, $\vec u$ = « $1$ à droite, $2$ en haut » et $\vec v$ = « $2$ à droite, $1$ en bas ». Le robot Alpha part de $A$ et suit le trajet $3\vec u+\vec v$. Le robot Bêta part de $B$, situé $5$ carreaux au-dessus de $A$, et suit $\vec u+2\vec v$. Arrivent-ils au même point ?</p>
+<details><summary>Voir la correction</summary><div class="sol"><p>Alpha : $3\vec u+\vec v$ = « $3+2=5$ à droite, $6-1=5$ en haut » depuis $A$.</p><p>Bêta : $\vec u+2\vec v$ = « $1+4=5$ à droite, $2-2=0$ en haut » depuis $B$. Comme $B$ est $5$ carreaux au-dessus de $A$, Bêta arrive « $5$ à droite, $5$ en haut » depuis $A$.</p><p>Même point d'arrivée : les robots se rejoignent. En vecteurs : $\overrightarrow{AB}+\vec u+2\vec v=3\vec u+\vec v$.</p></div></details></div>
+<div class="ex"><h3>Exercice 4 · Un parallélogramme caché</h3>
+<p class="stmt">$ABC$ est un triangle. On construit $D$ tel que $\overrightarrow{AD}=\overrightarrow{BC}$ et $E$ tel que $\overrightarrow{AE}=\overrightarrow{CB}$. Montrer que $A$ est le milieu de $[DE]$.</p>
+<details><summary>Voir la correction</summary><div class="sol"><p>$\overrightarrow{AE}=\overrightarrow{CB}=-\overrightarrow{BC}=-\overrightarrow{AD}=\overrightarrow{DA}$.</p><p>Donc $\overrightarrow{DA}=\overrightarrow{AE}$ : $A$ est le milieu de $[DE]$.</p></div></details></div>
+<div class="ex"><h3>Exercice 5 · Colinéaires ou parallèles ?</h3>
+<p class="stmt">1. $3\overrightarrow{AB}-6\overrightarrow{CD}=\vec0$. Que peut-on dire des droites $(AB)$ et $(CD)$ ? &nbsp;2. $ABCD$ est un parallélogramme : $\overrightarrow{AB}$ et $\overrightarrow{CD}$ sont-ils colinéaires ?</p>
+<details><summary>Voir la correction</summary><div class="sol"><p>1. $\overrightarrow{AB}=2\overrightarrow{CD}$ : les vecteurs sont colinéaires, donc $(AB)$ et $(CD)$ sont parallèles (ou confondues).</p><p>2. $\overrightarrow{AB}=\overrightarrow{DC}=-\overrightarrow{CD}$ : oui, avec $k=-1$.</p></div></details></div>
+<h3 class="sub" id="b10-qcm">QCM aléatoire</h3>
+<div class="cards"><section class="card" data-ex="qcm10"><h3>Bilan flash</h3><p>Huit questions sur tout le chapitre.</p></section></div>
+</div></section>

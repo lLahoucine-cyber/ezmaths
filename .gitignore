@@ -1,0 +1,6 @@
+# Outils de développement local (serveur de test), pas mis en ligne
+.claude/
+# Fichiers système
+Thumbs.db
+desktop.ini
+.DS_Store

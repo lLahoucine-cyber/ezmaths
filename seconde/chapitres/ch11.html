@@ -1,0 +1,127 @@
+<!-- ===================== CHAPITRE 11 ===================== -->
+<header class="hero band" data-chap="11"><div class="wrap">
+<div class="chsw"></div>
+<p class="kick">Seconde · Chapitre 11 · Géométrie</p><h1>Vecteurs et repérage</h1>
+<p class="lead">Le « code de déplacement » du chapitre 10 devient un couple de nombres : les coordonnées. Avec elles, on démontre des parallélismes, des alignements et on calcule des distances, sans règle ni compas.</p>
+<div class="tiles">
+<a class="tile" href="#coord-vecteur"><span class="glyph">(x;y)</span><span><b>1. Coordonnées d'un vecteur</b><small>Lecture, calculs, parallélogramme</small></span></a>
+<a class="tile" href="#determinant"><span class="glyph">det</span><span><b>2. Colinéarité et déterminant</b><small>Parallélisme, alignement</small></span></a>
+<a class="tile" href="#milieu-norme"><span class="glyph">√</span><span><b>3. Milieu et distance</b><small>Coordonnées du milieu, longueur d'un segment</small></span></a>
+<a class="tile" href="#bilan-reperage"><span class="glyph">✓</span><span><b>Bilan de synthèse</b><small>Problèmes et QCM aléatoire</small></span></a>
+</div></div></header>
+
+<section class="part band" id="coord-vecteur" data-chap="11" style="padding-top:0"><div class="wrap">
+<div class="parthead"><h2>1. Coordonnées d'un vecteur</h2><div class="jump"><button data-go="p11a-lecon">Leçon</button><button data-go="p11a-types">Exercices-types</button><button data-go="p11a-train">S'entraîner</button></div></div>
+<h3 class="sub" id="p11a-lecon">La leçon</h3>
+<div class="lesson">
+<article class="def"><div class="sym">(O;i,j)</div><div><h3>Le repère et les coordonnées</h3>
+<p>Un repère $(O\,;\vec\imath,\vec\jmath)$ est <b>orthonormé</b> si ses axes sont perpendiculaires et si $\vec\imath$ et $\vec\jmath$ mesurent $1$. Tout vecteur s'écrit alors $\vec u=x\,\vec\imath+y\,\vec\jmath$ : $x$ est le déplacement horizontal, $y$ le vertical (comptés positivement vers la droite et vers le haut).</p>
+<p>On note les coordonnées d'un vecteur en colonne, $\vec u\begin{pmatrix}x\\y\end{pmatrix}$, et celles d'un point en ligne, $A(x_A\,;y_A)$.</p>
+<div id="f11a"></div>
+<p>Ici $\overrightarrow{AB}=4\vec\imath-2\vec\jmath$ : $\overrightarrow{AB}\begin{pmatrix}4\\-2\end{pmatrix}$, c'est exactement le code « $4$ à droite, $2$ en bas ».</p></div></article>
+<article class="def"><div class="sym">B−A</div><div><h3>Coordonnées de $\overrightarrow{AB}$</h3>
+<p>$\overrightarrow{AB}\begin{pmatrix}x_B-x_A\\y_B-y_A\end{pmatrix}$ : <b>l'arrivée moins le départ</b>.</p>
+<div class="key"><span class="hand">Pourquoi ?</span><br>Par Chasles, $\overrightarrow{AB}=\overrightarrow{AO}+\overrightarrow{OB}=\overrightarrow{OB}-\overrightarrow{OA}$, et les coordonnées de $\overrightarrow{OA}$ sont celles du point $A$.</div></div></article>
+<article class="def"><div class="sym">+ ×</div><div><h3>Calculer avec les coordonnées</h3>
+<p>Pour $\vec u\begin{pmatrix}x\\y\end{pmatrix}$, $\vec v\begin{pmatrix}x'\\y'\end{pmatrix}$ et un réel $k$ :</p>
+<ul><li>$\vec u+\vec v\begin{pmatrix}x+x'\\y+y'\end{pmatrix}$ et $k\vec u\begin{pmatrix}kx\\ky\end{pmatrix}$ : on calcule ligne par ligne ;</li><li>$\vec u=\vec v$ si et seulement si $x=x'$ et $y=y'$.</li></ul></div></article>
+</div>
+<h3 class="sub" id="p11a-types">Exercices-types corrigés</h3>
+<div class="ex"><h3>Exercice-type 1 · Coordonnées et combinaisons</h3><p class="stmt">$A(-2\,;3)$, $B(4\,;1)$, $C(0\,;-5)$. Calculer les coordonnées de $\overrightarrow{AB}$, $\overrightarrow{AC}$, puis de $2\overrightarrow{AB}-3\overrightarrow{AC}$.</p>
+<details><summary>Voir la correction</summary><div class="sol"><p>$\overrightarrow{AB}\begin{pmatrix}4-(-2)\\1-3\end{pmatrix}=\begin{pmatrix}6\\-2\end{pmatrix}$ et $\overrightarrow{AC}\begin{pmatrix}0-(-2)\\-5-3\end{pmatrix}=\begin{pmatrix}2\\-8\end{pmatrix}$.</p>
+<p>$2\overrightarrow{AB}-3\overrightarrow{AC}\begin{pmatrix}12-6\\-4-(-24)\end{pmatrix}=\begin{pmatrix}6\\20\end{pmatrix}$.</p></div></details></div>
+<div class="ex"><h3>Exercice-type 2 · Le quatrième sommet</h3><p class="stmt">$A(1\,;-1)$, $B(5\,;1)$, $C(4\,;4)$. Déterminer les coordonnées de $D$ pour que $ABCD$ soit un parallélogramme.</p>
+<details><summary>Voir la correction</summary><div class="sol"><p>$ABCD$ est un parallélogramme si et seulement si $\overrightarrow{AB}=\overrightarrow{DC}$. On note $D(x\,;y)$.</p>
+<p>$\overrightarrow{AB}\begin{pmatrix}4\\2\end{pmatrix}$ et $\overrightarrow{DC}\begin{pmatrix}4-x\\4-y\end{pmatrix}$. Donc $4-x=4$ et $4-y=2$, soit $x=0$ et $y=2$.</p><div id="f11b"></div><p>$D(0\,;2)$. Vérification sur la figure : on va de $D$ à $C$ comme de $A$ à $B$.</p></div></details></div>
+<h3 class="sub" id="p11a-train">S'entraîner</h3>
+<div class="cards">
+<section class="card" data-ex="coordlire"><h3>Lire des coordonnées</h3><p>Sur un repère, le vecteur change à chaque clic.</p></section>
+<section class="card" data-ex="coordAB"><h3>Coordonnées de $\overrightarrow{AB}$</h3><p>L'arrivée moins le départ.</p></section>
+<section class="card" data-ex="coordops"><h3>Combinaisons de vecteurs</h3><p>Ligne par ligne.</p></section>
+<section class="card" data-ex="paraD"><h3>Le quatrième sommet</h3><p>Avec l'ordre des lettres qui change.</p></section>
+</div>
+</div></section>
+
+<section class="part band" id="determinant" data-chap="11" style="padding-top:0"><div class="wrap">
+<div class="parthead"><h2>2. Colinéarité et déterminant</h2><div class="jump"><button data-go="p11b-lecon">Leçon</button><button data-go="p11b-types">Exercices-types</button><button data-go="p11b-train">S'entraîner</button></div></div>
+<h3 class="sub" id="p11b-lecon">La leçon</h3>
+<div class="lesson">
+<article class="def"><div class="sym">det</div><div><h3>Le déterminant</h3>
+<p>Pour $\vec u\begin{pmatrix}x\\y\end{pmatrix}$ et $\vec v\begin{pmatrix}x'\\y'\end{pmatrix}$, le <b>déterminant</b> est le nombre</p>
+<p style="text-align:center">$\det(\vec u,\vec v)=\begin{vmatrix}x&x'\\y&y'\end{vmatrix}=xy'-yx'$.</p>
+<p>Moyen mnémotechnique : on écrit les deux colonnes côte à côte et on fait « diagonale descendante moins diagonale montante ».</p></div></article>
+<article class="def"><div class="sym">=0</div><div><h3>Le critère de colinéarité</h3>
+<p>$\vec u$ et $\vec v$ sont colinéaires si et seulement si $\det(\vec u,\vec v)=0$, autrement dit si leurs coordonnées sont proportionnelles.</p>
+<div class="key"><span class="hand">Démonstration</span><br>Si $\vec v=k\vec u$, alors $x'=kx$ et $y'=ky$, donc $xy'-yx'=xky-ykx=0$.<br>Réciproquement, si $xy'-yx'=0$ et $\vec u\neq\vec0$, disons $x\neq0$ : on pose $k=\frac{x'}{x}$. Alors $x'=kx$, et $y'=\frac{yx'}{x}=ky$. Donc $\vec v=k\vec u$.</div></div></article>
+<div class="method"><h3>Méthode · Deux applications</h3>
+<ol><li><b>Parallélisme</b> : $(AB)\parallel(CD)$ si et seulement si $\det(\overrightarrow{AB},\overrightarrow{CD})=0$.</li>
+<li><b>Alignement</b> : $A$, $B$, $C$ sont alignés si et seulement si $\det(\overrightarrow{AB},\overrightarrow{AC})=0$.</li></ol>
+<p>Dans les deux cas : on calcule les coordonnées des vecteurs, puis le déterminant, puis on conclut par une phrase.</p></div>
+</div>
+<h3 class="sub" id="p11b-types">Exercices-types corrigés</h3>
+<div class="ex"><h3>Exercice-type 1 · Colinéaires ?</h3><p class="stmt">1. $\vec u\begin{pmatrix}-6\\9\end{pmatrix}$ et $\vec v\begin{pmatrix}4\\-6\end{pmatrix}$ &nbsp; 2. $\vec u\begin{pmatrix}3\\7\end{pmatrix}$ et $\vec v\begin{pmatrix}5\\12\end{pmatrix}$</p>
+<details><summary>Voir la correction</summary><div class="sol"><p>1. $\det(\vec u,\vec v)=(-6)\times(-6)-9\times4=36-36=0$ : colinéaires (et $\vec v=-\frac23\vec u$).</p><p>2. $\det(\vec u,\vec v)=3\times12-7\times5=36-35=1\neq0$ : pas colinéaires, même s'ils semblent presque parallèles.</p></div></details></div>
+<div class="ex"><h3>Exercice-type 2 · Parallèles et alignés</h3><p class="stmt">$A(-1\,;2)$, $B(3\,;4)$, $C(0\,;-1)$, $D(6\,;2)$, $E(7\,;6)$. 1. Montrer que $(AB)\parallel(CD)$. 2. Les points $A$, $B$, $E$ sont-ils alignés ?</p>
+<details><summary>Voir la correction</summary><div class="sol"><p>1. $\overrightarrow{AB}\begin{pmatrix}4\\2\end{pmatrix}$, $\overrightarrow{CD}\begin{pmatrix}6\\3\end{pmatrix}$ : $\det=4\times3-2\times6=0$. Les vecteurs sont colinéaires, donc $(AB)\parallel(CD)$.</p>
+<p>2. $\overrightarrow{AE}\begin{pmatrix}8\\4\end{pmatrix}$ : $\det(\overrightarrow{AB},\overrightarrow{AE})=4\times4-2\times8=0$. Oui, $A$, $B$, $E$ sont alignés ($\overrightarrow{AE}=2\overrightarrow{AB}$).</p></div></details></div>
+<div class="ex"><h3>Exercice-type 3 · Trouver le paramètre</h3><p class="stmt">Pour quelle valeur de $m$ les vecteurs $\vec u\begin{pmatrix}m\\3\end{pmatrix}$ et $\vec v\begin{pmatrix}4\\6\end{pmatrix}$ sont-ils colinéaires ?</p>
+<details><summary>Voir la correction</summary><div class="sol"><p>$\det(\vec u,\vec v)=6m-3\times4=6m-12$. Il est nul si et seulement si $6m=12$, soit $m=2$.</p></div></details></div>
+<h3 class="sub" id="p11b-train">S'entraîner</h3>
+<div class="cards">
+<section class="card" data-ex="detcol"><h3>Déterminant et colinéarité</h3><p>Calcule, puis conclus.</p></section>
+<section class="card" data-ex="paral"><h3>Parallèles ? Alignés ?</h3><p>Les deux grandes applications.</p></section>
+<section class="card" data-ex="findk"><h3>Trouver le paramètre</h3><p>Une équation du premier degré.</p></section>
+</div>
+</div></section>
+
+<section class="part band" id="milieu-norme" data-chap="11" style="padding-top:0"><div class="wrap">
+<div class="parthead"><h2>3. Milieu et distance</h2><div class="jump"><button data-go="p11c-lecon">Leçon</button><button data-go="p11c-types">Exercices-types</button><button data-go="p11c-train">S'entraîner</button></div></div>
+<h3 class="sub" id="p11c-lecon">La leçon</h3>
+<div class="lesson">
+<article class="def"><div class="sym">M</div><div><h3>Coordonnées du milieu</h3>
+<p>Le milieu $M$ de $[AB]$ a pour coordonnées $\left(\dfrac{x_A+x_B}{2}\,;\dfrac{y_A+y_B}{2}\right)$ : la <b>moyenne</b> des abscisses et celle des ordonnées.</p>
+<p>Exemple : $A(-3\,;4)$ et $B(5\,;1)$ donnent $M(1\,;2{,}5)$.</p></div></article>
+<article class="def"><div class="sym">√</div><div><h3>Distance entre deux points</h3>
+<p>Dans un repère <b>orthonormé</b>, $AB=\|\overrightarrow{AB}\|=\sqrt{(x_B-x_A)^2+(y_B-y_A)^2}$.</p>
+<div id="f11d"></div>
+<div class="key"><span class="hand">C'est Pythagore</span><br>Le segment $[AB]$ est l'hypoténuse d'un triangle rectangle dont les côtés de l'angle droit mesurent l'écart horizontal $4$ et l'écart vertical $3$ : $AB=\sqrt{4^2+3^2}=5$. La formule ne marche que si le repère est orthonormé.</div></div></article>
+</div>
+<h3 class="sub" id="p11c-types">Exercices-types corrigés</h3>
+<div class="ex"><h3>Exercice-type 1 · Milieux d'un triangle</h3><p class="stmt">$A(2\,;-1)$, $B(-4\,;3)$, $C(5\,;6)$. Calculer les coordonnées des milieux $I$ de $[AB]$ et $J$ de $[AC]$.</p>
+<details><summary>Voir la correction</summary><div class="sol"><p>$I\left(\dfrac{2+(-4)}{2}\,;\dfrac{-1+3}{2}\right)=(-1\,;1)$ et $J\left(\dfrac{2+5}{2}\,;\dfrac{-1+6}{2}\right)=(3{,}5\,;2{,}5)$.</p></div></details></div>
+<div class="ex"><h3>Exercice-type 2 · Distance et nature d'un triangle</h3><p class="stmt">Dans un repère orthonormé, $A(1\,;1)$, $B(5\,;3)$ et $C(3\,;7)$. Le triangle $ABC$ est-il rectangle ? isocèle ?</p>
+<details><summary>Voir la correction</summary><div class="sol"><p>$AB^2=4^2+2^2=20$, $\;BC^2=(-2)^2+4^2=20$, $\;AC^2=2^2+6^2=40$.</p><p>$AB^2+BC^2=40=AC^2$ : par la réciproque de Pythagore, $ABC$ est rectangle en $B$. Et $AB=BC=\sqrt{20}=2\sqrt5$ : il est aussi isocèle en $B$.</p></div></details></div>
+<h3 class="sub" id="p11c-train">S'entraîner</h3>
+<div class="cards">
+<section class="card" data-ex="milieu"><h3>Coordonnées du milieu</h3><p>La moyenne, coordonnée par coordonnée.</p></section>
+<section class="card" data-ex="dist"><h3>Distance entre deux points</h3><p>Avec racine simplifiée.</p></section>
+<section class="card" data-ex="nature"><h3>Nature d'un triangle</h3><p>Rectangle, isocèle, les deux ou aucun.</p></section>
+</div>
+</div></section>
+
+<section class="part band" id="bilan-reperage" data-chap="11" style="padding-top:0"><div class="wrap">
+<div class="parthead"><h2>Bilan de synthèse</h2><div class="jump"><button data-go="b11-pb">Problèmes</button><button data-go="b11-qcm">QCM aléatoire</button></div></div>
+<h3 class="sub" id="b11-pb">Problèmes corrigés</h3>
+<div class="ex"><h3>Exercice 1 · Quel quadrilatère ?</h3><p class="stmt">Dans un repère orthonormé, $A(1\,;0)$, $B(5\,;2)$, $C(3\,;6)$, $D(-1\,;4)$.</p>
+<ol><li>Montrer que $ABCD$ est un parallélogramme en utilisant les milieux de ses diagonales.</li><li>Calculer $AC$ et $BD$. Que peut-on en déduire ?</li><li>Calculer $AB$ et $AD$. Conclure.</li></ol>
+<details><summary>Voir la correction</summary><div class="sol"><p>1. Milieu de $[AC]$ : $(2\,;3)$. Milieu de $[BD]$ : $(2\,;3)$. Les diagonales ont le même milieu : $ABCD$ est un parallélogramme.</p><div id="f11e"></div>
+<p>2. $AC=\sqrt{2^2+6^2}=\sqrt{40}$ et $BD=\sqrt{(-6)^2+2^2}=\sqrt{40}$. Un parallélogramme aux diagonales de même longueur est un rectangle.</p>
+<p>3. $AB=\sqrt{4^2+2^2}=\sqrt{20}$ et $AD=\sqrt{(-2)^2+4^2}=\sqrt{20}$. Un rectangle avec deux côtés consécutifs égaux est un carré.</p></div></details></div>
+<div class="ex"><h3>Exercice 2 · Le point de l'axe</h3><p class="stmt">$A(1\,;3)$ et $B(4\,;-3)$. Trouver le point $M$ de l'axe des abscisses aligné avec $A$ et $B$.</p>
+<details><summary>Voir la correction</summary><div class="sol"><p>$M$ est sur l'axe des abscisses : $M(x\,;0)$. $\overrightarrow{AB}\begin{pmatrix}3\\-6\end{pmatrix}$ et $\overrightarrow{AM}\begin{pmatrix}x-1\\-3\end{pmatrix}$.</p><p>$\det(\overrightarrow{AB},\overrightarrow{AM})=3\times(-3)-(-6)(x-1)=6x-15$. Il est nul pour $x=2{,}5$ : $M(2{,}5\,;0)$.</p></div></details></div>
+<div class="ex"><h3>Exercice 3 · Décomposer un vecteur</h3><p class="stmt">$\vec u\begin{pmatrix}1\\2\end{pmatrix}$, $\vec v\begin{pmatrix}3\\-1\end{pmatrix}$ et $\vec w\begin{pmatrix}7\\0\end{pmatrix}$. Trouver les réels $a$ et $b$ tels que $\vec w=a\vec u+b\vec v$.</p>
+<details><summary>Voir la correction</summary><div class="sol"><p>$\det(\vec u,\vec v)=-1-6=-7\neq0$ : $\vec u$ et $\vec v$ ne sont pas colinéaires, la décomposition existe et est unique.</p><p>Ligne par ligne : $a+3b=7$ et $2a-b=0$. La seconde donne $b=2a$, puis $a+6a=7$ : $a=1$ et $b=2$.</p><p>$\vec w=\vec u+2\vec v$. Vérification : $\begin{pmatrix}1+6\\2-2\end{pmatrix}=\begin{pmatrix}7\\0\end{pmatrix}$ ✓.</p></div></details></div>
+<div class="ex"><h3>Exercice 4 · Sur le cercle ou pas ?</h3><p class="stmt">Repère orthonormé. Le cercle $\mathcal C$ a pour centre $\Omega(2\,;-1)$ et pour rayon $5$. Les points $P(5\,;3)$, $Q(-2\,;2)$ et $R(6\,;1)$ sont-ils sur $\mathcal C$ ?</p>
+<details><summary>Voir la correction</summary><div class="sol"><p>$\Omega P=\sqrt{3^2+4^2}=5$ : oui. $\;\Omega Q=\sqrt{(-4)^2+3^2}=5$ : oui. $\;\Omega R=\sqrt{4^2+2^2}=\sqrt{20}\approx4{,}47$ : non, $R$ est à l'intérieur du cercle.</p></div></details></div>
+<div class="ex"><h3>Exercice 5 · Un programme d'alignement</h3><p class="stmt">Écrire une fonction Python qui reçoit les coordonnées de trois points et renvoie <code>True</code> s'ils sont alignés.</p>
+<details><summary>Voir la correction</summary><div class="sol"><pre class="code"><code>def alignes(xA, yA, xB, yB, xC, yC):
+    # coordonnées de AB et AC
+    x1, y1 = xB - xA, yB - yA
+    x2, y2 = xC - xA, yC - yA
+    return x1 * y2 - y1 * x2 == 0
+
+print(alignes(-1, 2, 3, 4, 7, 6))   # True
+print(alignes(0, 0, 1, 2, 2, 5))    # False</code></pre><p>Le test « $==0$ » est exact avec des entiers. Avec des décimaux, la machine fait des arrondis : on testerait plutôt si la valeur absolue du déterminant est très petite.</p></div></details></div>
+<h3 class="sub" id="b11-qcm">QCM aléatoire</h3>
+<div class="cards"><section class="card" data-ex="qcm11"><h3>Bilan flash</h3><p>Huit questions sur tout le chapitre.</p></section></div>
+</div></section>

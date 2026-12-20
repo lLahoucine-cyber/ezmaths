@@ -1,0 +1,132 @@
+<!-- ===================== CHAPITRE 14 ===================== -->
+<header class="hero band" data-chap="14"><div class="wrap">
+<div class="chsw"></div>
+<p class="kick">Seconde · Chapitre 14 · Statistiques</p><h1>Information chiffrée</h1>
+<p class="lead">Un pourcentage exprime soit une proportion, c'est-à-dire une part d'un tout, soit une évolution, c'est-à-dire une hausse ou une baisse. Savoir lequel des deux, c'est la moitié du travail. L'autre moitié tient en un outil : le coefficient multiplicateur.</p>
+<div class="tiles">
+<a class="tile" href="#proportions"><span class="glyph">%</span><span><b>1. Proportions</b><small>Partie, tout, pourcentage de pourcentage</small></span></a>
+<a class="tile" href="#evolutions"><span class="glyph">×1,2</span><span><b>2. Évolutions</b><small>Coefficient multiplicateur, taux d'évolution</small></span></a>
+<a class="tile" href="#successives"><span class="glyph">××</span><span><b>3. Successives et réciproques</b><small>Produit et inverse des coefficients</small></span></a>
+<a class="tile" href="#bilan-info"><span class="glyph">✓</span><span><b>Bilan de synthèse</b><small>Problèmes et QCM aléatoire</small></span></a>
+</div></div></header>
+
+<section class="part band" id="proportions" data-chap="14" style="padding-top:0"><div class="wrap">
+<div class="parthead"><h2>1. Proportions et pourcentages</h2><div class="jump"><button data-go="p14a-lecon">Leçon</button><button data-go="p14a-types">Exercices-types</button><button data-go="p14a-train">S'entraîner</button></div></div>
+<h3 class="sub" id="p14a-lecon">La leçon</h3>
+<div class="lesson">
+<article class="def"><div class="sym">p</div><div><h3>Proportion</h3>
+<p>Dans un ensemble de $N$ éléments, une partie compte $n$ éléments. La <b>proportion</b> de cette partie est $p=\dfrac{n}{N}$. C'est un nombre entre $0$ et $1$, qui s'écrit sous trois formes.</p>
+<p>Exemple : dans un lycée de $1\,200$ élèves, $270$ viennent à vélo. $\;p=\dfrac{270}{1\,200}=\dfrac{9}{40}=0{,}225=22{,}5\,\%$.</p></div></article>
+<article class="def"><div class="sym">△</div><div><h3>Le triangle des proportions</h3>
+<p>Trois nombres, trois calculs possibles. On cache celui que l'on cherche, et le triangle donne le calcul.</p>
+<div id="f14b"></div>
+<p>$\text{partie}=p\times\text{tout}$, &nbsp;$p=\dfrac{\text{partie}}{\text{tout}}$, &nbsp;$\text{tout}=\dfrac{\text{partie}}{p}$.</p></div></article>
+<article class="def"><div class="sym">p×p</div><div><h3>Pourcentage de pourcentage</h3>
+<p>Si $A$ est une partie de $B$, elle-même partie de $E$, alors la proportion de $A$ dans $E$ est le <b>produit</b> des proportions : $p_{A/E}=p_{A/B}\times p_{B/E}$.</p>
+<p>Exemple : $60\,\%$ des élèves sont demi-pensionnaires, et parmi eux $25\,\%$ mangent végétarien le jeudi. Cela fait $0{,}6\times0{,}25=0{,}15$, soit $15\,\%$ des élèves.</p>
+<div id="f14a"></div></div></article>
+</div>
+<h3 class="sub" id="p14a-types">Exercices-types corrigés</h3>
+<div class="ex"><h3>Exercice-type 1 · Partie, tout, proportion</h3><p class="stmt">1. Un club compte 240 adhérents, dont 45 % ont moins de 18 ans. Combien sont mineurs ? &nbsp;2. Dans un autre club, 63 adhérents sont mineurs, soit 35 % des adhérents. Combien ce club a-t-il d'adhérents ? &nbsp;3. Dans un troisième club, 54 adhérents sur 72 sont mineurs. Quelle est la proportion de mineurs ?</p>
+<details><summary>Voir la correction</summary><div class="sol"><p>1. Partie $=0{,}45\times240=108$ mineurs.</p><p>2. Tout $=\dfrac{63}{0{,}35}=180$ adhérents.</p><p>3. $p=\dfrac{54}{72}=\dfrac34=0{,}75=75\,\%$.</p></div></details></div>
+<div class="ex"><h3>Exercice-type 2 · Pourcentage de pourcentage</h3><p class="stmt">Dans un lycée de 850 élèves, 70 % des élèves ont un smartphone, et 40 % d'entre eux l'utilisent plus de 3 heures par jour. Quel pourcentage des élèves du lycée cela représente-t-il ? Combien d'élèves ?</p>
+<details><summary>Voir la correction</summary><div class="sol"><p>$0{,}7\times0{,}4=0{,}28$ : $28\,\%$ des élèves du lycée.</p><p>$0{,}28\times850=238$ élèves.</p></div></details></div>
+<div class="ex"><h3>Exercice-type 3 · Comparer avec des proportions</h3><p class="stmt">En 2<sup>de</sup> A, 18 élèves sur 30 font du sport en club. En 2<sup>de</sup> B, ils sont 21 sur 36. Quelle classe est la plus sportive ?</p>
+<details><summary>Voir la correction</summary><div class="sol"><p>On compare les proportions, pas les effectifs : $\dfrac{18}{30}=0{,}6=60\,\%$ et $\dfrac{21}{36}\approx0{,}583=58{,}3\,\%$.</p><p>La 2<sup>de</sup> A est la plus sportive, alors qu'elle a moins de sportifs en nombre.</p></div></details></div>
+<h3 class="sub" id="p14a-train">S'entraîner</h3>
+<div class="cards">
+<section class="card" data-ex="prop14"><h3>Partie, tout ou proportion ?</h3><p>Le triangle des proportions en action.</p></section>
+<section class="card" data-ex="pdp14"><h3>Pourcentage de pourcentage</h3><p>Des ensembles emboîtés.</p></section>
+<section class="card" data-ex="propevol14"><h3>Proportion ou évolution ?</h3><p>Que veut dire le pourcentage dans la phrase ?</p></section>
+</div>
+</div></section>
+
+<section class="part band" id="evolutions" data-chap="14" style="padding-top:0"><div class="wrap">
+<div class="parthead"><h2>2. Évolutions exprimées en pourcentage</h2><div class="jump"><button data-go="p14b-lecon">Leçon</button><button data-go="p14b-types">Exercices-types</button><button data-go="p14b-train">S'entraîner</button></div></div>
+<h3 class="sub" id="p14b-lecon">La leçon</h3>
+<div class="lesson">
+<article class="def"><div class="sym">Δ</div><div><h3>Trois façons de mesurer une évolution</h3>
+<p>Une quantité passe d'une valeur $V_0$ à une valeur $V_1$.</p>
+<ul><li>La <b>variation absolue</b> est $V_1-V_0$. Elle a la même unité que la quantité.</li>
+<li>Le <b>coefficient multiplicateur</b> est $CM=\dfrac{V_1}{V_0}$. On passe de $V_0$ à $V_1$ en multipliant par $CM$.</li>
+<li>Le <b>taux d'évolution</b> (ou variation relative) est $t=\dfrac{V_1-V_0}{V_0}$. Il s'écrit souvent en pourcentage : positif pour une hausse, négatif pour une baisse.</li></ul>
+<div class="key"><span class="hand">Le lien</span><br>$CM=1+t$, où $t$ est le taux écrit sous forme décimale. Augmenter de $5\,\%$, c'est multiplier par $1+0{,}05=1{,}05$ ; diminuer de $5\,\%$, c'est multiplier par $1-0{,}05=0{,}95$.</div></div></article>
+<article class="def"><div class="sym">×</div><div><h3>Des exemples à connaître</h3>
+<div class="scroll"><table class="stab"><tr><th>Évolution</th><th>$CM$</th><th>Évolution</th><th>$CM$</th></tr>
+<tr><td>$+12\,\%$</td><td>$1{,}12$</td><td>$-30\,\%$</td><td>$0{,}7$</td></tr>
+<tr><td>$+5\,\%$</td><td>$1{,}05$</td><td>$-3\,\%$</td><td>$0{,}97$</td></tr>
+<tr><td>$+100\,\%$</td><td>$2$ (double)</td><td>$-50\,\%$</td><td>$0{,}5$ (moitié)</td></tr>
+<tr><td>$+200\,\%$</td><td>$3$ (triple)</td><td>$-100\,\%$</td><td>$0$ (tout disparaît)</td></tr></table></div>
+<p>Piège classique : tripler, c'est augmenter de $200\,\%$, pas de $300\,\%$.</p></div></article>
+<article class="def"><div class="sym">÷</div><div><h3>Retrouver la valeur de départ</h3>
+<p>Puisque $V_1=V_0\times CM$, on a $V_0=\dfrac{V_1}{CM}$ : on <b>divise</b> par le coefficient.</p><div id="f14c"></div>
+<p>Après une baisse de $20\,\%$, un article coûte $48$ €. Son prix de départ est $48\div0{,}8=60$ €, et non $48\times1{,}2=57{,}60$ €.</p></div></article>
+</div>
+<h3 class="sub" id="p14b-types">Exercices-types corrigés</h3>
+<div class="ex"><h3>Exercice-type 1 · Appliquer une évolution</h3><p class="stmt">1. Une console à 450 € augmente de 8 %. Nouveau prix ? &nbsp;2. Un abonnement à 13,50 € par mois baisse de 20 %. Nouveau prix ?</p>
+<details><summary>Voir la correction</summary><div class="sol"><p>1. $CM=1+0{,}08=1{,}08$ et $450\times1{,}08=486$ €.</p><p>2. $CM=1-0{,}2=0{,}8$ et $13{,}5\times0{,}8=10{,}80$ €.</p></div></details></div>
+<div class="ex"><h3>Exercice-type 2 · Mesurer une évolution</h3><p class="stmt">Une chaîne vidéo passe de 12 500 à 15 000 abonnés. Calculer la variation absolue, le coefficient multiplicateur et le taux d'évolution.</p>
+<details><summary>Voir la correction</summary><div class="sol"><p>Variation absolue : $15\,000-12\,500=+2\,500$ abonnés.</p><p>$CM=\dfrac{15\,000}{12\,500}=1{,}2$, donc $t=1{,}2-1=0{,}2=+20\,\%$.</p></div></details></div>
+<div class="ex"><h3>Exercice-type 3 · Le prix avant la remise</h3><p class="stmt">Après une remise de 15 %, un casque coûte 68 €. Quel était son prix avant la remise ?</p>
+<details><summary>Voir la correction</summary><div class="sol"><p>$CM=1-0{,}15=0{,}85$ et $V_0\times0{,}85=68$, donc $V_0=\dfrac{68}{0{,}85}=80$ €.</p><p>Vérification : $80\times0{,}85=68$ ✓.</p></div></details></div>
+<h3 class="sub" id="p14b-train">S'entraîner</h3>
+<div class="cards">
+<section class="card" data-ex="cm14"><h3>Taux et coefficient multiplicateur</h3><p>Dans les deux sens.</p></section>
+<section class="card" data-ex="appl14"><h3>Appliquer ou retrouver</h3><p>La nouvelle valeur, ou la valeur de départ.</p></section>
+<section class="card" data-ex="taux14"><h3>Calculer un taux d'évolution</h3><p>Avec la variation absolue en prime.</p></section>
+</div>
+</div></section>
+
+<section class="part band" id="successives" data-chap="14" style="padding-top:0"><div class="wrap">
+<div class="parthead"><h2>3. Évolutions successives et évolution réciproque</h2><div class="jump"><button data-go="p14c-lecon">Leçon</button><button data-go="p14c-types">Exercices-types</button><button data-go="p14c-train">S'entraîner</button></div></div>
+<h3 class="sub" id="p14c-lecon">La leçon</h3>
+<div class="lesson">
+<article class="def"><div class="sym">××</div><div><h3>Évolutions successives</h3>
+<p>Pour enchaîner deux évolutions, on <b>multiplie</b> les coefficients multiplicateurs : $CM_{\text{global}}=CM_1\times CM_2$, puis $t_{\text{global}}=CM_{\text{global}}-1$.</p>
+<p>Deux hausses de $10\,\%$ : $1{,}1\times1{,}1=1{,}21$, soit $+21\,\%$, et non $+20\,\%$. On n'additionne pas les taux.</p></div></article>
+<article class="def"><div class="sym">⇄</div><div><h3>Le simulateur</h3>
+<p>Une quantité vaut $100$ au départ. Choisis deux évolutions et compare le résultat avec la somme des taux.</p>
+<div class="traceur" id="evolsim"><div class="trow"><label>$t_1$ <input type="range" min="-50" max="50" step="5" value="20" data-k="a"></label><label>$t_2$ <input type="range" min="-50" max="50" step="5" value="-20" data-k="b"></label></div><p class="tout" aria-live="polite"></p><div class="tplot"></div></div>
+<div class="key"><span class="hand">Hausse puis baisse du même taux</span><br>$(1+t)(1-t)=1-t^2$, toujours inférieur à $1$. On perd $t^2$ : après $+20\,\%$ puis $-20\,\%$, on perd $0{,}2^2=0{,}04$, soit $4\,\%$.</div></div></article>
+<article class="def"><div class="sym">1/x</div><div><h3>Évolution réciproque</h3>
+<p>L'évolution <b>réciproque</b> ramène à la valeur de départ. Son coefficient est l'<b>inverse</b> : $CM'=\dfrac{1}{CM}$.</p>
+<p>Après une baisse de $20\,\%$ ($CM=0{,}8$), il faut $CM'=\dfrac{1}{0{,}8}=1{,}25$, soit une hausse de $25\,\%$ pour revenir au départ.</p></div></article>
+</div>
+<h3 class="sub" id="p14c-types">Exercices-types corrigés</h3>
+<div class="ex"><h3>Exercice-type 1 · Deux hausses</h3><p class="stmt">Le prix d'un forfait augmente de 6 %, puis de 4 %. Quel est le taux d'évolution global ?</p>
+<details><summary>Voir la correction</summary><div class="sol"><p>$CM=1{,}06\times1{,}04=1{,}1024$, soit $t=+10{,}24\,\%$, un peu plus que $6+4=10\,\%$.</p></div></details></div>
+<div class="ex"><h3>Exercice-type 2 · La compensation surprise</h3><p class="stmt">Une action monte de 25 %, puis baisse de 20 %. Où en est-elle ?</p>
+<details><summary>Voir la correction</summary><div class="sol"><p>$1{,}25\times0{,}8=1$ : elle est revenue exactement à sa valeur de départ. En effet, $-20\,\%$ est l'évolution réciproque de $+25\,\%$.</p></div></details></div>
+<div class="ex"><h3>Exercice-type 3 · Revenir au départ</h3><p class="stmt">Un article augmente de 60 %. Quelle baisse faut-il appliquer pour revenir au prix initial ?</p>
+<details><summary>Voir la correction</summary><div class="sol"><p>$CM=1{,}6$, donc $CM'=\dfrac{1}{1{,}6}=0{,}625=1-0{,}375$. Il faut une baisse de $37{,}5\,\%$, et non de $60\,\%$.</p></div></details></div>
+<h3 class="sub" id="p14c-train">S'entraîner</h3>
+<div class="cards">
+<section class="card" data-ex="succ14"><h3>Taux d'évolution global</h3><p>Deux ou trois évolutions à la suite.</p></section>
+<section class="card" data-ex="recip14"><h3>Évolution réciproque</h3><p>Pour revenir au départ.</p></section>
+<section class="card" data-ex="vf14"><h3>Vrai ou faux ?</h3><p>Les pièges classiques des pourcentages.</p></section>
+</div>
+</div></section>
+
+<section class="part band" id="bilan-info" data-chap="14" style="padding-top:0"><div class="wrap">
+<div class="parthead"><h2>Bilan de synthèse</h2><div class="jump"><button data-go="b14-pb">Problèmes</button><button data-go="b14-qcm">QCM aléatoire</button></div></div>
+<h3 class="sub" id="b14-pb">Problèmes corrigés</h3>
+<div class="ex"><h3>Exercice 1 · Absolu ou relatif ?</h3><p class="stmt">Un village passe de 200 à 260 habitants, une ville de 50 000 à 51 000 habitants. Laquelle a « le plus augmenté » ?</p>
+<details><summary>Voir la correction</summary><div class="sol"><p>En variation absolue, c'est la ville : $+1\,000$ habitants contre $+60$.</p><p>En taux, c'est le village : $\dfrac{60}{200}=+30\,\%$ contre $\dfrac{1\,000}{50\,000}=+2\,\%$.</p><p>Les deux réponses sont justes : tout dépend de la mesure choisie. Il faut toujours préciser laquelle.</p></div></details></div>
+<div class="ex"><h3>Exercice 2 · Les soldes en deux temps</h3><p class="stmt">Un jean est soldé à −30 %, puis une « deuxième démarque » de −20 % s'applique sur le prix soldé. Le vendeur annonce « −50 % au total ». A-t-il raison ?</p>
+<details><summary>Voir la correction</summary><div class="sol"><p>$0{,}7\times0{,}8=0{,}56=1-0{,}44$ : la baisse totale est de $44\,\%$, pas de $50\,\%$.</p></div></details></div>
+<div class="ex"><h3>Exercice 3 · Le prix hors taxe</h3><p class="stmt">Un prix TTC de 54 € comprend une TVA de 20 % ajoutée au prix hors taxe (HT). Quel est le prix HT ?</p>
+<details><summary>Voir la correction</summary><div class="sol"><p>$\text{TTC}=\text{HT}\times1{,}2$, donc $\text{HT}=\dfrac{54}{1{,}2}=45$ €.</p><p>Erreur fréquente : $54\times0{,}8=43{,}20$ €. Enlever $20\,\%$ ne défait pas un ajout de $20\,\%$.</p></div></details></div>
+<div class="ex"><h3>Exercice 4 · Trois étages de pourcentages</h3><p class="stmt">Un lycée compte 1 500 élèves. 40 % sont en seconde ; parmi eux, 15 % ont choisi l'option latin ; parmi ces latinistes, 60 % sont des filles. Combien de filles de seconde font du latin ?</p>
+<details><summary>Voir la correction</summary><div class="sol"><p>$0{,}4\times0{,}15\times0{,}6=0{,}036$, soit $3{,}6\,\%$ des élèves du lycée.</p><p>$0{,}036\times1\,500=54$ filles.</p></div></details></div>
+<div class="ex"><h3>Exercice 5 · Les abonnés perdus</h3><p class="stmt">Une chaîne perd 20 % de ses abonnés en janvier. De quel pourcentage doit-elle progresser en février pour retrouver son niveau ?</p>
+<details><summary>Voir la correction</summary><div class="sol"><p>$CM=0{,}8$, donc $CM'=\dfrac{1}{0{,}8}=1{,}25$ : il faut $+25\,\%$. Il faut gagner plus, en pourcentage, que ce que l'on a perdu, car la base de calcul est plus petite.</p></div></details></div>
+<div class="ex"><h3>Exercice 6 · En combien d'années le capital double-t-il ?</h3><p class="stmt">On place 2 000 € sur un livret à 3 % par an. 1. Quelle somme a-t-on au bout de 5 ans ? 2. Écrire un programme Python qui donne le nombre d'années nécessaires pour dépasser 4 000 €.</p>
+<details><summary>Voir la correction</summary><div class="sol"><p>1. Chaque année, on multiplie par $1{,}03$ : $2\,000\times1{,}03^5\approx2\,318{,}55$ €.</p><pre class="code"><code>capital = 2000
+annees = 0
+while capital &lt; 4000:
+    capital = capital * 1.03
+    annees = annees + 1
+print(annees)   # 24</code></pre><p>2. Il faut 24 ans : $1{,}03^{23}\approx1{,}97$ ne suffit pas, mais $1{,}03^{24}\approx2{,}03$ dépasse $2$.</p></div></details></div>
+<h3 class="sub" id="b14-qcm">QCM aléatoire</h3>
+<div class="cards"><section class="card" data-ex="qcm14"><h3>Bilan flash</h3><p>Huit questions sur tout le chapitre.</p></section></div>
+</div></section>

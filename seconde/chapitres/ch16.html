@@ -1,0 +1,179 @@
+<!-- ===================== CHAPITRE 16 ===================== -->
+<header class="hero band" data-chap="16"><div class="wrap">
+<div class="chsw"></div>
+<p class="kick">Seconde · Chapitre 16 · Probabilités</p><h1>Probabilités et échantillonnage</h1>
+<p class="lead">On modélise le hasard : on choisit une loi de probabilité, on calcule, on dessine des arbres. Avec les probabilités conditionnelles, on apprend à ne pas confondre « la probabilité de B sachant A » et « la probabilité de A sachant B ». Puis Python lance des milliers de dés pour nous, et la loi des grands nombres apparaît.</p>
+<div class="tiles">
+<a class="tile" href="#probas"><span class="glyph">P(A)</span><span><b>1. Calculer des probabilités</b><small>Loi, contraire, réunion, intersection</small></span></a>
+<a class="tile" href="#proba-cond"><span class="glyph">P<sub>A</sub>(B)</span><span><b>2. Probabilités conditionnelles</b><small>Sachant que…</small></span></a>
+<a class="tile" href="#arbres"><span class="glyph">⋔</span><span><b>3. Arbres</b><small>Arbre des possibles, arbre pondéré, tests</small></span></a>
+<a class="tile" href="#echantillonnage"><span class="glyph">≈p</span><span><b>4. Simulation</b><small>Loi des grands nombres, fluctuation</small></span></a>
+<a class="tile" href="#bilan-probas"><span class="glyph">✓</span><span><b>Bilan de synthèse</b><small>Problèmes et QCM aléatoire</small></span></a>
+</div></div></header>
+
+<section class="part band" id="probas" data-chap="16" style="padding-top:0"><div class="wrap">
+<div class="parthead"><h2>1. Calculer des probabilités</h2><div class="jump"><button data-go="p16a-lecon">Leçon</button><button data-go="p16a-types">Exercices-types</button><button data-go="p16a-train">S'entraîner</button></div></div>
+<h3 class="sub" id="p16a-lecon">La leçon</h3>
+<div class="lesson">
+<article class="def"><div class="sym">Ω</div><div><h3>Vocabulaire</h3>
+<p>Une <b>expérience aléatoire</b> a plusieurs résultats possibles, les <b>issues</b>, et on ne peut pas prévoir lequel se produira. L'ensemble des issues est l'<b>univers</b>, noté $\Omega$. Un <b>événement</b> est un ensemble d'issues.</p>
+<p>Exemple : on lance un dé à 12 faces. $\Omega=\{1\,;2\,;\dots;12\}$ et « obtenir un multiple de 5 » est l'événement $\{5\,;10\}$.</p></div></article>
+<article class="def"><div class="sym">=</div><div><h3>Loi de probabilité et équiprobabilité</h3>
+<p>Une <b>loi de probabilité</b> associe à chaque issue un nombre entre $0$ et $1$, et la somme de ces nombres vaut $1$. La probabilité d'un événement est la somme des probabilités de ses issues.</p>
+<p>Si toutes les issues ont la même probabilité, on parle d'<b>équiprobabilité</b>, et $P(A)=\dfrac{\text{nombre d'issues de }A}{\text{nombre d'issues de }\Omega}$.</p>
+<div class="key"><span class="hand">Un modèle se choisit</span><br>L'équiprobabilité ne se démontre pas : c'est une <b>hypothèse</b> du modèle, raisonnable pour un dé équilibré. Pour une punaise, on ne peut pas la supposer. On construit alors le modèle à partir de fréquences observées : si la punaise tombe 1 240 fois sur le dos en 2 000 lancers, on prend $P(\text{dos})\approx0{,}62$.</div></div></article>
+<article class="def"><div class="sym">∪∩</div><div><h3>Contraire, intersection, réunion</h3>
+<ul><li>$\overline A$, le <b>contraire</b> de $A$, contient les issues qui ne sont pas dans $A$ : $P(\overline A)=1-P(A)$.</li>
+<li>$A\cap B$ (« $A$ <b>et</b> $B$ ») contient les issues communes aux deux événements.</li>
+<li>$A\cup B$ (« $A$ <b>ou</b> $B$ ») contient les issues d'au moins un des deux : $P(A\cup B)=P(A)+P(B)-P(A\cap B)$.</li></ul>
+<p>Pourquoi le « $-P(A\cap B)$ » ? En ajoutant $P(A)$ et $P(B)$, on a compté deux fois les issues communes.</p></div></article>
+</div>
+<h3 class="sub" id="p16a-types">Exercices-types corrigés</h3>
+<div class="ex"><h3>Exercice-type 1 · Un dé à 12 faces</h3><p class="stmt">On lance un dé équilibré à 12 faces. $A$ : « obtenir un multiple de 3 » ; $B$ : « obtenir au moins 8 ». Calculer $P(A)$, $P(B)$, $P(A\cap B)$, $P(A\cup B)$ et $P(\overline A)$.</p>
+<details><summary>Voir la correction</summary><div class="sol"><p>$A=\{3\,;6\,;9\,;12\}$ et $B=\{8\,;9\,;10\,;11\,;12\}$, donc $A\cap B=\{9\,;12\}$.</p><p>$P(A)=\dfrac4{12}=\dfrac13$, $P(B)=\dfrac5{12}$, $P(A\cap B)=\dfrac2{12}=\dfrac16$.</p><p>$P(A\cup B)=\dfrac4{12}+\dfrac5{12}-\dfrac2{12}=\dfrac7{12}$. Vérification : $A\cup B=\{3\,;6\,;8\,;9\,;10\,;11\,;12\}$ a bien 7 issues.</p><p>$P(\overline A)=1-\dfrac13=\dfrac23$.</p></div></details></div>
+<div class="ex"><h3>Exercice-type 2 · Compléter une loi</h3><div class="scroll"><table class="stab"><tr><th>Couleur</th><td>Rouge</td><td>Bleu</td><td>Vert</td><td>Jaune</td></tr><tr><th>Probabilité</th><td>$0{,}35$</td><td>$0{,}2$</td><td>?</td><td>$0{,}15$</td></tr></table></div><p class="stmt">Voici la loi d'une roue de loterie. Compléter le tableau, puis calculer la probabilité de n'obtenir ni rouge ni bleu.</p>
+<details><summary>Voir la correction</summary><div class="sol"><p>La somme vaut $1$ : $P(\text{vert})=1-(0{,}35+0{,}2+0{,}15)=0{,}3$.</p><p>« Ni rouge ni bleu », c'est « vert ou jaune » : $0{,}3+0{,}15=0{,}45$. On peut aussi passer par le contraire : $1-(0{,}35+0{,}2)=0{,}45$.</p></div></details></div>
+<h3 class="sub" id="p16a-train">S'entraîner</h3>
+<div class="cards">
+<section class="card" data-ex="probeq16"><h3>Avec un dé équilibré</h3><p>Lister, compter, utiliser les formules.</p></section>
+<section class="card" data-ex="loi16"><h3>Compléter une loi de probabilité</h3><p>La somme vaut 1.</p></section>
+<section class="card" data-ex="union16"><h3>La formule de la réunion</h3><p>Dans tous les sens.</p></section>
+</div>
+</div></section>
+
+<section class="part band" id="proba-cond" data-chap="16" style="padding-top:0"><div class="wrap">
+<div class="parthead"><h2>2. Probabilités conditionnelles</h2><div class="jump"><button data-go="p16b-lecon">Leçon</button><button data-go="p16b-types">Exercices-types</button><button data-go="p16b-train">S'entraîner</button></div></div>
+<h3 class="sub" id="p16b-lecon">La leçon</h3>
+<div class="lesson">
+<article class="def"><div class="sym">⊞</div><div><h3>Tirer au sort dans une population</h3>
+<p>On reprend le lycée de 350 élèves du chapitre 15, et on choisit un élève au hasard (équiprobabilité). $D$ : « l'élève est en 2<sup>de</sup> » ; $S$ : « l'élève fait du sport en club ».</p>
+<div class="scroll"><table class="stab"><tr><th></th><th>2<sup>de</sup></th><th>1<sup>re</sup></th><th>T<sup>le</sup></th><th>Total</th></tr><tr><th>Sport en club</th><td>60</td><td>45</td><td>30</td><td>135</td></tr><tr><th>Pas de club</th><td>90</td><td>75</td><td>50</td><td>215</td></tr><tr><th>Total</th><td>150</td><td>120</td><td>80</td><td>350</td></tr></table></div>
+<p>Une probabilité est alors une proportion : $P(D)=\dfrac{150}{350}$ et $P(D\cap S)=\dfrac{60}{350}$.</p></div></article>
+<article class="def"><div class="sym">P<sub>A</sub></div><div><h3>Probabilité de B sachant A</h3>
+<p>Si $P(A)\neq0$, la <b>probabilité de $B$ sachant $A$</b> est $P_A(B)=\dfrac{P(A\cap B)}{P(A)}$. En situation d'équiprobabilité, $P_A(B)=\dfrac{\text{nombre d'issues de }A\cap B}{\text{nombre d'issues de }A}$.</p>
+<p>On sait que $A$ est réalisé : l'univers se réduit à $A$. Ici, $P_D(S)=\dfrac{60}{150}=0{,}4$ : un élève de 2<sup>de</sup> pris au hasard fait du sport en club avec une probabilité de $0{,}4$.</p>
+<div class="key"><span class="hand">Ne pas inverser</span><br>$P_S(D)=\dfrac{60}{135}\approx0{,}44$ n'est pas $P_D(S)=0{,}4$. La première répond à « parmi les sportifs, combien sont en 2<sup>de</sup> ? », la seconde à « parmi les 2<sup>de</sup>, combien sont sportifs ? ». C'est exactement la fréquence conditionnelle du chapitre 15.</div>
+<p>On en déduit la <b>règle du produit</b> : $P(A\cap B)=P(A)\times P_A(B)$, qui sert pour les arbres.</p></div></article>
+</div>
+<h3 class="sub" id="p16b-types">Exercices-types corrigés</h3>
+<div class="ex"><h3>Exercice-type 1 · Avec un tableau croisé</h3><p class="stmt">Un club compte 240 adhérents. On choisit un adhérent au hasard. $M$ : « il est mineur » ; $C$ : « il fait de la compétition ».</p><div class="scroll"><table class="stab"><tr><th></th><th>Compétition</th><th>Loisir</th><th>Total</th></tr><tr><th>Mineurs</th><td>54</td><td>36</td><td>90</td></tr><tr><th>Majeurs</th><td>45</td><td>105</td><td>150</td></tr><tr><th>Total</th><td>99</td><td>141</td><td>240</td></tr></table></div><p class="stmt">Calculer $P(M)$, $P(M\cap C)$, $P_M(C)$ et $P_C(M)$.</p>
+<details><summary>Voir la correction</summary><div class="sol"><p>$P(M)=\dfrac{90}{240}=0{,}375$ et $P(M\cap C)=\dfrac{54}{240}=0{,}225$.</p><p>$P_M(C)=\dfrac{54}{90}=0{,}6$ : parmi les mineurs, 60 % font de la compétition.</p><p>$P_C(M)=\dfrac{54}{99}\approx0{,}545$ : parmi les compétiteurs, environ 54,5 % sont mineurs.</p></div></details></div>
+<div class="ex"><h3>Exercice-type 2 · De la phrase à la notation</h3><p class="stmt">Avec le club précédent, traduire avec les notations : a) la probabilité qu'un adhérent soit mineur et fasse de la compétition ; b) sachant qu'un adhérent fait de la compétition, la probabilité qu'il soit mineur ; c) la probabilité qu'un adhérent mineur fasse de la compétition.</p>
+<details><summary>Voir la correction</summary><div class="sol"><p>a) $P(M\cap C)$ &nbsp; b) $P_C(M)$ &nbsp; c) $P_M(C)$ : on sait déjà qu'il est mineur.</p></div></details></div>
+<h3 class="sub" id="p16b-train">S'entraîner</h3>
+<div class="cards">
+<section class="card" data-ex="cond16"><h3>Probabilités conditionnelles et tableau croisé</h3><p>$P(A)$, $P(A\cap B)$, $P_A(B)$, $P_B(A)$.</p></section>
+<section class="card" data-ex="condlang16"><h3>Quelle notation ?</h3><p>Passer de la phrase au symbole.</p></section>
+</div>
+</div></section>
+
+<section class="part band" id="arbres" data-chap="16" style="padding-top:0"><div class="wrap">
+<div class="parthead"><h2>3. Arbres</h2><div class="jump"><button data-go="p16c-lecon">Leçon</button><button data-go="p16c-types">Exercices-types</button><button data-go="p16c-train">S'entraîner</button></div></div>
+<h3 class="sub" id="p16c-lecon">La leçon</h3>
+<div class="lesson">
+<article class="def"><div class="sym">⋔</div><div><h3>Arbre des possibles</h3>
+<p>Pour une expérience en plusieurs étapes, un arbre liste toutes les issues : chaque chemin en est une. On lance deux fois une pièce équilibrée : 4 issues, toutes de probabilité $\dfrac14$.</p>
+<div id="f16a"></div>
+<p>« Obtenir au moins un pile » regroupe 3 chemins : sa probabilité est $\dfrac34$. Par le contraire : $1-P(\text{FF})=1-\dfrac14$.</p></div></article>
+<article class="def"><div class="sym">×</div><div><h3>Arbre pondéré</h3>
+<p>Sur chaque branche, on écrit une probabilité.</p>
+<div id="f16b"></div>
+<ul><li>Les branches qui partent d'un même nœud ont une somme de poids égale à $1$.</li>
+<li>Au 2<sup>e</sup> niveau, les poids sont des <b>probabilités conditionnelles</b> : la branche de $A$ vers $B$ porte $P_A(B)$.</li>
+<li>La probabilité d'un chemin est le <b>produit</b> des poids de ses branches : $P(A\cap B)=P(A)\times P_A(B)=0{,}3\times0{,}8=0{,}24$.</li></ul></div></article>
+<article class="def"><div class="sym">+?</div><div><h3>Tests de dépistage : le piège des faux positifs</h3>
+<p>Un test est positif ($T$) ou négatif. Sa <b>sensibilité</b> est $P_M(T)$ (il repère les malades) ; sa <b>spécificité</b> est $P_{\overline M}(\overline T)$ (il ne s'affole pas pour les non-malades). Un <b>faux positif</b> est une personne non malade testée positive.</p>
+<p>Maladie touchant $1\,\%$ de la population, sensibilité $99\,\%$, spécificité $95\,\%$. Sur $10\,000$ personnes :</p>
+<div class="scroll"><table class="stab"><tr><th></th><th>Test positif</th><th>Test négatif</th><th>Total</th></tr><tr><th>Malades</th><td>99</td><td>1</td><td>100</td></tr><tr><th>Non malades</th><td>495</td><td>9 405</td><td>9 900</td></tr><tr><th>Total</th><td>594</td><td>9 406</td><td>10 000</td></tr></table></div>
+<div class="key"><span class="hand">Surprise</span><br>$P_T(M)=\dfrac{99}{594}\approx0{,}17$. Un test positif ne veut pas dire « malade à 99 % » : la plupart des positifs sont des faux positifs, car les non-malades sont bien plus nombreux. Confondre $P_M(T)$ et $P_T(M)$ est une erreur grave.</div></div></article>
+</div>
+<h3 class="sub" id="p16c-types">Exercices-types corrigés</h3>
+<div class="ex"><h3>Exercice-type 1 · Deux tirages sans remise</h3><p class="stmt">Une urne contient deux boules rouges $R_1$, $R_2$ et une boule verte $V$. On tire une boule, on la garde, puis on en tire une seconde. Quelle est la probabilité de tirer deux boules rouges ?</p>
+<details><summary>Voir la correction</summary><div class="sol"><p>Au 1<sup>er</sup> tirage, 3 boules possibles ; au 2<sup>e</sup>, il en reste 2. L'arbre a $3\times2=6$ chemins, équiprobables : $R_1R_2$, $R_1V$, $R_2R_1$, $R_2V$, $VR_1$, $VR_2$.</p><p>Deux rouges : $R_1R_2$ et $R_2R_1$, donc $P=\dfrac26=\dfrac13$.</p></div></details></div>
+<div class="ex"><h3>Exercice-type 2 · Bus et retards</h3><p class="stmt">Dans un lycée, $40\,\%$ des élèves viennent en bus ($B$). Parmi eux, $25\,\%$ arrivent en retard au moins une fois par mois ($R$) ; parmi les autres, $10\,\%$. On choisit un élève au hasard. Construire l'arbre, puis calculer $P(B\cap R)$ et $P(\overline B\cap R)$.</p>
+<details><summary>Voir la correction</summary><div class="sol"><div id="f16c"></div><p>$P(B\cap R)=0{,}4\times0{,}25=0{,}1$ et $P(\overline B\cap R)=0{,}6\times0{,}1=0{,}06$.</p><p>Pour aller plus loin : $R$ est formé de ces deux chemins, donc $P(R)=0{,}1+0{,}06=0{,}16$.</p></div></details></div>
+<div class="ex"><h3>Exercice-type 3 · Le filtre anti-spam</h3><p class="stmt">$30\,\%$ des mails reçus sont des spams. Le filtre détecte $95\,\%$ des spams, mais classe aussi par erreur $2\,\%$ des mails normaux. Sur $10\,000$ mails, dresser le tableau croisé, puis calculer la probabilité qu'un mail classé « spam » en soit vraiment un.</p>
+<details><summary>Voir la correction</summary><div class="sol"><div class="scroll"><table class="stab"><tr><th></th><th>Classé spam</th><th>Classé normal</th><th>Total</th></tr><tr><th>Spams</th><td>2 850</td><td>150</td><td>3 000</td></tr><tr><th>Mails normaux</th><td>140</td><td>6 860</td><td>7 000</td></tr><tr><th>Total</th><td>2 990</td><td>7 010</td><td>10 000</td></tr></table></div><p>$P_{\text{classé spam}}(\text{spam})=\dfrac{2\,850}{2\,990}\approx0{,}953$. Ici, le filtre est fiable, car les spams sont nombreux : comparer avec le test de dépistage.</p></div></details></div>
+<h3 class="sub" id="p16c-train">S'entraîner</h3>
+<div class="cards">
+<section class="card" data-ex="possibles16"><h3>Arbre des possibles</h3><p>Compter les chemins.</p></section>
+<section class="card" data-ex="arbre16"><h3>Arbre pondéré</h3><p>Compléter, puis multiplier le long des chemins.</p></section>
+<section class="card" data-ex="test16"><h3>Faux positifs</h3><p>Tableau sur un grand effectif.</p></section>
+</div>
+</div></section>
+
+<section class="part band" id="echantillonnage" data-chap="16" style="padding-top:0"><div class="wrap">
+<div class="parthead"><h2>4. Simulation et loi des grands nombres</h2><div class="jump"><button data-go="p16d-lecon">Leçon</button><button data-go="p16d-types">Exercices-types</button><button data-go="p16d-train">S'entraîner</button></div></div>
+<h3 class="sub" id="p16d-lecon">La leçon</h3>
+<div class="lesson">
+<article class="def"><div class="sym">py</div><div><h3>Simuler avec Python</h3>
+<p><code>randint(a, b)</code> renvoie un entier au hasard entre $a$ et $b$ (inclus), et <code>random()</code> un nombre au hasard dans $[0\,;1[$. Cette fonction lance $n$ fois un dé et renvoie la fréquence des 6 :</p>
+<pre class="code"><code>from random import randint
+
+def frequence_six(n):
+    compteur = 0
+    for i in range(n):
+        if randint(1, 6) == 6:
+            compteur = compteur + 1
+    return compteur / n</code></pre></div></article>
+<article class="def"><div class="sym">n→∞</div><div><h3>Loi des grands nombres</h3>
+<p>« Lorsque $n$ est grand, sauf exception, la fréquence observée est proche de la probabilité. »</p>
+<p>Lance le dé virtuel et regarde la fréquence des 6 se rapprocher de $\dfrac16\approx0{,}167$.</p>
+<div class="traceur" id="lln"><div class="bar"><button type="button" data-n="10">+10 lancers</button><button type="button" data-n="100">+100</button><button type="button" data-n="1000">+1 000</button><button type="button" data-n="0">Recommencer</button></div><p class="tout" aria-live="polite"></p><div class="tplot"></div></div>
+<div class="key"><span class="hand">Le hasard n'a pas de mémoire</span><br>Après cinq « pile » de suite, la probabilité d'obtenir « pile » au lancer suivant reste $\dfrac12$. La loi des grands nombres ne « compense » pas : les écarts se diluent dans la masse des lancers.</div></div></article>
+<article class="def"><div class="sym">±</div><div><h3>Fluctuation d'échantillonnage</h3>
+<p>Deux échantillons de même taille ne donnent pas la même fréquence : elle <b>fluctue</b>. Plus $n$ est grand, moins elle fluctue. Pour une pièce équilibrée, simule 100 échantillons de taille $n$.</p>
+<div class="traceur" id="fluct"><div class="trow"><label>Taille $n$ <input type="range" min="0" max="3" step="1" value="1" data-k="n"></label></div><div class="bar"><button type="button" data-go2="1">100 nouveaux échantillons</button></div><p class="tout" aria-live="polite"></p><div class="tplot"></div></div>
+<p>Pour aller plus loin : environ $95\,\%$ des échantillons donnent une fréquence dans la bande $\left[p-\dfrac1{\sqrt n}\,;p+\dfrac1{\sqrt n}\right]$.</p></div></article>
+</div>
+<h3 class="sub" id="p16d-types">Exercices-types corrigés</h3>
+<div class="ex"><h3>Exercice-type 1 · Somme de deux dés</h3><p class="stmt">Écrire une fonction qui simule $n$ lancers de deux dés et renvoie la fréquence de l'événement « la somme vaut 7 ». Quelle valeur doit-on observer pour $n$ grand ?</p>
+<details><summary>Voir la correction</summary><div class="sol"><pre class="code"><code>from random import randint
+
+def somme7(n):
+    c = 0
+    for i in range(n):
+        if randint(1, 6) + randint(1, 6) == 7:
+            c = c + 1
+    return c / n</code></pre><p>Sur les $36$ couples équiprobables, $6$ donnent 7 : $(1\,;6)$, $(2\,;5)$, …, $(6\,;1)$. Pour $n$ grand, on doit observer environ $\dfrac{6}{36}=\dfrac16\approx0{,}167$.</p></div></details></div>
+<div class="ex"><h3>Exercice-type 2 · Ce dé est-il truqué ?</h3><p class="stmt">On lance 600 fois un dé et on obtient 130 fois le 6. Faut-il douter que le dé soit équilibré ?</p>
+<details><summary>Voir la correction</summary><div class="sol"><p>Fréquence observée : $f=\dfrac{130}{600}\approx0{,}217$. Si le dé est équilibré, $p=\dfrac16\approx0{,}167$ et $\dfrac1{\sqrt{600}}\approx0{,}041$ : la bande va d'environ $0{,}126$ à $0{,}207$.</p><p>$f$ est en dehors : ce genre d'écart n'arrive que dans environ $5\,\%$ des échantillons. On a de bonnes raisons de douter du dé. Ce n'est pas une preuve, mais un signal.</p></div></details></div>
+<h3 class="sub" id="p16d-train">S'entraîner</h3>
+<div class="cards">
+<section class="card" data-ex="simu16"><h3>La bonne ligne de Python</h3><p>Traduire un événement en condition.</p></section>
+<section class="card" data-ex="llgn16"><h3>Loi des grands nombres : vrai ou faux ?</h3><p>Les idées reçues sur le hasard.</p></section>
+</div>
+</div></section>
+
+<section class="part band" id="bilan-probas" data-chap="16" style="padding-top:0"><div class="wrap">
+<div class="parthead"><h2>Bilan de synthèse</h2><div class="jump"><button data-go="b16-pb">Problèmes</button><button data-go="b16-qcm">QCM aléatoire</button></div></div>
+<h3 class="sub" id="b16-pb">Problèmes corrigés</h3>
+<div class="ex"><h3>Exercice 1 · Le pari du chevalier de Méré (1654)</h3><p class="stmt">Le chevalier de Méré pariait qu'il obtiendrait au moins un 6 en lançant 4 fois un dé, et il gagnait souvent. Il pariait aussi qu'il obtiendrait au moins un double 6 en lançant 24 fois deux dés, et il perdait. Il posa la question à Pascal. Calculer les deux probabilités.</p>
+<details><summary>Voir la correction</summary><div class="sol"><p>On passe par le contraire. « Aucun 6 en 4 lancers » est un seul chemin de l'arbre, de probabilité $\left(\frac56\right)^4$. Donc $P=1-\left(\frac56\right)^4\approx0{,}518$ : un peu plus d'une chance sur deux.</p><p>« Aucun double 6 en 24 lancers » : $\left(\frac{35}{36}\right)^{24}$, donc $P=1-\left(\frac{35}{36}\right)^{24}\approx0{,}491$ : un peu moins d'une chance sur deux. L'intuition du chevalier était fausse, et l'échange de lettres entre Pascal et Fermat qui suivit fonda le calcul des probabilités.</p></div></details></div>
+<div class="ex"><h3>Exercice 2 · Le problème des partis</h3><p class="stmt">Deux joueurs de même force misent 32 pistoles chacun : le premier à 3 manches gagnées emporte les 64. La partie est interrompue à 2 manches contre 1. Comment partager équitablement ?</p>
+<details><summary>Voir la correction</summary><div class="sol"><p>Imaginons la suite. Le joueur A (2 manches) gagne s'il remporte la manche suivante, ou s'il la perd puis gagne la suivante.</p><div id="f16d"></div><p>$P(\text{A gagne})=\frac12+\frac12\times\frac12=\frac34$. Partage équitable : $\frac34\times64=48$ pistoles pour A, $16$ pour B. C'est la solution de Pascal et Fermat.</p></div></details></div>
+<div class="ex"><h3>Exercice 3 · Même couleur</h3><p class="stmt">Une urne contient 3 boules rouges et 2 vertes. On tire deux boules sans remise. Quelle est la probabilité d'obtenir deux boules de la même couleur ?</p>
+<details><summary>Voir la correction</summary><div class="sol"><p>Arbre pondéré : $P(R_1)=\frac35$, puis $P_{R_1}(R_2)=\frac24$ (il reste 2 rouges sur 4) ; $P(V_1)=\frac25$, puis $P_{V_1}(V_2)=\frac14$.</p><p>Deux chemins conviennent : $\frac35\times\frac24+\frac25\times\frac14=\frac{6}{20}+\frac{2}{20}=\frac{8}{20}=0{,}4$.</p></div></details></div>
+<div class="ex"><h3>Exercice 4 · Plus dangereux près de chez soi ?</h3><p class="stmt">« 70 % des accidents de la route ont lieu à moins de 10 km du domicile. » Faut-il en conclure qu'on a plus de risque d'avoir un accident près de chez soi ? On dispose de données fictives sur un million de trajets :</p><div class="scroll"><table class="stab"><tr><th></th><th>Accident</th><th>Pas d'accident</th><th>Total</th></tr><tr><th>Moins de 10 km</th><td>70</td><td>799 930</td><td>800 000</td></tr><tr><th>Plus de 10 km</th><td>30</td><td>199 970</td><td>200 000</td></tr></table></div>
+<details><summary>Voir la correction</summary><div class="sol"><p>La phrase donne $P_{\text{accident}}(\text{près})=\dfrac{70}{100}=70\,\%$. Mais le risque, c'est $P_{\text{près}}(\text{accident})=\dfrac{70}{800\,000}\approx0{,}0088\,\%$, contre $P_{\text{loin}}(\text{accident})=\dfrac{30}{200\,000}=0{,}015\,\%$.</p><p>Avec ces données, un trajet long est presque deux fois plus risqué. Il y a plus d'accidents près de chez soi simplement parce qu'on y fait beaucoup plus de trajets. C'est l'inversion des conditionnements.</p></div></details></div>
+<div class="ex"><h3>Exercice 5 · Simuler le pari de Méré</h3><p class="stmt">Écrire un programme Python qui estime la probabilité d'obtenir au moins un 6 en 4 lancers.</p>
+<details><summary>Voir la correction</summary><div class="sol"><pre class="code"><code>from random import randint
+
+def partie():
+    for i in range(4):
+        if randint(1, 6) == 6:
+            return 1      # gagné : on arrête
+    return 0
+
+def frequence(n):
+    s = 0
+    for k in range(n):
+        s = s + partie()
+    return s / n
+
+print(frequence(100000))   # environ 0.518</code></pre><p>Pour $n=100\,000$, on retrouve environ $0{,}518$ : la simulation confirme le calcul.</p></div></details></div>
+<div class="ex"><h3>Exercice 6 · Défi : garder ou changer de porte ?</h3><p class="stmt">Un cadeau est caché derrière l'une de trois portes. Vous en choisissez une. Le présentateur, qui sait où est le cadeau, ouvre une autre porte, vide, et vous propose de changer. Faut-il changer ?</p>
+<details><summary>Voir la correction</summary><div class="sol"><p>Si vous gardez votre porte, vous gagnez seulement si votre premier choix était bon : probabilité $\frac13$.</p><p>Si vous changez, vous gagnez exactement quand votre premier choix était mauvais (probabilité $\frac23$) : le présentateur a ouvert la seule autre porte vide, et il reste la bonne. Il faut changer : $\frac23$ contre $\frac13$. Vérifiez-le en simulant 10 000 parties en Python !</p></div></details></div>
+<h3 class="sub" id="b16-qcm">QCM aléatoire</h3>
+<div class="cards"><section class="card" data-ex="qcm16"><h3>Bilan flash</h3><p>Huit questions sur tout le chapitre.</p></section></div>
+</div></section>

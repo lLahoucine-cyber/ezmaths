@@ -1,0 +1,134 @@
+<!-- ===================== CHAPITRE 5 ===================== -->
+<header class="hero band" data-chap="5"><div class="wrap">
+<div class="chsw"></div>
+<p class="kick">Seconde · Chapitre 5 · Nombres et calculs</p><h1>Équations</h1>
+<p class="lead">Trouver la ou les valeurs de $x$ qui rendent une égalité vraie : en isolant $x$, en se ramenant à un produit nul, ou en surveillant les valeurs interdites d'un quotient. Et surtout, traduire un problème en équation.</p>
+<div class="tiles">
+<a class="tile" href="#equations"><span class="glyph">ax=b</span><span><b>1. Premier degré</b><small>La balance, les cas particuliers, mettre en équation</small></span></a>
+<a class="tile" href="#eq-produit"><span class="glyph">A×B=0</span><span><b>2. Équation-produit</b><small>Factoriser puis annuler chaque facteur</small></span></a>
+<a class="tile" href="#eq-quotient"><span class="glyph">A/B=0</span><span><b>3. Équation-quotient</b><small>Valeurs interdites et pièges</small></span></a>
+<a class="tile" href="#bilan-equations"><span class="glyph">✓</span><span><b>Bilan de synthèse</b><small>Problèmes et QCM aléatoire</small></span></a>
+</div></div></header>
+
+<section class="part band" id="equations" data-chap="5" style="padding-top:0"><div class="wrap">
+<div class="parthead"><h2>1. Équations du premier degré</h2><div class="jump"><button data-go="e1-lecon">Leçon</button><button data-go="e1-types">Exercices-types</button><button data-go="e1-train">S'entraîner</button></div></div>
+<h3 class="sub" id="e1-lecon">La leçon</h3>
+<div class="lesson">
+<article class="def"><div class="sym">⚖</div><div><h3>Une équation est une balance</h3>
+<p>Résoudre une équation, c'est trouver toutes les valeurs de $x$ qui rendent l'égalité vraie : ce sont ses <b>solutions</b>. On garde la balance en équilibre en faisant <b>la même chose des deux côtés</b>.</p>
+<figure class="fig balfig"><svg viewBox="0 0 360 170" role="img" aria-label="Balance en équilibre avec 3x plus 2 à gauche et x plus 10 à droite">
+<path d="M180 40V150M130 150H230" style="stroke:var(--ink)" stroke-width="4" fill="none"/><path d="M50 40H310" style="stroke:var(--ink)" stroke-width="4"/><circle cx="180" cy="40" r="6" style="fill:var(--ink)"/>
+<path d="M50 40L20 90M50 40L80 90M310 40L280 90M310 40L340 90" style="stroke:var(--mut)" stroke-width="1.5"/>
+<path d="M14 90H86Q86 110 50 110Q14 110 14 90Z" style="fill:var(--e4)"/><path d="M274 90H346Q346 110 310 110Q274 110 274 90Z" style="fill:var(--e4)"/>
+<text x="50" y="80" text-anchor="middle" class="balt">3x + 2</text><text x="310" y="80" text-anchor="middle" class="balt">x + 10</text></svg></figure>
+<ul><li>On peut ajouter ou soustraire le même nombre (ou la même quantité en $x$) aux deux membres.</li>
+<li>On peut multiplier ou diviser les deux membres par le même nombre <b>non nul</b>.</li></ul>
+<p>Avec la balance ci-dessus : on enlève $x$ des deux côtés, puis $2$ : $2x=8$, donc $x=4$.</p></div></article>
+<article class="def"><div class="sym">∅ ℝ</div><div><h3>Cas particuliers</h3>
+<p>Après réduction, si les $x$ disparaissent :</p>
+<ul><li>$3x+1=3x+5$ donne $0=4$, faux : <b>aucune solution</b>, $S=\varnothing$.</li>
+<li>$2(x+3)=2x+6$ donne $0=0$, toujours vrai : <b>tous les réels</b> sont solutions, $S=\mathbb{R}$.</li></ul></div></article>
+<div class="method"><h3>Méthode : mettre un problème en équation</h3>
+<ol><li><b>Choisir l'inconnue</b> et écrire clairement ce que représente $x$.</li><li><b>Traduire</b> l'énoncé par une égalité.</li><li><b>Résoudre</b> l'équation.</li><li><b>Vérifier</b> que la solution convient (un nombre de personnes est entier et positif…), puis <b>conclure</b> par une phrase.</li></ol></div>
+</div>
+<h3 class="sub" id="e1-types">Exercices-types corrigés</h3>
+<div class="ex"><h3>Exercice-type 1 · Résoudre</h3>
+<p class="stmt">$7x-4=3x+10$ et $2(3x-1)=-(x+4)+5$.</p>
+<details><summary>Voir la correction</summary><div class="sol">
+<p>$7x-3x=10+4$, soit $4x=14$ et $x=\dfrac{14}{4}=\dfrac72$. Vérification : $7\times3{,}5-4=20{,}5$ et $3\times3{,}5+10=20{,}5$. ✓</p>
+<p>On développe : $6x-2=-x-4+5$, soit $6x-2=-x+1$. Puis $7x=3$ et $x=\dfrac37$.</p></div></details></div>
+<div class="ex"><h3>Exercice-type 2 · Mettre en équation</h3>
+<p class="stmt">Le triple d'un nombre, diminué de $8$, est égal à ce nombre augmenté de $12$. Quel est ce nombre ?</p>
+<details><summary>Voir la correction</summary><div class="sol">
+<p>Soit $x$ le nombre. $3x-8=x+12$, donc $2x=20$ et $x=10$. Vérification : $3\times10-8=22=10+12$. ✓</p></div></details></div>
+<h3 class="sub" id="e1-train">S'entraîner</h3>
+<div class="cards">
+<section class="card" data-ex="eq1"><h3>Résoudre</h3><p>Isole $x$. Chaque correction se termine par une vérification.</p></section>
+<section class="card" data-ex="eqpb"><h3>Problèmes à mettre en équation</h3><p>Âges, recettes, périmètres, nombres consécutifs : les données changent à chaque clic.</p></section>
+</div></div></section>
+
+<section class="part band" id="eq-produit" data-chap="5" style="padding-top:0"><div class="wrap">
+<div class="parthead"><h2>2. Équation-produit</h2><div class="jump"><button data-go="e2-lecon">Leçon</button><button data-go="e2-types">Exercices-types</button><button data-go="e2-train">S'entraîner</button></div></div>
+<h3 class="sub" id="e2-lecon">La leçon</h3>
+<div class="lesson">
+<article class="def"><div class="sym">A×B</div><div><h3>Produit nul</h3>
+<p>Un produit est nul si et seulement si l'un au moins de ses facteurs est nul : $A\times B=0$ équivaut à $A=0$ ou $B=0$.</p>
+<ul><li>$(3x-2)(x+5)=0$ : $3x-2=0$ ou $x+5=0$, donc $S=\left\{-5\,;\dfrac23\right\}$.</li></ul></div></article>
+<div class="method"><h3>Méthode quand ce n'est pas encore un produit</h3>
+<ol><li>Tout ramener d'un seul côté pour avoir « $\ldots=0$ ».</li><li>Factoriser (facteur commun ou identité remarquable, chapitre 3).</li><li>Annuler chaque facteur.</li></ol>
+<p style="margin:8px 0 0">Exemple : $(x-1)(2x+3)-(x-1)(x+6)=0$ devient $(x-1)(x-3)=0$, donc $S=\{1\,;3\}$.</p></div>
+<article class="def"><div class="sym">÷x ✗</div><div><h3>Ne jamais diviser par $x$</h3>
+<p>Pour $x^2=3x$, diviser par $x$ donne $x=3$ et fait perdre une solution. La bonne démarche : $x^2-3x=0$, soit $x(x-3)=0$, donc $S=\{0\,;3\}$.</p></div></article>
+<article class="def"><div class="sym">x²=a</div><div><h3>Les équations $x^2=a$</h3>
+<ul><li>Si $a\gt 0$ : deux solutions, $\sqrt a$ et $-\sqrt a$. Exemple : $x^2=49$ donne $S=\{-7\,;7\}$.</li>
+<li>Si $a=0$ : une seule solution, $0$.</li><li>Si $a\lt 0$ : aucune solution, un carré n'est jamais négatif.</li></ul></div></article>
+</div>
+<h3 class="sub" id="e2-types">Exercices-types corrigés</h3>
+<div class="ex"><h3>Exercice-type · Trois équations-produits</h3>
+<p class="stmt">$4x^2-7x=0$, $\;(2x-1)^2-(x+3)^2=0$, $\;9x^2=16$.</p>
+<details><summary>Voir la correction</summary><div class="sol">
+<p>$x(4x-7)=0$ : $S=\left\{0\,;\dfrac74\right\}$.</p>
+<p>$A^2-B^2=(A-B)(A+B)$ : $(2x-1-x-3)(2x-1+x+3)=(x-4)(3x+2)=0$, donc $S=\left\{-\dfrac23\,;4\right\}$.</p>
+<p>$x^2=\dfrac{16}{9}$ : $S=\left\{-\dfrac43\,;\dfrac43\right\}$.</p></div></details></div>
+<h3 class="sub" id="e2-train">S'entraîner</h3>
+<div class="cards">
+<section class="card" data-ex="eqprod"><h3>Équations-produits</h3><p>Factorise si besoin, puis annule chaque facteur.</p></section>
+<section class="card" data-ex="eqsq"><h3>Équations $x^2=a$</h3><p>Deux solutions, une seule, ou aucune ?</p></section>
+</div></div></section>
+
+<section class="part band" id="eq-quotient" data-chap="5" style="padding-top:0"><div class="wrap">
+<div class="parthead"><h2>3. Équation-quotient</h2><div class="jump"><button data-go="e3-lecon">Leçon</button><button data-go="e3-types">Exercices-types</button><button data-go="e3-train">S'entraîner</button></div></div>
+<h3 class="sub" id="e3-lecon">La leçon</h3>
+<div class="lesson">
+<article class="def"><div class="sym">A/B</div><div><h3>Quotient nul</h3>
+<p>$\dfrac{A}{B}=0$ équivaut à $A=0$ <b>et</b> $B\neq0$. On commence toujours par chercher la <b>valeur interdite</b>, celle qui annule le dénominateur.</p></div></article>
+<article class="def"><div class="sym">⚠</div><div><h3>Le piège de la valeur interdite</h3>
+<p>$\dfrac{(x-5)(3x+1)}{x-5}=0$ : le numérateur s'annule pour $5$ et pour $-\dfrac13$. Mais $5$ est la valeur interdite, il faut la rejeter : $S=\left\{-\dfrac13\right\}$.</p>
+<p>Et $\dfrac{2x-4}{x-2}=0$ n'a aucune solution : la seule valeur qui annule le numérateur est interdite.</p></div></article>
+<div class="method"><h3>Méthode pour $\dfrac{A}{B}=k$</h3>
+<ol><li>Chercher la valeur interdite.</li><li>Multiplier les deux membres par $B$ : $A=k\times B$.</li><li>Résoudre, puis vérifier que la solution n'est pas la valeur interdite.</li></ol></div>
+</div>
+<h3 class="sub" id="e3-types">Exercices-types corrigés</h3>
+<div class="ex"><h3>Exercice-type · Trois équations-quotients</h3>
+<p class="stmt">$\dfrac{2x+6}{x-4}=0$, $\;\dfrac{x+2}{x-1}=3$, $\;\dfrac{x^2-9}{x-3}=0$.</p>
+<details><summary>Voir la correction</summary><div class="sol">
+<p>Valeur interdite $4$. $2x+6=0$ donne $x=-3$ : $S=\{-3\}$.</p>
+<p>Valeur interdite $1$. $x+2=3(x-1)$, soit $x+2=3x-3$, donc $x=\dfrac52$ : $S=\left\{\dfrac52\right\}$.</p>
+<p>Valeur interdite $3$. $x^2-9=(x-3)(x+3)=0$ donne $3$ ou $-3$ ; on rejette $3$ : $S=\{-3\}$.</p></div></details></div>
+<h3 class="sub" id="e3-train">S'entraîner</h3>
+<div class="cards">
+<section class="card" data-ex="eqquot"><h3>Équations-quotients</h3><p>Valeur interdite d'abord. Certaines équations n'ont aucune solution.</p></section>
+</div></div></section>
+
+<section class="part band" id="bilan-equations" data-chap="5" style="padding-top:0"><div class="wrap">
+<div class="parthead"><h2>Bilan de synthèse</h2><div class="jump"><button data-go="b5-pb">Problèmes</button><button data-go="b5-qcm">QCM aléatoire</button></div></div>
+<h3 class="sub" id="b5-pb">Problèmes corrigés</h3>
+<div class="ex"><h3>Exercice 1 · Le carré qui grandit</h3>
+<p class="stmt">Si l'on augmente de $3$ cm le côté d'un carré, son aire augmente de $51$ cm². Quel est le côté du carré ?</p>
+<details><summary>Voir la correction</summary><div class="sol">
+<p>Soit $x$ le côté. $(x+3)^2-x^2=51$, soit $x^2+6x+9-x^2=51$, donc $6x=42$ et $x=7$ cm. Vérification : $10^2-7^2=51$. ✓</p></div></details></div>
+<div class="ex"><h3>Exercice 2 · Le triple de l'âge</h3>
+<p class="stmt">Une mère a $41$ ans et son fils $9$ ans. Dans combien d'années la mère aura-t-elle le triple de l'âge de son fils ?</p>
+<details><summary>Voir la correction</summary><div class="sol">
+<p>$41+x=3(9+x)$, soit $41+x=27+3x$, donc $x=7$. Dans $7$ ans : $48=3\times16$. ✓</p></div></details></div>
+<div class="ex"><h3>Exercice 3 · Différence de deux carrés</h3>
+<p class="stmt">Résoudre $(3x+1)^2=(x-5)^2$.</p>
+<details><summary>Voir la correction</summary><div class="sol">
+<p>$(3x+1)^2-(x-5)^2=0$, soit $(3x+1-x+5)(3x+1+x-5)=(2x+6)(4x-4)=0$.</p><p>$S=\{-3\,;1\}$.</p></div></details></div>
+<div class="ex"><h3>Exercice 4 · Quatre entiers consécutifs</h3>
+<p class="stmt">La somme de quatre entiers consécutifs vaut $138$. Quels sont-ils ?</p>
+<details><summary>Voir la correction</summary><div class="sol">
+<p>$n+(n+1)+(n+2)+(n+3)=138$, soit $4n+6=138$ et $n=33$. Les entiers sont $33, 34, 35, 36$.</p></div></details></div>
+<div class="ex"><h3>Exercice 5 · Quelle méthode ?</h3>
+<p class="stmt">Résoudre : $\;x^2=-9$, $\;5x^2=20$, $\;\dfrac{x+1}{x-2}=3$, $\;x(x-4)=2x(x-4)$.</p>
+<details><summary>Voir la correction</summary><div class="sol">
+<p>$x^2=-9$ : $S=\varnothing$. $\;5x^2=20$ : $x^2=4$, $S=\{-2\,;2\}$.</p>
+<p>Valeur interdite $2$ ; $x+1=3x-6$ donne $x=\dfrac72$ : $S=\left\{\dfrac72\right\}$.</p>
+<p>$x(x-4)-2x(x-4)=0$, soit $x(x-4)(1-2)=-x(x-4)=0$ : $S=\{0\,;4\}$. Diviser par $x(x-4)$ aurait fait perdre les deux solutions.</p></div></details></div>
+<div class="ex"><h3>Exercice 6 · Le cinéma</h3>
+<p class="stmt">Un cinéma vend des places à $9$ € et à $6$ €. Une séance de $40$ places a rapporté $300$ €. Combien de places à $6$ € ont été vendues ?</p>
+<details><summary>Voir la correction</summary><div class="sol">
+<p>$9(40-x)+6x=300$, soit $360-3x=300$, donc $x=20$ : $20$ places à $6$ € et $20$ à $9$ €.</p></div></details></div>
+<h3 class="sub" id="b5-qcm">QCM aléatoire</h3>
+<div class="cards"><section class="card" data-ex="qcm5"><h3>Bilan flash</h3><p>Huit questions sur tout le chapitre.</p></section></div>
+</div></section>
